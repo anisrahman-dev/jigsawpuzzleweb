@@ -12,6 +12,7 @@ import {
   FEATURED_PUZZLES,
   featuredFor,
   featuredPath,
+  featuredRoute,
   type FeaturedPuzzle,
 } from '@/data/featuredPuzzles.mjs'
 import { DIFFICULTIES } from '@/engine/grid'
@@ -327,11 +328,7 @@ function FeaturedInfo({ featured, onPlay }: { featured: FeaturedPuzzle; onPlay: 
   const go = (e: React.MouseEvent, f: FeaturedPuzzle) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
-    useUiStore.getState().applyRoute('puzzle', null, null, 1, {
-      category: f.category,
-      id: f.id,
-      slug: f.slug,
-    })
+    useUiStore.getState().applyRoute('puzzle', null, null, 1, featuredRoute(f))
     window.scrollTo({ top: 0 })
   }
   return (

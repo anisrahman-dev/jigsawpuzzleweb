@@ -62,6 +62,36 @@
       "permanent": true
     },
     {
+      "source": "/puzzle/christmas/7724643/cookies-by-amhnasim",
+      "destination": "/christmas/christmas-cookies-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
+      "source": "/puzzle/cats/6963164/cat-by-brendan347",
+      "destination": "/christmas/christmas-cat-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
+      "source": "/puzzle/other-animals/9740970/reindeer-by-xiserge",
+      "destination": "/animals/reindeer-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
+      "source": "/puzzle/birds/7940556/robin-by-gruendercoach",
+      "destination": "/birds/robin-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
+      "source": "/puzzle/buildings/2579726/winter-by-axe20",
+      "destination": "/winter/snowy-cabin-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
+      "source": "/puzzle/houses/2579726/winter-by-axe20",
+      "destination": "/winter/snowy-cabin-jigsaw-puzzle",
+      "permanent": true
+    },
+    {
       "source": "/puzzle/:path*",
       "destination": "/",
       "permanent": true

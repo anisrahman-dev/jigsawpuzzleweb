@@ -17,7 +17,7 @@ import { categoryContext, puzzleCopy } from '../src/data/puzzleCopy.mjs'
 import { POSTS } from './blog-posts.mjs'
 import { categoryCopy } from '../src/data/categoryCopy.mjs'
 import { categoryEditorial, featuredFirst } from '../src/data/categoryEditorial.mjs'
-import { FEATURED_PUZZLES, FEATURED_LINKS, featuredBlurb, featuredFor, featuredPath } from '../src/data/featuredPuzzles.mjs'
+import { FEATURED_PUZZLES, FEATURED_LINKS, featuredBlurb, featuredCatalog, featuredFor, featuredPath, featuredSection } from '../src/data/featuredPuzzles.mjs'
 import {
   categoryKeyword,
   categoryKeywordInline,
@@ -451,11 +451,11 @@ async function buildFeatured(template, puzzleSitemap) {
   const redirects = new Map((vercel.redirects || []).map((r) => [r.source, r.destination]))
 
   for (const f of FEATURED_PUZZLES) {
-    const images = JSON.parse(await fs.readFile(path.join(CATALOG, `${f.category}.json`), 'utf8')).images
+    const images = JSON.parse(await fs.readFile(path.join(CATALOG, `${featuredCatalog(f)}.json`), 'utf8')).images
     const im = images.find((x) => x.id === f.id)
-    if (!im) throw new Error(`featured puzzle ${f.category}/${f.id} is not in its catalogue`)
+    if (!im) throw new Error(`featured puzzle ${featuredCatalog(f)}/${f.id} is not in its catalogue`)
     const route = featuredPath(f)
-    const old = puzzlePath(f.category, im)
+    const old = puzzlePath(featuredCatalog(f), im)
     if (redirects.get(old) !== route) {
       throw new Error(`vercel.json needs a redirect: { "source": "${old}", "destination": "${route}", "permanent": true }`)
     }
@@ -803,18 +803,15 @@ async function buildHome(template) {
   const card = ({ f, path }) =>
     `<li><a href="${escAttr(path)}"><img src="${escAttr(f.thumb)}" width="${f.width}" height="${f.height}" alt="${escAttr(f.alt)}" loading="lazy" />` +
     `<span>${escHtml(f.h1)}</span></a><p>${escHtml(featuredBlurb(f))} Best at ${f.recommended.pieces} pieces.</p></li>`
-  const xmas = items.filter(({ f }) => f.category === 'christmas' && f !== hero)
-  const MORE_ORDER = ['trains', 'castles', 'dogs', 'fish', 'flowers']
-  const more = items
-    .filter(({ f }) => f.category !== 'christmas')
-    .sort((a, b) => MORE_ORDER.indexOf(a.f.category) - MORE_ORDER.indexOf(b.f.category))
+  const xmas = items.filter(({ f }) => featuredSection(f) === 'christmas' && f !== hero)
+  const more = items.filter(({ f }) => featuredSection(f) !== 'christmas')
   const faq = HOME_FAQ.map((q) => `<div class="faq-item"><h3>${escHtml(q.q)}</h3><p>${escHtml(q.a)}</p></div>`).join('')
   const body =
     `<main><h1>Free Online Jigsaw Puzzles</h1>` +
-    `<p>Ten hand-picked jigsaw puzzles, each with its own story - from a glowing Christmas market to a steam train in the Scottish Highlands. Free to play in your browser at 12 to 300 pieces. No download, no sign-up.</p>` +
+    `<p>${FEATURED_PUZZLES.length} hand-picked jigsaw puzzles, each with its own story - from a glowing Christmas market to a steam train in the Scottish Highlands. Free to play in your browser at 12 to 300 pieces. No download, no sign-up.</p>` +
     `<section><h2>${escHtml(hero.h1)}</h2><a href="${escAttr(featuredPath(hero))}"><img src="${escAttr(hero.thumb)}" width="${hero.width}" height="${hero.height}" alt="${escAttr(hero.alt)}" fetchpriority="high" /></a>` +
     `<p>${escHtml(featuredBlurb(hero))} Best at ${hero.recommended.pieces} pieces. <a href="${escAttr(featuredPath(hero))}">Play this puzzle</a></p></section>` +
-    `<section><h2>Christmas jigsaw puzzles</h2><ul class="grid">${xmas.map(card).join('')}</ul></section>` +
+    `<section><h2>Christmas and winter jigsaw puzzles</h2><ul class="grid">${xmas.map(card).join('')}</ul></section>` +
     `<section><h2>More free jigsaw puzzles</h2><ul class="grid">${more.map(card).join('')}</ul></section>` +
     `<section><h2>More ways to play</h2><ul>` +
     `<li><a href="/jigsaw-puzzles-for-seniors">Jigsaw puzzles for seniors</a> - easy, relaxing puzzles with large pieces.</li>` +

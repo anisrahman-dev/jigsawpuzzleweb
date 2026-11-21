@@ -1125,6 +1125,557 @@ export const FEATURED_PUZZLES = [
       },
     ],
   },
+
+  // ── Day 1 (40-puzzle plan) ──────────────────────────────────────────────
+
+  {
+    // Query: "christmas jigsaw puzzles free", "xmas puzzles online".
+    category: 'christmas',
+    id: '7724643',
+    image: 'https://cdn.pixabay.com/photo/2023/01/17/13/44/cookies-7724643_1280.jpg',
+    thumb: 'https://cdn.pixabay.com/photo/2023/01/17/13/44/cookies-7724643_640.jpg',
+    width: 4096,
+    height: 2728,
+    slug: 'christmas-cookies-jigsaw-puzzle',
+    published: '2026-11-19',
+    updated: '2026-11-19',
+    title: 'Christmas Cookies Jigsaw Puzzle - Play Free Online | JigsawJam',
+    description:
+      'Play a free Christmas cookies jigsaw puzzle online: iced gingerbread stars, trees and snowflakes on a rustic table. 12 to 300 pieces, no download.',
+    h1: 'Christmas Cookies Jigsaw Puzzle',
+    alt: 'Gingerbread Christmas cookies shaped like stars, trees, moons and snowflakes, decorated with white, red, green and blue icing on a floury wooden table',
+    lead: `A whole tray's worth of gingerbread Christmas cookies - stars, trees, moons and snowflakes, piped with white, red, green and blue icing - lies scattered across a wooden table dusted with flour. This free Christmas jigsaw puzzle plays right in your browser: choose 12, 48, 108 or 300 pieces and start - no download, no sign-up.`,
+    recommended: {
+      pieces: 108,
+      why: `108 pieces is the best fit: every cookie has its own icing pattern, so there is always a detail to match, but the warm brown colours repeat enough to keep you thinking. 300 pieces turns it into a proper Christmas challenge.`,
+    },
+    sections: [
+      {
+        heading: 'About this picture',
+        paras: [
+          `This is the kind of picture that makes you want to put the kettle on. Around twenty gingerbread cookies are laid out flat on an old wooden table, seen from directly above, with a light dusting of flour - or perhaps icing sugar - across the boards like a first fall of snow.`,
+          `Each cookie has been decorated by hand. Some are simple, with a few lines of white icing; others are covered in tiny coloured dots, swirls and holly leaves. No two look quite the same, which is exactly what makes them fun to piece together.`,
+        ],
+      },
+      {
+        heading: 'Spot the shapes',
+        paras: [
+          `Look for at least five kinds of cookie. There are stars - some with white snowflake patterns, one with bright blue icing, one covered in coloured dots - and Christmas trees with stripes of red, orange and green.`,
+          `Round cookies carry moons, swirls and spirals, a few are shaped like little houses or bells, and several have green holly leaves with red berries. Small white-iced snowflakes sit in the gaps between the bigger cookies.`,
+          `Around the edges, cookies are cut off by the frame, so expect half-stars and half-moons along every side of the puzzle.`,
+        ],
+      },
+      {
+        heading: 'This puzzle at a glance',
+        items: [
+          'Subject: decorated gingerbread Christmas cookies, seen from above',
+          'Main colours: gingerbread brown, white icing, red, green and blue, on grey-brown wood',
+          'Shape: landscape (wider than it is tall, 3:2)',
+          'Photo quality: high resolution (4096 × 2728 pixels)',
+          'Best piece count: 108 pieces',
+          'Good for: Christmas baking fans, families, and anyone who likes a detailed, busy puzzle',
+        ],
+      },
+      {
+        heading: 'Christmas biscuits around the world',
+        paras: [
+          `Spiced biscuits have been baked for Christmas in Europe for hundreds of years. In Germany, Nuremberg has been famous for its Lebkuchen - soft, spiced honey cakes - since the Middle Ages, and Aachen has its own hard, gingery Printen. In Sweden, thin, crisp pepparkakor are baked in December and often eaten around St Lucia's Day on 13 December.`,
+          `Gingerbread figures have a royal story too: Queen Elizabeth I of England is often credited with having gingerbread men made to look like her guests. Today, cutting gingerbread into stars, trees and people and decorating it with icing is a Christmas tradition in kitchens across the world.`,
+          `The white lines on these cookies are probably royal icing - a simple mix of egg white (or meringue powder) and icing sugar that pipes smoothly and then sets hard, so the cookies can be stacked, gifted or even hung on the tree.`,
+        ],
+      },
+      {
+        heading: 'Why it is trickier than it looks',
+        paras: [
+          `At first glance it seems easy - lots of bright, separate objects. But the cookies are all the same warm brown, and the table between them is a similar grey-brown everywhere. The icing is your best friend: follow the white lines, and match the coloured dots and holly leaves across the joins.`,
+        ],
+      },
+      {
+        heading: 'Choosing your piece count',
+        items: [
+          '12 pieces (Easy) - each piece shows several whole cookies; a quick festive warm-up.',
+          '48 pieces (Medium) - relaxed and cheerful, with a cookie or two on most pieces.',
+          '108 pieces (Hard) - our recommendation. Plenty of icing detail on almost every piece.',
+          '300 pieces (Expert) - a real test: many pieces show only plain wood or a sliver of brown cookie.',
+        ],
+      },
+      {
+        heading: 'How to solve this Christmas cookies puzzle',
+        paras: [
+          `Build the border first - the half-cookies along the edges make the straight sides easier than usual.`,
+          `Then hunt for the most colourful cookies: the blue star, the striped trees and the dotted star stand out instantly. Use them as islands and build outwards, matching the white icing lines from piece to piece.`,
+          `Fill in the plain wooden table last. Look at the grain of the boards, which runs left to right, and at the patches of white flour - they are lighter on some boards than others.`,
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is this Christmas cookies jigsaw puzzle free?',
+        a: 'Yes. It is completely free to play online - no login, no app and nothing to download.',
+      },
+      {
+        q: 'How many pieces should I choose?',
+        a: 'Try 108 pieces for a satisfying game. Choose 12 or 48 for something quicker, or 300 for a long Christmas challenge.',
+      },
+      {
+        q: 'What kind of cookies are in the picture?',
+        a: 'Gingerbread cookies cut into Christmas shapes - stars, trees, moons and snowflakes - and decorated with piped icing.',
+      },
+      {
+        q: 'What is the white icing on gingerbread cookies?',
+        a: 'Usually royal icing, made from egg white or meringue powder and icing sugar. It pipes into fine lines and sets hard.',
+      },
+      {
+        q: 'Is this a good Christmas puzzle for families?',
+        a: 'Yes. At 12 or 48 pieces it is cheerful and quick enough for children, while 108 or 300 pieces gives grown-ups a real challenge.',
+      },
+      {
+        q: 'Is there a way to make it easier?',
+        a: 'Yes. Choose fewer pieces, or turn on the preview while you play to see a faint copy of the finished picture under the pieces.',
+      },
+    ],
+  },
+
+  {
+    // Query: "christmas jigsaw puzzles free" + cat puzzles (Jigsaw Planet favourite).
+    category: 'christmas',
+    catalog: 'cats',
+    id: '6963164',
+    image: 'https://cdn.pixabay.com/photo/2022/01/24/10/57/cat-6963164_1280.jpg',
+    thumb: 'https://cdn.pixabay.com/photo/2022/01/24/10/57/cat-6963164_640.jpg',
+    width: 4032,
+    height: 3024,
+    slug: 'christmas-cat-jigsaw-puzzle',
+    published: '2026-11-19',
+    updated: '2026-11-19',
+    title: 'Christmas Cat Jigsaw Puzzle - Play Free Online | JigsawJam',
+    description:
+      'Play a free Christmas cat jigsaw puzzle online: a black cat with golden eyes peeking out of a frosted Christmas tree. 12 to 300 pieces, no download.',
+    h1: 'Christmas Cat Jigsaw Puzzle',
+    alt: 'Black cat with golden eyes climbing inside a frosted Christmas tree, holding an orange bauble, with a gold bauble and decorations around it',
+    lead: `A black cat with huge golden eyes has climbed right into the Christmas tree and is peering out between the frosted branches, one paw resting on an orange bauble. This free Christmas jigsaw puzzle plays right in your browser: choose 12, 48, 108 or 300 pieces and start - no download, no sign-up.`,
+    recommended: {
+      pieces: 108,
+      why: `108 pieces suits this picture: the cat's face and the baubles are easy to place, and the frosty branches give you a gentle challenge. At 300 pieces, the pale green needles become a real puzzle of their own.`,
+    },
+    sections: [
+      {
+        heading: 'About this picture',
+        paras: [
+          `Anyone who has shared a home with a cat at Christmas will recognise this scene. A young black cat has found the best seat in the house - inside the Christmas tree - and is looking straight at the camera with a mix of innocence and mischief.`,
+          `The tree is an artificial one with frosted, pale green needles, and it has already been decorated. Whether the decorations will survive the cat's visit is another question.`,
+        ],
+      },
+      {
+        heading: "What's in the picture",
+        paras: [
+          `The cat fills the middle of the picture. Its fur is glossy black, its ears are tall and pointed, and its round golden-amber eyes are the brightest thing in the photo. One front paw is stretched out to the left, and its chin rests just above a shiny orange bauble.`,
+          `Around the cat you can spot a large gold glitter bauble at the top right, a little red-and-white checked house ornament in the top right corner, red berries on the right, and an orange carrot-shaped decoration hanging on the left.`,
+          `The rest of the picture is tree: pale, frosted needles fanning out in every direction, with a few warm fairy lights glowing between them and a plain cream wall behind.`,
+        ],
+      },
+      {
+        heading: 'This puzzle at a glance',
+        items: [
+          'Subject: a black cat sitting inside a decorated Christmas tree',
+          'Main colours: black, golden amber, frosty sage green, orange and gold',
+          'Shape: landscape (wider than it is tall, 4:3)',
+          'Photo quality: high resolution (4032 × 3024 pixels)',
+          'Best piece count: 108 pieces',
+          'Good for: cat lovers, Christmas puzzlers and anyone who needs a smile',
+        ],
+      },
+      {
+        heading: 'Why cats love Christmas trees',
+        paras: [
+          `To a cat, a Christmas tree is the perfect toy: it is tall, it is new, it smells of the outdoors, and it is covered in shiny things that swing when you touch them. Cats like to climb to high places where they can watch the room, and a tree gives them a hiding spot and a lookout at the same time.`,
+          `Many cat owners keep the peace by using unbreakable baubles, leaving the lowest branches bare, fixing the tree firmly so it cannot tip over, and skipping tinsel, which can be dangerous if a cat swallows it.`,
+        ],
+      },
+      {
+        heading: 'The Yule Cat and other Christmas cat tales',
+        paras: [
+          `Not every Christmas cat is as sweet as this one. In Icelandic folklore, the Yule Cat (Jólakötturinn) is a huge, fearsome cat that prowls the countryside at Christmas, and anyone who has not received new clothes before Christmas Eve is in danger of being eaten. The legend was a way of encouraging people to finish their work - including making winter clothes - before the holidays.`,
+          `Black cats have mixed fortunes in folklore. In some countries they are seen as unlucky, but in Britain, Ireland and Japan a black cat crossing your path is traditionally a sign of good luck - a lovely thing to have in your Christmas tree.`,
+        ],
+      },
+      {
+        heading: 'Choosing your piece count',
+        items: [
+          '12 pieces (Easy) - the cat practically jumps into place.',
+          '48 pieces (Medium) - relaxed and cheerful; the eyes and baubles make every piece easy to place.',
+          '108 pieces (Hard) - our recommendation. The branches give you just enough to think about.',
+          '300 pieces (Expert) - the frosty needles repeat across many pieces, so it takes patience.',
+        ],
+      },
+      {
+        heading: 'How to solve this Christmas cat puzzle',
+        paras: [
+          `Start with the cat's face: the two golden eyes are unmistakable, and the black fur around them is easy to separate from everything else. Build the ears, then the paw and the orange bauble below.`,
+          `Next, place the decorations - the gold bauble, the checked house, the red berries and the carrot. Each one is a small, bright landmark among the branches.`,
+          `Finish with the tree. The branches near the cat are darker and more shadowed, while those towards the edges are paler and lit from the side, and the plain cream wall shows through at the top left.`,
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is this Christmas cat jigsaw puzzle free?',
+        a: 'Yes. It is completely free to play online - no login, no app and nothing to download.',
+      },
+      {
+        q: 'How many pieces should I choose?',
+        a: 'Try 108 pieces for a satisfying game. Choose 12 or 48 for a quick, happy puzzle, or 300 for a long one.',
+      },
+      {
+        q: 'Why do cats climb Christmas trees?',
+        a: 'Cats love high places to watch from, and a tree full of shiny, swinging decorations is new, exciting and perfect for climbing.',
+      },
+      {
+        q: 'What is the Yule Cat?',
+        a: 'A giant cat from Icelandic folklore said to roam at Christmas and eat anyone who has not been given new clothes before Christmas Eve.',
+      },
+      {
+        q: 'Is this a good puzzle for children?',
+        a: 'Yes. At 12 or 48 pieces, the friendly cat and bright baubles make it an easy, fun Christmas puzzle for kids.',
+      },
+      {
+        q: 'Is there a way to make it easier?',
+        a: 'Yes. Choose fewer pieces, or turn on the preview while you play to see a faint copy of the finished picture under the pieces.',
+      },
+    ],
+  },
+
+  {
+    // Query: "christmas jigsaw puzzles" + animals; reindeer are Christmas animals.
+    category: 'animals',
+    catalog: 'other-animals',
+    section: 'christmas',
+    id: '9740970',
+    image: 'https://cdn.pixabay.com/photo/2025/07/28/17/07/reindeer-9740970_1280.jpg',
+    thumb: 'https://cdn.pixabay.com/photo/2025/07/28/17/07/reindeer-9740970_640.jpg',
+    width: 7564,
+    height: 5043,
+    slug: 'reindeer-jigsaw-puzzle',
+    published: '2026-11-19',
+    updated: '2026-11-19',
+    title: 'Reindeer Jigsaw Puzzle - Play Free Online | JigsawJam',
+    description:
+      'Play a free reindeer jigsaw puzzle online: a wild reindeer on a hilltop in Norway under a wide, moody sky. 12 to 300 pieces, no download or sign-up.',
+    h1: 'Reindeer Jigsaw Puzzle',
+    alt: 'Reindeer with velvet antlers and a shaggy pale coat standing on a heather-covered hilltop in Norway under a grey-blue sky',
+    lead: `A reindeer stands alone on the crest of a hill in Norway, its shaggy coat pale against a wide, moody sky, looking straight back at the camera. This free reindeer jigsaw puzzle plays right in your browser: choose 12, 48, 108 or 300 pieces and start - no download, no sign-up.`,
+    recommended: {
+      pieces: 48,
+      why: `48 pieces works best: the reindeer is a clear, strong shape and the hill is easy to build, while the big soft sky would make larger piece counts slow going. Choose 108 if you would like more of a challenge.`,
+    },
+    sections: [
+      {
+        heading: 'About this picture',
+        paras: [
+          `This is a real reindeer in the wild, photographed on a hillside in Norway. It was taken in the warmer months: the reindeer is in the middle of shedding its thick winter coat, so its fur looks rough and patchy, and its antlers are still covered in soft, fuzzy "velvet".`,
+          `The photographer crouched low, so the reindeer stands above you on the skyline, with nothing behind it but layers of grey, blue and white cloud. It is a quiet, wild picture - a reminder of the real animals behind the Christmas legends.`,
+        ],
+      },
+      {
+        heading: "What's in the picture",
+        paras: [
+          `The reindeer stands just right of centre, facing the camera. Look for its two short, branching antlers, its dark face with a pale muzzle, and the long, shaggy fur hanging from its neck and chest. Its four slim legs stand on the very top of the hill.`,
+          `Below, a dark green slope covered in low heather and shrubs runs from the bottom left up to the right, filling the bottom corner of the picture.`,
+          `The rest - well over half of the puzzle - is sky: a broad band of smooth blue-grey cloud at the top, a brighter, almost white band in the middle, and softer grey near the horizon.`,
+        ],
+      },
+      {
+        heading: 'This puzzle at a glance',
+        items: [
+          'Subject: a wild reindeer on a hilltop',
+          'Location: Norway',
+          'Main colours: pale grey and cream fur, dark green hillside, blue-grey and white sky',
+          'Shape: landscape (wider than it is tall, 3:2)',
+          'Photo quality: very high resolution (7564 × 5043 pixels)',
+          'Best piece count: 48 pieces',
+          'Good for: animal lovers, nature fans and a calm, simple puzzle',
+        ],
+      },
+      {
+        heading: 'Seven surprising reindeer facts',
+        items: [
+          'Reindeer and caribou are the same species. In Europe and Asia they are called reindeer; in North America, the wild ones are called caribou.',
+          'They are the only deer in which both males and females grow antlers. The males shed theirs in early winter, so the reindeer pulling Santa\'s sleigh on Christmas Eve are, strictly speaking, more likely to be female.',
+          'New antlers grow every year, covered in velvet - the soft skin you can see on this reindeer - which carries blood to the growing bone.',
+          'Their hooves change with the seasons: soft and spongy in summer for boggy ground, then hard-edged in winter, so they can cut into ice and dig through snow for food.',
+          'Their eyes change colour too. Arctic reindeer have golden eyes in summer that turn deep blue in the long winter darkness, helping them see in very low light.',
+          'Their noses warm the freezing air before it reaches their lungs.',
+          'In northern Norway, Sweden, Finland and Russia, the Sámi people have herded reindeer for centuries, and reindeer herding is still part of their culture today.',
+        ],
+      },
+      {
+        heading: 'How reindeer came to pull Santa\'s sleigh',
+        paras: [
+          `The reindeer of Christmas come from a poem. "A Visit from St. Nicholas" - better known as "'Twas the Night Before Christmas" - was published in New York in 1823 and named eight reindeer pulling Santa's sleigh, including Dasher, Dancer, Prancer and Vixen.`,
+          `The most famous reindeer of all arrived much later: Rudolph the Red-Nosed Reindeer was created in 1939 by Robert L. May for a department store's Christmas booklet, and became a hit song ten years later.`,
+        ],
+      },
+      {
+        heading: 'Choosing your piece count',
+        items: [
+          '12 pieces (Easy) - quick and calm, ideal for young children.',
+          '48 pieces (Medium) - our recommendation. The reindeer and hill come together nicely and the sky stays friendly.',
+          '108 pieces (Hard) - a longer game where the sky needs careful matching.',
+          '300 pieces (Expert) - a real challenge: lots of soft grey and blue sky pieces with very little detail.',
+        ],
+      },
+      {
+        heading: 'How to solve this reindeer puzzle',
+        paras: [
+          `Build the reindeer first - its pale coat and dark antlers stand out sharply against the sky. Then add the dark green hillside beneath it, following the line of the slope.`,
+          `For the sky, sort the pieces by shade before you start: the darkest blue-grey belongs at the top, the brightest near-white band runs across the middle behind the reindeer, and a softer grey sits just above the hill.`,
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is this reindeer jigsaw puzzle free?',
+        a: 'Yes. It is completely free to play online - no login, no app and nothing to download.',
+      },
+      {
+        q: 'How many pieces should I choose?',
+        a: 'Try 48 pieces for a calm, satisfying game. Choose 108 or 300 if you want the big sky to make it harder.',
+      },
+      {
+        q: 'Where was this photo taken?',
+        a: 'In Norway, where reindeer live wild on the mountains and are also herded by the Sámi people.',
+      },
+      {
+        q: 'Do female reindeer have antlers?',
+        a: 'Yes. Reindeer are the only deer in which both males and females usually grow antlers.',
+      },
+      {
+        q: 'Are reindeer and caribou the same animal?',
+        a: 'Yes. They are the same species - wild ones in North America are called caribou, while in Europe and Asia they are called reindeer.',
+      },
+      {
+        q: 'Is there a way to make it easier?',
+        a: 'Yes. Choose fewer pieces, or turn on the preview while you play to see a faint copy of the finished picture under the pieces.',
+      },
+    ],
+  },
+
+  {
+    // Query: bird puzzles (Jigsaw Planet favourite); robins are Christmas-card birds.
+    category: 'birds',
+    section: 'christmas',
+    id: '7940556',
+    image: 'https://cdn.pixabay.com/photo/2023/04/20/20/22/robin-7940556_1280.jpg',
+    thumb: 'https://cdn.pixabay.com/photo/2023/04/20/20/22/robin-7940556_640.jpg',
+    width: 7360,
+    height: 4912,
+    slug: 'robin-jigsaw-puzzle',
+    published: '2026-11-19',
+    updated: '2026-11-19',
+    title: 'Robin Jigsaw Puzzle - Play Free Online | JigsawJam',
+    description:
+      'Play a free robin jigsaw puzzle online: a European robin with an orange-red breast singing with its beak wide open. 12 to 300 pieces, no download.',
+    h1: 'Robin Jigsaw Puzzle',
+    alt: 'European robin with an orange-red breast singing with its beak open, perched on a weathered white rail against a pale background',
+    lead: `A European robin puffs out its orange-red breast and sings with its beak wide open, perched on a weathered white rail. This free bird jigsaw puzzle plays right in your browser: choose 12, 48, 108 or 300 pieces and start - no download, no sign-up.`,
+    recommended: {
+      pieces: 48,
+      why: `48 pieces is ideal: the robin is big, sharp and full of detail, while the pale background is soft and plain. More pieces mean many near-white background pieces, so choose 108 only if you want a challenge.`,
+    },
+    sections: [
+      {
+        heading: 'About this picture',
+        paras: [
+          `This close-up catches a European robin mid-song. The little bird stands side-on, tail down and head up, with its beak open as wide as it will go - you can almost hear it.`,
+          `The photographer used a very shallow focus, so the robin is pin-sharp, down to each feather on its wings, while everything behind it melts into a soft, pale haze. It is a simple, bright picture of one of Europe's best-loved garden birds.`,
+        ],
+      },
+      {
+        heading: "What's in the picture",
+        paras: [
+          `The robin stands in the middle of the picture, facing right. Its face and breast are a warm orange-red, edged with a thin line of blue-grey, its back and wings are olive brown, and its belly is a soft grey-white. Look for its round black eye and thin legs gripping the rail.`,
+          `It is standing on a weathered white rail or pipe that runs right across the bottom of the picture, flecked with grey and green patches where the paint has worn.`,
+          `The background is almost white, with a faint, out-of-focus branch and a few blurred yellow-orange leaves in the top left corner.`,
+        ],
+      },
+      {
+        heading: 'This puzzle at a glance',
+        items: [
+          'Subject: a European robin singing',
+          'Main colours: orange-red, olive brown, grey and a pale, near-white background',
+          'Shape: landscape (wider than it is tall, 3:2)',
+          'Photo quality: very high resolution (7360 × 4912 pixels)',
+          'Best piece count: 48 pieces',
+          'Good for: bird watchers, garden lovers, seniors and a cheerful winter puzzle',
+        ],
+      },
+      {
+        heading: 'Why robins are on Christmas cards',
+        paras: [
+          `The robin's place on Christmas cards goes back to Victorian Britain. When the first Christmas cards became popular in the mid-1800s, postmen wore bright red coats and were nicknamed "robins". Card artists began drawing robins carrying letters in their beaks - a little joke about the people delivering them - and the bird has been a Christmas favourite ever since.`,
+          `It helps that robins are easy to spot in winter. While many birds fall quiet or fly south, the robin stays in British and European gardens all year, its red breast bright against bare branches and snow.`,
+        ],
+      },
+      {
+        heading: 'A bird that sings all winter',
+        paras: [
+          `Robins are one of the few birds you will hear singing on a cold December day. Unusually, both males and females sing, and both defend their own territory through the winter - so a robin singing in your garden at Christmas may well be a female telling the neighbours to keep out. In 2015, the robin was voted Britain's favourite bird.`,
+          `The American robin, which shares the name, is a different, larger bird - a type of thrush. Early settlers named it after the robins they remembered from home because of its orange-red breast.`,
+        ],
+      },
+      {
+        heading: 'Choosing your piece count',
+        items: [
+          '12 pieces (Easy) - a quick, happy puzzle for young bird lovers.',
+          '48 pieces (Medium) - our recommendation. The robin comes together beautifully.',
+          '108 pieces (Hard) - a longer game where the pale background needs patience.',
+          '300 pieces (Expert) - a real challenge: many background pieces are almost plain white.',
+        ],
+      },
+      {
+        heading: 'How to solve this robin puzzle',
+        paras: [
+          `Start with the robin's orange-red face and breast, then add the open beak and black eye. Work back along the olive-brown wing and down the long tail to the left.`,
+          `Next, build the white rail along the bottom edge - its grey and green flecks help you line up the pieces. Finish with the pale background, starting from the blurred branch and yellow leaves in the top left corner, where there is the most colour to go on.`,
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is this robin jigsaw puzzle free?',
+        a: 'Yes. It is completely free to play online - no login, no app and nothing to download.',
+      },
+      {
+        q: 'How many pieces should I choose?',
+        a: 'Try 48 pieces for a cheerful, relaxed game. Choose 108 or 300 if you want the pale background to make it harder.',
+      },
+      {
+        q: 'What kind of robin is this?',
+        a: 'A European robin, a small songbird with an orange-red face and breast, found in gardens and woods across Europe all year round.',
+      },
+      {
+        q: 'Why are robins on Christmas cards?',
+        a: 'Victorian postmen wore red coats and were nicknamed "robins", so early Christmas card artists drew robins delivering the post.',
+      },
+      {
+        q: 'Do robins sing in winter?',
+        a: 'Yes. Both male and female European robins sing through the winter to defend their territories.',
+      },
+      {
+        q: 'Is there a way to make it easier?',
+        a: 'Yes. Choose fewer pieces, or turn on the preview while you play to see a faint copy of the finished picture under the pieces.',
+      },
+    ],
+  },
+
+  {
+    // Query: winter puzzles, cottages/houses (Jigsaw Planet favourite).
+    category: 'winter',
+    catalog: 'houses',
+    section: 'christmas',
+    id: '2579726',
+    image: 'https://cdn.pixabay.com/photo/2017/08/04/10/38/winter-2579726_1280.jpg',
+    thumb: 'https://cdn.pixabay.com/photo/2017/08/04/10/38/winter-2579726_640.jpg',
+    width: 3456,
+    height: 2592,
+    slug: 'snowy-cabin-jigsaw-puzzle',
+    published: '2026-11-19',
+    updated: '2026-11-19',
+    title: 'Snowy Cabin Jigsaw Puzzle - Play Free Online | JigsawJam',
+    description:
+      'Play a free snowy cabin jigsaw puzzle online: a little blue wooden hut with red shutters in a snow-covered forest. 12 to 300 pieces, no download.',
+    h1: 'Snowy Cabin Jigsaw Puzzle',
+    alt: 'Small pale blue wooden cabin with red shutters and a snow-covered roof, beside a snowy tree at the edge of a winter forest',
+    lead: `A little pale-blue wooden cabin with bright red shutters sits in deep, fresh snow at the edge of a forest, its roof heaped white and a snow-laden tree leaning over it. This free winter jigsaw puzzle plays right in your browser: choose 12, 48, 108 or 300 pieces and start - no download, no sign-up.`,
+    recommended: {
+      pieces: 108,
+      why: `108 pieces is the sweet spot: the blue cabin and red shutters are easy anchors, and the snowy branches and dark forest behind give you plenty to work on. At 300 pieces, the white snow becomes a proper challenge.`,
+    },
+    sections: [
+      {
+        heading: 'About this picture',
+        paras: [
+          `This peaceful winter scene shows a small wooden cabin after a heavy snowfall. The walls are painted a soft, pale blue, the window shutters are a cheerful red, and the snow on the roof is so thick it hangs over the edges.`,
+          `It is a bright, sunny day: the snow sparkles, the shadows are blue, and everything is perfectly still. It is the kind of place you imagine with a wood stove inside and a pot of something warm on the go.`,
+        ],
+      },
+      {
+        heading: "What's in the picture",
+        paras: [
+          `The cabin sits on the left half of the picture. Look for its single window with two red shutters, the red-painted door frame on the left, and a small wooden deck in front, covered in snow. A little wooden box or stump stands beside the cabin, capped with snow.`,
+          `On the right, a tree with a dark, curving trunk leans across the picture, every branch outlined in thick white snow, reaching right over the cabin roof.`,
+          `Behind the cabin rises a forest of tall, thin trees, dark and close together, and the foreground is all smooth, deep snow with a few dry grasses poking through.`,
+        ],
+      },
+      {
+        heading: 'This puzzle at a glance',
+        items: [
+          'Subject: a small wooden cabin in fresh snow',
+          'Main colours: pale blue, red, bright white snow, dark forest browns and greys',
+          'Shape: landscape (wider than it is tall, 4:3)',
+          'Photo quality: high resolution (3456 × 2592 pixels)',
+          'Best piece count: 108 pieces',
+          'Good for: winter lovers, cosy evenings and anyone who likes a calm, classic scene',
+        ],
+      },
+      {
+        heading: 'The cabin in the woods',
+        paras: [
+          `In the Nordic countries, a little cabin in the countryside is a national institution. Norwegians have their hytte, Swedes their stuga, and Finns their mökki - Finland alone has around half a million of these summer and holiday cottages. Many are simple wooden huts like this one, used for weekends of skiing, fishing, sauna and doing very little.`,
+          `Bright paint is part of the tradition too. Wooden houses across Scandinavia and the Baltic countries are often painted strong colours - deep red, ochre yellow, white or blue - which protects the wood and makes homes easy to spot in a snowy landscape.`,
+        ],
+      },
+      {
+        heading: 'Why a snowy day feels so quiet',
+        paras: [
+          `If a snowy scene like this feels peaceful, there is a reason. Fresh, fluffy snow is full of tiny air pockets between the flakes, and those pockets soak up sound, much like the foam in a recording studio. After a heavy snowfall, the world really is quieter - until the snow settles, melts or freezes into a hard crust that reflects sound again.`,
+        ],
+      },
+      {
+        heading: 'Choosing your piece count',
+        items: [
+          '12 pieces (Easy) - a quick winter warm-up.',
+          '48 pieces (Medium) - relaxed, with the cabin coming together fast.',
+          '108 pieces (Hard) - our recommendation. Snowy branches and forest keep it interesting.',
+          '300 pieces (Expert) - a real challenge: lots of bright white snow pieces to fit by shape.',
+        ],
+      },
+      {
+        heading: 'How to solve this snowy cabin puzzle',
+        paras: [
+          `Start with the cabin - the pale blue boards and red shutters are the only strong colours in the picture, so they are easy to find. Build the snowy roof above them and the deck in front.`,
+          `Next, follow the dark trunk of the tree on the right as it curves up and over the cabin; the white-edged branches link many pieces together.`,
+          `Then add the dark forest across the top. Leave the plain snow in the foreground until last, and look for the faint blue shadows and blades of dry grass to tell the pieces apart.`,
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is this snowy cabin jigsaw puzzle free?',
+        a: 'Yes. It is completely free to play online - no login, no app and nothing to download.',
+      },
+      {
+        q: 'How many pieces should I choose?',
+        a: 'Try 108 pieces for a satisfying winter game. Choose 12 or 48 for something quicker, or 300 for a long challenge in the snow.',
+      },
+      {
+        q: 'Where is this cabin?',
+        a: 'The photo does not say exactly, but its style - a small, brightly painted wooden hut at the edge of a forest - is typical of northern and eastern Europe.',
+      },
+      {
+        q: 'Why does snow make everything so quiet?',
+        a: 'Fresh, fluffy snow is full of tiny air pockets that absorb sound, so the world really does go quieter after a snowfall.',
+      },
+      {
+        q: 'Is this a good puzzle for seniors?',
+        a: 'Yes. The clear blue cabin and calm scene make it relaxing, especially at 48 or 108 pieces.',
+      },
+      {
+        q: 'Is there a way to make it easier?',
+        a: 'Yes. Choose fewer pieces, or turn on the preview while you play to see a faint copy of the finished picture under the pieces.',
+      },
+    ],
+  },
 ]
 
 /** Pages every hand-written puzzle page links to, besides the other puzzles. */
@@ -1142,6 +1693,28 @@ export function featuredBlurb(f) {
   const m = f.description.match(/: (.+?)\. 12 to 300/)
   if (!m) return f.description
   return m[1].charAt(0).toUpperCase() + m[1].slice(1) + '.'
+}
+
+/**
+ * The catalogue file the photo lives in (public/catalog/<name>.json). Usually
+ * the same as the URL's category, but an entry can set `catalog` when the
+ * catalogue name would make a poor URL (e.g. "other-animals" -> /animals/...).
+ */
+export function featuredCatalog(f) {
+  return f.catalog ?? f.category
+}
+
+/** The app's puzzle route for an entry: catalogue + photo id + slug. */
+export function featuredRoute(f) {
+  return { category: featuredCatalog(f), id: f.id, slug: f.slug }
+}
+
+/**
+ * Home-page / footer group. Entries can set `section`; by default the
+ * Christmas category goes in "christmas" and everything else in "more".
+ */
+export function featuredSection(f) {
+  return f.section ?? (f.category === 'christmas' ? 'christmas' : 'more')
 }
 
 /** Site path of a featured puzzle page, e.g. "/christmas/christmas-market-jigsaw-puzzle". */

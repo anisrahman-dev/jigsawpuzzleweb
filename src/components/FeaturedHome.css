@@ -180,17 +180,15 @@
   color: var(--accent-strong);
 }
 
-/* 5 cards: two large on top, three below - no orphan card. */
-.fhome-grid--more {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+/* Self-balancing grid: FeaturedGrid sets each card's span on a 12-column
+   grid so every row is full (see spans() in FeaturedGrid.tsx). */
+.fhome-grid--auto {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
 }
-.fhome-grid--more > li {
-  grid-column: span 2;
+.fhome-grid--auto > li {
+  grid-column: span var(--span, 3);
 }
-.fhome-grid--more > li:nth-child(-n + 2) {
-  grid-column: span 3;
-}
-.fhome-grid--more > li:nth-child(-n + 2) .fhome-card-body h3 {
+.fhome-card--big .fhome-card-body h3 {
   font-size: 1.35rem;
 }
 
@@ -309,21 +307,21 @@
   .fhome-card-body p {
     display: none;
   }
-  /* Phone: first card full width, then a tidy 2 x 2. */
-  .fhome-grid--more {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Phone: two columns; an odd count makes the first card full width.
+     Keep the 12-column track so the spans still add up. */
+  .fhome-grid.fhome-grid--auto {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
   }
-  .fhome-grid--more > li,
-  .fhome-grid--more > li:nth-child(-n + 2) {
-    grid-column: span 1;
+  .fhome-grid--auto > li {
+    grid-column: span var(--span-phone, 6);
   }
-  .fhome-grid--more > li:first-child {
-    grid-column: span 2;
-  }
-  .fhome-grid--more > li:nth-child(2) .fhome-card-body h3 {
+  .fhome-card--big .fhome-card-body h3 {
     font-size: 0.98rem;
   }
-  .fhome-grid--more > li:first-child .fhome-card-body p {
+  .fhome-grid--auto > li[data-phone-wide] .fhome-card-body h3 {
+    font-size: 1.2rem;
+  }
+  .fhome-grid--auto > li[data-phone-wide] .fhome-card-body p {
     display: block;
   }
   .fhome-badge {

@@ -11,19 +11,16 @@ import {
   FEATURED_PUZZLES,
   featuredBlurb,
   featuredPath,
+  featuredSection,
 } from '@/data/featuredPuzzles.mjs'
 import { FeaturedGrid, openFeatured as openPuzzle } from './FeaturedGrid'
 import './FeaturedHome.css'
 
 const HERO = FEATURED_PUZZLES[0]
-const CHRISTMAS = FEATURED_PUZZLES.filter((f) => f.category === 'christmas' && f !== HERO)
-// Two big cards first (train, castle), then three - balanced 2 + 3 on desktop.
-const MORE_ORDER = ['trains', 'castles', 'dogs', 'fish', 'flowers']
-const MORE = FEATURED_PUZZLES.filter((f) => f.category !== 'christmas').sort(
-  (a, b) => MORE_ORDER.indexOf(a.category) - MORE_ORDER.indexOf(b.category),
-)
+const CHRISTMAS = FEATURED_PUZZLES.filter((f) => featuredSection(f) === 'christmas' && f !== HERO)
+const MORE = FEATURED_PUZZLES.filter((f) => featuredSection(f) !== 'christmas')
 
-/** schema.org @graph: WebSite, Organization, WebPage, the 10 puzzles, FAQ. */
+/** schema.org @graph: WebSite, Organization, WebPage, the featured puzzles, FAQ. */
 function homeGraph() {
   return {
     '@context': 'https://schema.org',
@@ -96,7 +93,7 @@ export function GalleryHome() {
       <header className="fhome-intro">
         <h1>Free Online Jigsaw Puzzles</h1>
         <p>
-          Ten hand-picked jigsaw puzzles, each with its own story - from a glowing Christmas market
+          {FEATURED_PUZZLES.length} hand-picked jigsaw puzzles, each with its own story - from a glowing Christmas market
           to a steam train in the Scottish Highlands. Free to play in your browser at 12 to 300
           pieces. No download, no sign-up.
         </p>
@@ -130,7 +127,7 @@ export function GalleryHome() {
       <section className="fhome-section" aria-labelledby="fhome-xmas">
         <div className="fhome-head">
           <span className="fhome-eyebrow">Festive favourites</span>
-          <h2 id="fhome-xmas">Christmas jigsaw puzzles</h2>
+          <h2 id="fhome-xmas">Christmas and winter jigsaw puzzles</h2>
         </div>
         <FeaturedGrid items={CHRISTMAS} />
       </section>
@@ -140,7 +137,7 @@ export function GalleryHome() {
           <span className="fhome-eyebrow">All year round</span>
           <h2 id="fhome-more">More free jigsaw puzzles</h2>
         </div>
-        <FeaturedGrid items={MORE} className="fhome-grid--more" />
+        <FeaturedGrid items={MORE} />
       </section>
 
       <section className="fhome-section" aria-labelledby="fhome-ways">

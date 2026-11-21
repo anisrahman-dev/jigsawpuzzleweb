@@ -1,11 +1,17 @@
 import { useUiStore } from '@/store/uiStore'
-import { FEATURED_PUZZLES, featuredPath, type FeaturedPuzzle } from '@/data/featuredPuzzles.mjs'
+import {
+  FEATURED_PUZZLES,
+  featuredPath,
+  featuredRoute,
+  featuredSection,
+  type FeaturedPuzzle,
+} from '@/data/featuredPuzzles.mjs'
 import { BrandMark } from './BrandMark'
 import { Icon } from '@/components/Icon'
 import './Footer.css'
 
-const CHRISTMAS = FEATURED_PUZZLES.filter((f) => f.category === 'christmas')
-const MORE = FEATURED_PUZZLES.filter((f) => f.category !== 'christmas')
+const CHRISTMAS = FEATURED_PUZZLES.filter((f) => featuredSection(f) === 'christmas')
+const MORE = FEATURED_PUZZLES.filter((f) => featuredSection(f) !== 'christmas')
 const HERO = FEATURED_PUZZLES[0]
 
 /** "Christmas Market Jigsaw Puzzle" -> "Christmas Market" for compact link lists. */
@@ -15,11 +21,7 @@ const shortName = (f: FeaturedPuzzle) => f.h1.replace(/ Jigsaw Puzzle$/, '')
 function openPuzzle(e: React.MouseEvent, f: FeaturedPuzzle) {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
   e.preventDefault()
-  useUiStore.getState().applyRoute('puzzle', null, null, 1, {
-    category: f.category,
-    id: f.id,
-    slug: f.slug,
-  })
+  useUiStore.getState().applyRoute('puzzle', null, null, 1, featuredRoute(f))
   window.scrollTo({ top: 0 })
 }
 
@@ -65,7 +67,7 @@ export function Footer() {
             </a>
           </div>
 
-          <PuzzleLinks title="Christmas puzzles" items={CHRISTMAS} />
+          <PuzzleLinks title="Christmas & winter" items={CHRISTMAS} />
           <PuzzleLinks title="More puzzles" items={MORE} />
 
           <nav className="footer-col" aria-label="Play">

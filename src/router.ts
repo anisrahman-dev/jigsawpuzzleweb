@@ -3,7 +3,7 @@
 import { categorySlug, type CategoryNode } from '@/data/categories'
 import type { PuzzleEvent } from '@/data/events'
 import { LANDING_KEYS } from '@/data/landings'
-import { featuredByPath, featuredFor, featuredPath } from '@/data/featuredPuzzles.mjs'
+import { featuredByPath, featuredFor, featuredPath, featuredRoute } from '@/data/featuredPuzzles.mjs'
 import type { View } from '@/store/uiStore'
 
 /** URL path for the custom-puzzle-maker landing page. */
@@ -93,7 +93,7 @@ export function parseRoute(): Route {
   if (path === '/play') return { view: 'play', ...none }
   const featured = featuredByPath(path)
   if (featured) {
-    const puzzle = { category: featured.category, id: featured.id, slug: featured.slug }
+    const puzzle = featuredRoute(featured)
     return { view: 'puzzle', category: null, event: null, page: 1, puzzle, landing: null }
   }
   const slug = decodeURIComponent(path.replace(/^\/+|\/+$/g, ''))
