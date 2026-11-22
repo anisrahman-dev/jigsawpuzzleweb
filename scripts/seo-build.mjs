@@ -557,21 +557,16 @@ function puzzleSitemapEntry(route, im, name) {
   return { loc: abs(route), priority: '0.5', image: { loc: im.url, title: `${name} Jigsaw Puzzle` } }
 }
 
+// Flat sitemap format: one <urlset>, <loc> on every entry and <lastmod> only
+// where a real date exists. No <priority>, no image extension, no index file.
 function urlsetXml(urls) {
-  const hasImages = urls.some((u) => u.image)
   const body = urls
     .map((u) => {
-      const img = u.image
-        ? `<image:image><image:loc>${escHtml(u.image.loc)}</image:loc><image:title>${escHtml(u.image.title)}</image:title></image:image>`
-        : ''
       const lm = u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''
-      return `  <url><loc>${escHtml(u.loc)}</loc>${lm}<priority>${u.priority}</priority>${img}</url>`
+      return `  <url><loc>${escHtml(u.loc)}</loc>${lm}</url>`
     })
     .join('\n')
-  const ns =
-    'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"' +
-    (hasImages ? ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' : '')
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset ${ns}>\n${body}\n</urlset>\n`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`
 }
 
 // ── write helpers ────────────────────────────────────────────────────────
@@ -1283,33 +1278,18 @@ async function main() {
   if (LEGACY_PAGES) console.log(`  ${await buildBlog(template, sitemap)} blog posts`)
   await buildHome(template)
 
-  // ── sitemap (chunked) + index + robots ──────────────────────────────────
-  // Pages and puzzles go in separate files so Search Console reports their
-  // indexing separately. Puzzle files carry Google's image extension.
-  const CHUNK = 25000
-  await fs.mkdir(path.join(DIST, 'sitemaps'), { recursive: true })
-  // Drop sitemap files from a previous run (chunk counts can shrink).
-  for (const f of await fs.readdir(path.join(DIST, 'sitemaps'))) {
-    if (f.endsWith('.xml')) await fs.rm(path.join(DIST, 'sitemaps', f))
-  }
-  const groups = [{ prefix: 'sitemap', urls: sitemap }]
+  // ── sitemap (single flat file) + robots ─────────────────────────────────
+  // Remove the old chunked sitemaps/ folder from previous builds.
+  await fs.rm(path.join(DIST, 'sitemaps'), { recursive: true, force: true })
+  const allUrls = [...sitemap]
   if (!NOINDEX_PUZZLES) {
     puzzleSitemap.sort((a, b) => a.loc.localeCompare(b.loc))
-    groups.push({ prefix: 'puzzles', urls: puzzleSitemap })
+    allUrls.push(...puzzleSitemap)
   }
-  const smFiles = []
-  for (const { prefix, urls } of groups) {
-    for (let i = 0; i < urls.length; i += CHUNK) {
-      const name = `${prefix}-${i / CHUNK + 1}.xml`
-      smFiles.push(name)
-      await fs.writeFile(path.join(DIST, 'sitemaps', name), urlsetXml(urls.slice(i, i + CHUNK)))
-    }
-  }
-  const indexXml =
-    `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-    smFiles.map((f) => `  <sitemap><loc>${abs(`/sitemaps/${f}`)}</loc></sitemap>`).join('\n') +
-    `\n</sitemapindex>\n`
-  await fs.writeFile(path.join(DIST, 'sitemap.xml'), indexXml)
+  // Same URL can be pushed twice (e.g. featured + landing); keep the first.
+  const seen = new Set()
+  const urls = allUrls.filter((u) => (seen.has(u.loc) ? false : seen.add(u.loc)))
+  await fs.writeFile(path.join(DIST, 'sitemap.xml'), urlsetXml(urls))
   await fs.writeFile(
     path.join(DIST, 'robots.txt'),
     `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`,
@@ -1318,7 +1298,7 @@ async function main() {
   console.log(
     `✓ SEO build: ${catCount} category pages, ${puzCount} puzzle pages` +
       `${NOINDEX_PUZZLES ? ' (noindex)' : ''} (${dupCount} canonicalised onto another category), ` +
-      `${sitemap.length} page + ${NOINDEX_PUZZLES ? 0 : puzzleSitemap.length} puzzle/image sitemap URLs in ${smFiles.length} file(s).`,
+      `${urls.length} URLs in sitemap.xml.`,
   )
 }
 
