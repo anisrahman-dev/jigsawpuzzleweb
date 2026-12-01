@@ -1,1 +1,29 @@
-/*    /index.html   200
+# Cloudflare redirects (ported from vercel.json). Static rules first, splats last.
+
+/puzzle/christmas/4705885/christmas-market-by-chriswanders  /christmas/christmas-market-jigsaw-puzzle  301
+/puzzle/christmas/6796079/gingerbread-house-by-flutie8211  /christmas/gingerbread-house-jigsaw-puzzle  301
+/puzzle/christmas/3584366/nutcracker-by-linmarie5  /christmas/nutcracker-jigsaw-puzzle  301
+/puzzle/christmas/1882635/snowman-by-couleur  /christmas/snowman-jigsaw-puzzle  301
+/puzzle/christmas/7590151/santa-claus-by-edyttka1388  /christmas/santa-claus-jigsaw-puzzle  301
+/puzzle/trains/4362166/train-by-sklorg  /trains/steam-train-jigsaw-puzzle  301
+/puzzle/dogs/7991199/dog-by-jaclou-dl  /dogs/dog-jigsaw-puzzle  301
+/puzzle/funny/7991199/dog-by-jaclou-dl  /dogs/dog-jigsaw-puzzle  301
+/puzzle/fish/5975834/fish-by-mjimages  /fish/clownfish-jigsaw-puzzle  301
+/puzzle/castles/532850/fairytale-by-derwiki  /castles/neuschwanstein-castle-jigsaw-puzzle  301
+/puzzle/farms/532850/fairytale-by-derwiki  /castles/neuschwanstein-castle-jigsaw-puzzle  301
+/puzzle/flowers/1719119/sunflowers-by-jillwellington  /flowers/sunflower-jigsaw-puzzle  301
+/puzzle/christmas/7724643/cookies-by-amhnasim  /christmas/christmas-cookies-jigsaw-puzzle  301
+/puzzle/cats/6963164/cat-by-brendan347  /christmas/christmas-cat-jigsaw-puzzle  301
+/puzzle/other-animals/9740970/reindeer-by-xiserge  /animals/reindeer-jigsaw-puzzle  301
+/puzzle/birds/7940556/robin-by-gruendercoach  /birds/robin-jigsaw-puzzle  301
+/puzzle/buildings/2579726/winter-by-axe20  /winter/snowy-cabin-jigsaw-puzzle  301
+/puzzle/houses/2579726/winter-by-axe20  /winter/snowy-cabin-jigsaw-puzzle  301
+/puzzle/*  /  301
+/*-online-free-jigsaw-puzzles  /  301
+/categories  /  301
+/event/*  /  301
+/daily-jigsaw-puzzle  /  301
+/search  /  301
+/blog  /  301
+/blog/*  /  301
+/jigsaw-puzzles-for-kids  /  301

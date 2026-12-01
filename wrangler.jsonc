@@ -1,0 +1,15 @@
+// Cloudflare Workers (static assets) config for jigsawjam.com.
+// `npm run build` writes everything to dist/; Cloudflare serves it as-is.
+{
+  "name": "jigsawpuzzleweb",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // /christmas-jigsaw-puzzles serves christmas-jigsaw-puzzles.html and
+    // /x.html redirects to /x - same as Vercel's "cleanUrls".
+    "html_handling": "auto-trailing-slash",
+    // Any path with no file gets index.html (the React app), like Vercel's
+    // catch-all rewrite.
+    "not_found_handling": "single-page-application"
+  }
+}

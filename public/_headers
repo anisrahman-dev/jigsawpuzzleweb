@@ -1,0 +1,13 @@
+# Vite's JS/CSS file names change on every build, so browsers can keep them forever.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Puzzle photos never change once published - cache them for a week.
+/more/*
+  Cache-Control: public, max-age=604800
+/xmas/*
+  Cache-Control: public, max-age=604800
+
+# Catalog JSON can change between deploys - cache for an hour only.
+/catalog/*
+  Cache-Control: public, max-age=3600
