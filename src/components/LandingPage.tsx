@@ -1,9 +1,11 @@
-// Audience landing page (currently /jigsaw-puzzles-for-seniors). Content comes
-// from src/data/landings.json via the store's landingKey; the puzzles shown are
-// the hand-written puzzle pages, easiest (fewest recommended pieces) first.
+// Landing pages (/jigsaw-puzzles-for-seniors, /christmas-jigsaw-puzzles,
+// /300-piece-jigsaw-puzzles). Content comes from src/data/landings.json via the
+// store's landingKey. A page lists its own puzzle groups when it has them;
+// otherwise every hand-written puzzle page is shown, easiest first.
+// scripts/seo-build.mjs prerenders the same content in the same order.
 import { useEffect } from 'react'
-import { landingByKey } from '@/data/landings'
-import { FEATURED_PUZZLES } from '@/data/featuredPuzzles.mjs'
+import { landingByKey, LANDING_KEYS, type LandingLink } from '@/data/landings'
+import { FEATURED_PUZZLES, featuredBySlug } from '@/data/featuredPuzzles.mjs'
 import { useUiStore } from '@/store/uiStore'
 import { applyLandingHead } from './landingSeo'
 import { FeaturedGrid } from './FeaturedGrid'
@@ -13,6 +15,22 @@ import './GalleryHome.css'
 const EASIEST_FIRST = [...FEATURED_PUZZLES].sort(
   (a, b) => a.recommended.pieces - b.recommended.pieces,
 )
+
+/** Follow a link to another landing page inside the app; anything else loads normally. */
+function openLink(e: React.MouseEvent, l: LandingLink) {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+  const key = l.href.replace(/^\/+/, '')
+  if (key === '') {
+    e.preventDefault()
+    useUiStore.getState().goHome()
+  } else if (key === 'create-a-custom-jigsaw-puzzle') {
+    e.preventDefault()
+    useUiStore.getState().showCustom()
+  } else if (LANDING_KEYS.has(key)) {
+    e.preventDefault()
+    useUiStore.getState().showLanding(key)
+  }
+}
 
 export function LandingPage() {
   const landingKey = useUiStore((s) => s.landingKey)
@@ -47,8 +65,38 @@ export function LandingPage() {
           </p>
         ))}
 
-        <h2 className="section-title ghome-faq-title">Pick a puzzle</h2>
-        <FeaturedGrid items={EASIEST_FIRST} />
+        {landing.groups ? (
+          landing.groups.map((g) => (
+            <div key={g.heading}>
+              <h2 className="section-title ghome-faq-title">{g.heading}</h2>
+              {g.intro ? <p className="ghome-about-lead">{g.intro}</p> : null}
+              <FeaturedGrid items={g.slugs.map(featuredBySlug)} badge={g.badge} />
+            </div>
+          ))
+        ) : (
+          <>
+            <h2 className="section-title ghome-faq-title">Pick a puzzle</h2>
+            <FeaturedGrid items={EASIEST_FIRST} />
+          </>
+        )}
+
+        {landing.sections?.map((s) => (
+          <div key={s.heading}>
+            <h2 className="section-title ghome-faq-title">{s.heading}</h2>
+            {s.paras?.map((p, i) => (
+              <p className="ghome-about-lead" key={i}>
+                {p}
+              </p>
+            ))}
+            {s.items ? (
+              <ul className="ghome-about-lead">
+                {s.items.map((it) => (
+                  <li key={it}>{it}</li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        ))}
 
         <h2 className="section-title ghome-faq-title">Frequently asked questions</h2>
         <dl className="ghome-faq">
@@ -59,6 +107,22 @@ export function LandingPage() {
             </div>
           ))}
         </dl>
+
+        {landing.related ? (
+          <>
+            <h2 className="section-title ghome-faq-title">More ways to play</h2>
+            <ul className="ghome-about-lead">
+              {landing.related.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} onClick={(e) => openLink(e, l)}>
+                    {l.label}
+                  </a>
+                  {l.note ? ` - ${l.note}` : null}
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
       </section>
     </div>
   )

@@ -4,7 +4,29 @@
 import data from './landings.json'
 import type { Difficulty } from '@/types'
 
-export type LandingKind = 'custom' | 'pieces' | 'audience'
+export type LandingKind = 'custom' | 'pieces' | 'audience' | 'topic'
+
+/** A grid of hand-written puzzle pages, picked by slug, in the order given. */
+export interface LandingGroup {
+  heading: string
+  intro?: string
+  slugs: string[]
+  /** Card badge: the recommended piece count (default) or the exact 300-piece grid. */
+  badge?: 'recommended' | 'expert'
+}
+
+/** A headed block of copy: paragraphs, a bullet list, or both. */
+export interface LandingSection {
+  heading: string
+  paras?: string[]
+  items?: string[]
+}
+
+export interface LandingLink {
+  href: string
+  label: string
+  note?: string
+}
 
 export interface Landing {
   /** URL path key (also the slug): `/<key>`. */
@@ -20,6 +42,10 @@ export interface Landing {
   /** Category keys surfaced as internal links. */
   categoryKeys: string[]
   faq: [string, string][]
+  /** Puzzle grids; when absent, every puzzle is shown easiest first. */
+  groups?: LandingGroup[]
+  sections?: LandingSection[]
+  related?: LandingLink[]
 }
 
 const RAW = data as unknown as Record<string, Omit<Landing, 'key'>>

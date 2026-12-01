@@ -54,5 +54,123 @@
         "No. Just open a puzzle in your browser and start - there is no login and nothing to download."
       ]
     ]
+  },
+  "christmas-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Christmas Jigsaw Puzzles Online - No Download | JigsawJam",
+    "h1": "Free Christmas Jigsaw Puzzles",
+    "description": "Play free Christmas jigsaw puzzles online: a Christmas market, a gingerbread house, a nutcracker, a snowman and more. 12 to 300 pieces, no download.",
+    "lead": "Seven free Christmas jigsaw puzzles, each picked by hand and each with its own page: a carousel glowing at a German Christmas market, a gingerbread house in the snow, a nutcracker king, a little snowman, a Santa snow globe, iced Christmas cookies and a black cat climbing a Christmas tree. Play any of them in your browser at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "Every picture has a story, and its page tells it - from where wooden nutcrackers come from to why robins turn up on Christmas cards. Below the Christmas puzzles are three winter pictures that suit the season just as well."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Christmas jigsaw puzzles",
+        "slugs": [
+          "christmas-market-jigsaw-puzzle",
+          "gingerbread-house-jigsaw-puzzle",
+          "nutcracker-jigsaw-puzzle",
+          "snowman-jigsaw-puzzle",
+          "santa-claus-jigsaw-puzzle",
+          "christmas-cookies-jigsaw-puzzle",
+          "christmas-cat-jigsaw-puzzle"
+        ]
+      },
+      {
+        "heading": "Winter puzzles for the holidays",
+        "intro": "Not strictly Christmas, but just right for December: a reindeer, a robin and a cabin in the snow - the kind of pictures that turn up on Christmas cards every year.",
+        "slugs": [
+          "reindeer-jigsaw-puzzle",
+          "robin-jigsaw-puzzle",
+          "snowy-cabin-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which Christmas puzzle should you start with?",
+        "paras": [
+          "For a gentle, cheerful game, start with the gingerbread house, the nutcracker or the snowman. Each has one big, clear subject in bold colours, and each is at its best at 48 pieces.",
+          "For a longer game, try the Santa snow globe or the Christmas market at 108 pieces. Both are full of small, distinct details - candles, baubles, beads and carousel lights - so there is always something to match.",
+          "The Christmas cat and the Christmas cookies look easy but are trickier than they seem. The frosted needles around the cat and the warm brown of the gingerbread repeat across the picture, so you have to look closely at every piece."
+        ]
+      },
+      {
+        "heading": "Christmas puzzles for the whole family",
+        "items": [
+          "Young children: set any puzzle to 12 pieces. The snowman and the gingerbread house are the most fun at this size.",
+          "Grandparents and seniors: 48 pieces makes a relaxed game with pieces big enough to see clearly.",
+          "Puzzle fans: at 300 pieces, the Christmas market's night sky and the rows of cookies become a real challenge.",
+          "Playing together: the puzzles run in any web browser, so the whole family can take turns on a tablet or a laptop."
+        ]
+      },
+      {
+        "heading": "The stories behind the pictures",
+        "items": [
+          "Christmas market: Frankfurt's Christmas market is first mentioned in records from 1393, which makes it one of the oldest in Germany.",
+          "Gingerbread house: gingerbread houses became fashionable in Germany in the 1800s, a trend often linked to the fairy tale of Hansel and Gretel.",
+          "Nutcracker: carved wooden nutcrackers come from the Ore Mountains (Erzgebirge) in eastern Germany, where toymakers began making them in the 1800s.",
+          "Santa snow globe: snow globes were shown at the Paris Exposition of 1878, and around 1900 the Viennese instrument maker Erwin Perzy began producing them.",
+          "Christmas cat: in Icelandic folklore, the Yule Cat prowls the countryside at Christmas looking for anyone who has not been given new clothes.",
+          "Robin: Victorian postmen wore red coats and were nicknamed \"robins\", so early Christmas card artists drew robins delivering the post.",
+          "Reindeer: Santa's reindeer were first named in the 1823 poem \"A Visit from St. Nicholas\", better known as \"'Twas the Night Before Christmas\"."
+        ]
+      },
+      {
+        "heading": "Tips for solving Christmas jigsaw puzzles",
+        "paras": [
+          "Red, green and gold turn up all over a Christmas picture, so sorting by colour alone gets you less far than usual. Sort by texture instead: fir needles, shiny glass, icing and snow each look different even when they are the same colour.",
+          "In night scenes such as the Christmas market, build the brightest lights first. They are easy to spot and give you a frame to fill the dark areas in around.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make a Christmas puzzle from your own photo",
+        "paras": [
+          "Have a favourite photo of your tree, a snowy garden or the family at Christmas? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these Christmas jigsaw puzzles free?",
+        "Yes. Every Christmas jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Which Christmas puzzle is the easiest?",
+        "The gingerbread house, the nutcracker and the snowman. Each has one big, clear subject and is best at 48 pieces - or 12 pieces for young children."
+      ],
+      [
+        "Can I play Christmas jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ],
+      [
+        "Can I make a Christmas jigsaw puzzle from my own photo?",
+        "Yes. Use the custom puzzle maker to turn any photo - your tree, a snowy garden, a family Christmas - into a free online jigsaw puzzle."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/jigsaw-puzzles-for-seniors",
+        "label": "Jigsaw puzzles for seniors",
+        "note": "easy, relaxing picks"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make your own Christmas puzzle",
+        "note": "from a photo of your own"
+      }
+    ]
   }
 }

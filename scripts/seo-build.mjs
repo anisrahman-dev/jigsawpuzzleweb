@@ -17,7 +17,7 @@ import { categoryContext, puzzleCopy } from '../src/data/puzzleCopy.mjs'
 import { POSTS } from './blog-posts.mjs'
 import { categoryCopy } from '../src/data/categoryCopy.mjs'
 import { categoryEditorial, featuredFirst } from '../src/data/categoryEditorial.mjs'
-import { FEATURED_PUZZLES, FEATURED_LINKS, featuredBlurb, featuredCatalog, featuredFor, featuredPath, featuredSection } from '../src/data/featuredPuzzles.mjs'
+import { FEATURED_PUZZLES, FEATURED_LINKS, featuredBadge, featuredBlurb, featuredBySlug, featuredCatalog, featuredFor, featuredPath, featuredSection } from '../src/data/featuredPuzzles.mjs'
 import {
   categoryKeyword,
   categoryKeywordInline,
@@ -809,6 +809,7 @@ async function buildHome(template) {
     `<section><h2>Christmas and winter jigsaw puzzles</h2><ul class="grid">${xmas.map(card).join('')}</ul></section>` +
     `<section><h2>More free jigsaw puzzles</h2><ul class="grid">${more.map(card).join('')}</ul></section>` +
     `<section><h2>More ways to play</h2><ul>` +
+    `<li><a href="/christmas-jigsaw-puzzles">Christmas jigsaw puzzles</a> - every Christmas and winter puzzle in one place.</li>` +
     `<li><a href="/jigsaw-puzzles-for-seniors">Jigsaw puzzles for seniors</a> - easy, relaxing puzzles with large pieces.</li>` +
     `<li><a href="/create-a-custom-jigsaw-puzzle">Make a puzzle from your photo</a> - turn any picture into a free online jigsaw.</li>` +
     `</ul></section>` +
@@ -947,6 +948,41 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
         )
         .join('') +
       `</ul></section>`
+    // Pages with their own puzzle groups (Christmas, 300 piece) list those, in
+    // order, with the badge the group asks for - same as LandingPage.tsx.
+    const groupCards = (l.groups || [])
+      .map(
+        (g) =>
+          `<section><h2>${escHtml(g.heading)}</h2>` +
+          (g.intro ? `<p>${escHtml(g.intro)}</p>` : '') +
+          `<ul class="grid">` +
+          g.slugs
+            .map(featuredBySlug)
+            .map(
+              (fp) =>
+                `<li><a href="${escAttr(featuredPath(fp))}"><img src="${escAttr(fp.thumb)}" width="${fp.width}" height="${fp.height}" alt="${escAttr(fp.alt)}" loading="lazy" />` +
+                `<span>${escHtml(fp.h1)}</span></a><p>${escHtml(featuredBlurb(fp))} ${escHtml(featuredBadge(fp, g.badge))}.</p></li>`,
+            )
+            .join('') +
+          `</ul></section>`,
+      )
+      .join('')
+    const sections = (l.sections || [])
+      .map(
+        (sec) =>
+          `<section><h2>${escHtml(sec.heading)}</h2>` +
+          (sec.paras || []).map((p) => `<p>${escHtml(p)}</p>`).join('') +
+          (sec.items ? `<ul>${sec.items.map((it) => `<li>${escHtml(it)}</li>`).join('')}</ul>` : '') +
+          `</section>`,
+      )
+      .join('')
+    const related = l.related
+      ? `<section><h2>More ways to play</h2><ul>` +
+        l.related
+          .map((r) => `<li><a href="${escAttr(r.href)}">${escHtml(r.label)}</a>${r.note ? ` - ${escHtml(r.note)}` : ''}</li>`)
+          .join('') +
+        `</ul></section>`
+      : ''
     const paras = (l.paras || []).map((p) => `<p>${escHtml(p)}</p>`).join('')
     const faq = (l.faq || [])
       .map(([q, a]) => `<div class="faq-item"><h3>${escHtml(q)}</h3><p>${escHtml(a)}</p></div>`)
@@ -956,8 +992,14 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
       `<h1>${escHtml(l.h1)}</h1>` +
       `<p>${escHtml(l.lead)}</p>` +
       paras +
-      (LEGACY_PAGES ? gallery + `<ul>${catLinks}<li><a href="/categories">All categories</a></li></ul>` : featuredCards) +
+      (LEGACY_PAGES
+        ? gallery + `<ul>${catLinks}<li><a href="/categories">All categories</a></li></ul>`
+        : l.groups
+          ? groupCards
+          : featuredCards) +
+      sections +
       `<section aria-labelledby="landing-faq"><h2 id="landing-faq">Frequently asked questions</h2>${faq}</section>` +
+      related +
       `</main>`
 
     const jsonld = [
@@ -981,6 +1023,16 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
         mainEntity: (l.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
       },
     ]
+    if (l.groups) {
+      const listed = l.groups.flatMap((g) => g.slugs).map(featuredBySlug)
+      jsonld.push({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: l.h1,
+        numberOfItems: listed.length,
+        itemListElement: listed.map((fp, i) => ({ '@type': 'ListItem', position: i + 1, name: fp.h1, url: abs(featuredPath(fp)), image: fp.thumb })),
+      })
+    }
 
     const title = l.title.includes(SITE) ? l.title : `${l.title} | ${SITE}`
     const html = buildHtml(template, {

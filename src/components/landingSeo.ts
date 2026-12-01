@@ -1,5 +1,6 @@
 // Shared head/JSON-LD setup for SEO landing pages (LandingPage + CustomPuzzlePage).
 import type { Landing } from '@/data/landings'
+import { featuredBySlug, featuredPath } from '@/data/featuredPuzzles.mjs'
 import { absUrl, setMeta, setCanonical, setJsonLd, removeJsonLd, resetHead, SITE } from '@/lib/seo'
 
 const LD_ID = 'ld-landing'
@@ -33,7 +34,25 @@ function landingGraph(l: Landing) {
           acceptedAnswer: { '@type': 'Answer', text: a },
         })),
       },
+      ...(l.groups ? [puzzleList(l)] : []),
     ],
+  }
+}
+
+/** The page's puzzles, in the order shown (pages with their own groups only). */
+function puzzleList(l: Landing) {
+  const listed = (l.groups ?? []).flatMap((g) => g.slugs).map(featuredBySlug)
+  return {
+    '@type': 'ItemList',
+    name: l.h1,
+    numberOfItems: listed.length,
+    itemListElement: listed.map((f, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: f.h1,
+      url: absUrl(featuredPath(f)),
+      image: f.thumb,
+    })),
   }
 }
 

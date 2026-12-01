@@ -30,3 +30,5 @@ export declare function featuredBlurb(f: FeaturedPuzzle): string
 export declare function featuredPath(f: FeaturedPuzzle): string
 export declare function featuredByPath(path: string): FeaturedPuzzle | undefined
 export declare function featuredFor(category: string, id: string): FeaturedPuzzle | undefined
+export declare function featuredBySlug(slug: string): FeaturedPuzzle
+export declare function featuredBadge(f: FeaturedPuzzle, mode?: 'recommended' | 'expert'): string

@@ -10,6 +10,8 @@
 // The old generated URL for each photo (/puzzle/<category>/<id>/<name>-by-<author>)
 // permanently redirects here - see vercel.json, which seo-build keeps in sync.
 
+import { fitGrid } from '../engine/fitGrid.mjs'
+
 export const FEATURED_PUZZLES = [
   {
     // Query: "christmas jigsaw puzzles free", "xmas puzzles online".
@@ -1681,6 +1683,7 @@ export const FEATURED_PUZZLES = [
 /** Pages every hand-written puzzle page links to, besides the other puzzles. */
 export const FEATURED_LINKS = [
   { href: '/', label: 'Free online jigsaw puzzles' },
+  { href: '/christmas-jigsaw-puzzles', label: 'Christmas jigsaw puzzles' },
   { href: '/jigsaw-puzzles-for-seniors', label: 'Jigsaw puzzles for seniors' },
   { href: '/create-a-custom-jigsaw-puzzle', label: 'Make a jigsaw puzzle from your own photo' },
 ]
@@ -1735,4 +1738,24 @@ export function featuredByPath(path) {
  */
 export function featuredFor(_category, id) {
   return FEATURED_PUZZLES.find((f) => f.id === String(id))
+}
+
+/** The featured puzzle with this slug; throws so a typo in landings.json fails the build. */
+export function featuredBySlug(slug) {
+  const f = FEATURED_PUZZLES.find((x) => x.slug === slug)
+  if (!f) throw new Error(`no hand-written puzzle page with slug "${slug}"`)
+  return f
+}
+
+/**
+ * Card badge text. "recommended" quotes the page's best piece count; "expert"
+ * quotes the exact grid the game cuts at the 300-piece setting, which depends
+ * on the photo's shape (a 3:2 photo is 21 × 14 = 294 pieces).
+ */
+export function featuredBadge(f, mode = 'recommended') {
+  if (mode === 'expert') {
+    const { cols, rows } = fitGrid(300, f.width, f.height)
+    return `${cols * rows} pieces (${cols} × ${rows})`
+  }
+  return `Best at ${f.recommended.pieces} pieces`
 }

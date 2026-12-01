@@ -147,6 +147,18 @@ export function GalleryHome() {
         <ul className="fhome-ways">
           <li>
             <a
+              href="/christmas-jigsaw-puzzles"
+              onClick={(e) => {
+                e.preventDefault()
+                useUiStore.getState().showLanding('christmas-jigsaw-puzzles')
+              }}
+            >
+              <strong>Christmas jigsaw puzzles</strong>
+              <span>Every Christmas and winter puzzle in one place.</span>
+            </a>
+          </li>
+          <li>
+            <a
               href="/jigsaw-puzzles-for-seniors"
               onClick={(e) => {
                 e.preventDefault()

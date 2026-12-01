@@ -3,6 +3,7 @@
 import { useUiStore } from '@/store/uiStore'
 import { Icon } from '@/components/Icon'
 import {
+  featuredBadge,
   featuredBlurb,
   featuredPath,
   featuredRoute,
@@ -37,7 +38,17 @@ function spans(n: number): { desk: number; phone: number; big: boolean }[] {
   })
 }
 
-export function PuzzleTile({ f, span }: { f: FeaturedPuzzle; span?: ReturnType<typeof spans>[number] }) {
+type BadgeMode = 'recommended' | 'expert'
+
+export function PuzzleTile({
+  f,
+  span,
+  badge = 'recommended',
+}: {
+  f: FeaturedPuzzle
+  span?: ReturnType<typeof spans>[number]
+  badge?: BadgeMode
+}) {
   const style = span
     ? ({ '--span': span.desk, '--span-phone': span.phone } as React.CSSProperties)
     : undefined
@@ -50,7 +61,7 @@ export function PuzzleTile({ f, span }: { f: FeaturedPuzzle; span?: ReturnType<t
       <a href={featuredPath(f)} onClick={(e) => openFeatured(e, f)}>
         <div className="fhome-card-media">
           <img src={f.thumb} alt={f.alt} width={f.width} height={f.height} loading="lazy" />
-          <span className="fhome-badge">Best at {f.recommended.pieces} pieces</span>
+          <span className="fhome-badge">{featuredBadge(f, badge)}</span>
         </div>
         <div className="fhome-card-body">
           <h3>{f.h1}</h3>
@@ -64,12 +75,12 @@ export function PuzzleTile({ f, span }: { f: FeaturedPuzzle; span?: ReturnType<t
   )
 }
 
-export function FeaturedGrid({ items }: { items: FeaturedPuzzle[] }) {
+export function FeaturedGrid({ items, badge }: { items: FeaturedPuzzle[]; badge?: BadgeMode }) {
   const layout = spans(items.length)
   return (
     <ul className="fhome-grid fhome-grid--auto">
       {items.map((f, i) => (
-        <PuzzleTile key={f.slug} f={f} span={layout[i]} />
+        <PuzzleTile key={f.slug} f={f} span={layout[i]} badge={badge} />
       ))}
     </ul>
   )
