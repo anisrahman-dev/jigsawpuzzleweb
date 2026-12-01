@@ -60,6 +60,7 @@ export function LandingPage() {
           </div>
         </div>
         <p className="ghome-about-lead">{landing.lead}</p>
+        {landing.gallery ? <ExtraGallery gallery={landing.gallery} /> : null}
         {landing.paras.map((p, i) => (
           <p className="ghome-about-lead" key={i}>
             {p}
@@ -80,8 +81,6 @@ export function LandingPage() {
             <FeaturedGrid items={EASIEST_FIRST} />
           </>
         )}
-
-        {landing.gallery ? <ExtraGallery gallery={landing.gallery} /> : null}
 
         {landing.sections?.map((s) => (
           <div key={s.heading}>
