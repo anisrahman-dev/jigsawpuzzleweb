@@ -1,10 +1,11 @@
-// "Show N more puzzles" gallery on a landing page (/christmas-jigsaw-puzzles).
+// Extra photo gallery on a landing page (/christmas-jigsaw-puzzles).
 //
-// Deliberately kept out of search: nothing here is in the prerendered HTML, the
-// photo list is only fetched after a click (crawlers don't click), and
-// robots.txt disallows the image folder. Each photo opens straight into the
-// preview -> /play (noindex), so it adds no URLs to the site.
-import { useState } from 'react'
+// Deliberately kept out of search: nothing here is in the prerendered HTML, and
+// robots.txt disallows the gallery folder - including its index.json - so when
+// Googlebot renders the page it can't fetch the list and the grid stays empty.
+// Each photo opens straight into the preview -> /play (noindex), so it adds no
+// URLs to the site.
+import { useEffect, useState } from 'react'
 import { useUiStore } from '@/store/uiStore'
 import type { LandingGallery } from '@/data/landings'
 import type { PuzzleImage } from '@/types'
@@ -35,7 +36,7 @@ export function ExtraGallery({ gallery }: { gallery: LandingGallery }) {
   const [items, setItems] = useState<GalleryItem[] | null>(loaded.get(gallery.base) ?? null)
   const [state, setState] = useState<'idle' | 'loading' | 'error'>('idle')
 
-  const show = async () => {
+  const load = async () => {
     setState('loading')
     try {
       const res = await fetch(`${gallery.base}/index.json`)
@@ -48,6 +49,10 @@ export function ExtraGallery({ gallery }: { gallery: LandingGallery }) {
       setState('error')
     }
   }
+
+  useEffect(() => {
+    if (!loaded.has(gallery.base)) void load()
+  }, [gallery.base])
 
   return (
     <div className="xgal" data-nosnippet>
@@ -75,20 +80,16 @@ export function ExtraGallery({ gallery }: { gallery: LandingGallery }) {
             </li>
           ))}
         </ul>
+      ) : state === 'error' ? (
+        <div className="xgal-cta">
+          <p className="xgal-error">Those puzzles didn't load.</p>
+          <button type="button" className="btn" onClick={load}>
+            Try again
+          </button>
+        </div>
       ) : (
         <div className="xgal-cta">
-          <button
-            type="button"
-            className="btn btn--primary btn--lg"
-            onClick={show}
-            disabled={state === 'loading'}
-          >
-            {state === 'loading' ? <Spinner size={18} /> : null}
-            {gallery.button}
-          </button>
-          {state === 'error' ? (
-            <p className="xgal-error">Those puzzles didn't load. Please try again.</p>
-          ) : null}
+          <Spinner size={28} />
         </div>
       )}
     </div>

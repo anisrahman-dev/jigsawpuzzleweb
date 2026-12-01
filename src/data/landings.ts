@@ -23,15 +23,14 @@ export interface LandingSection {
 }
 
 /**
- * Extra photos loaded only when the visitor clicks a button, from
- * `<base>/index.json` (images at `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`).
- * Kept out of search: not prerendered, and robots.txt disallows `<base>/`.
+ * Extra photos loaded in the browser from `<base>/index.json` (images at
+ * `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`). Kept out of search: not
+ * prerendered, and robots.txt disallows `<base>/`.
  */
 export interface LandingGallery {
   base: string
   heading: string
   intro: string
-  button: string
 }
 
 export interface LandingLink {
