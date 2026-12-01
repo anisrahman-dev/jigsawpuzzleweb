@@ -175,20 +175,6 @@ export function PuzzlePage() {
         <span className="puzpg-sep" aria-hidden="true">
           /
         </span>
-        {categoryNode && !featured ? (
-          <>
-            <button
-              type="button"
-              className="puzpg-crumb"
-              onClick={() => useUiStore.getState().browseCategory(categoryNode)}
-            >
-              {categoryNode.label}
-            </button>
-            <span className="puzpg-sep" aria-hidden="true">
-              /
-            </span>
-          </>
-        ) : null}
         <span className="puzpg-crumb is-current">{featured ? heading : name}</span>
       </nav>
 
@@ -328,7 +314,7 @@ function FeaturedInfo({ featured, onPlay }: { featured: FeaturedPuzzle; onPlay: 
   const go = (e: React.MouseEvent, f: FeaturedPuzzle) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
-    useUiStore.getState().applyRoute('puzzle', null, null, 1, featuredRoute(f))
+    useUiStore.getState().applyRoute('puzzle', featuredRoute(f))
     window.scrollTo({ top: 0 })
   }
   return (

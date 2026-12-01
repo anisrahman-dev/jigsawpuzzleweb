@@ -39,7 +39,6 @@ export function CompletionModal(): React.JSX.Element {
   )
 
   const [dismissed, setDismissed] = useState(false)
-  const playMultiplier = useUiStore((s) => s.playMultiplier)
   const [gained, setGained] = useState(0)
   const awarded = useRef(false)
 
@@ -49,18 +48,18 @@ export function CompletionModal(): React.JSX.Element {
     if (status !== 'solved') setDismissed(false)
   }, [status])
 
-  // Award points once per solve (base = piece count, ×multiplier for events).
+  // Award points once per solve (base = piece count).
   useEffect(() => {
     if (status === 'solved') {
       if (!awarded.current) {
         awarded.current = true
-        setGained(useScoreStore.getState().award(cols * rows, playMultiplier))
+        setGained(useScoreStore.getState().award(cols * rows, 1))
       }
     } else {
       awarded.current = false
       setGained(0)
     }
-  }, [status, cols, rows, playMultiplier])
+  }, [status, cols, rows])
 
   const open = status === 'solved' && !dismissed
 
@@ -117,7 +116,6 @@ export function CompletionModal(): React.JSX.Element {
         <div className="done-points">
           <Icon name="trophy" size={18} />
           <span>+{gained.toLocaleString()} points</span>
-          {playMultiplier > 1 ? <span className="done-bonus">{playMultiplier}× event bonus!</span> : null}
         </div>
 
         <dl className="done-stats">

@@ -21,7 +21,7 @@ const shortName = (f: FeaturedPuzzle) => f.h1.replace(/ Jigsaw Puzzle$/, '')
 function openPuzzle(e: React.MouseEvent, f: FeaturedPuzzle) {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
   e.preventDefault()
-  useUiStore.getState().applyRoute('puzzle', null, null, 1, featuredRoute(f))
+  useUiStore.getState().applyRoute('puzzle', featuredRoute(f))
   window.scrollTo({ top: 0 })
 }
 
