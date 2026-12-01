@@ -429,5 +429,878 @@
         "note": "with the custom puzzle maker"
       }
     ]
+  },
+  "animal-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Animal Jigsaw Puzzles Online - No Download | JigsawJam",
+    "h1": "Free Animal Jigsaw Puzzles",
+    "description": "Play free animal jigsaw puzzles online: lions, tigers, pandas, cats, dogs, rainforest and arctic animals. 12 to 300 pieces, no download, no sign-up.",
+    "lead": "More than 100 free animal jigsaw puzzles to play in your browser: lions and elephants on the savanna, cats curled up in cosy corners, dogs out on country walks, toucans and jaguars in the rainforest, and arctic foxes, penguins and puffins in the snow. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The animal pictures are detailed illustrations rather than photos, painted in rich colour with flowers, streams and other animals filling the background - which makes them especially satisfying to piece together. They come in five themed sets, and below them are five real animal photographs, each with its own page."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Animal photo puzzles with their own story",
+        "intro": "Real photographs, each with its own page about the animal in the picture.",
+        "slugs": [
+          "reindeer-jigsaw-puzzle",
+          "robin-jigsaw-puzzle",
+          "dog-jigsaw-puzzle",
+          "clownfish-jigsaw-puzzle",
+          "christmas-cat-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What's in the animal puzzles",
+        "items": [
+          "Wildlife Wonders: a lion, elephants, a tiger, giraffes, zebras, a red fox, a wolf, a bear, a snow leopard, a panda, a red panda, a koala, kangaroos, otters and more.",
+          "Purrfect Hideaways: cats in their favourite spots - a window seat, a library, a greenhouse, a rose garden, an attic, a kitchen and a seaside wall.",
+          "Paws & Play: dogs out and about - a corgi, a dalmatian, a husky, a beagle, a dachshund, a Bernese mountain dog, a shiba inu, a pug, a samoyed and a retriever.",
+          "Rainforest Rhapsody: a macaw, a toucan, a jaguar, a sloth, a tree frog, a capybara, an orangutan, a hummingbird and a blue morpho butterfly.",
+          "Frost & Fur: animals of the far north - an arctic fox, penguins, a snowy owl, a reindeer, a lynx, a walrus, puffins, bison and a moose."
+        ]
+      },
+      {
+        "heading": "Which animal puzzle should you start with?",
+        "paras": [
+          "For a gentle start, pick a picture with one big animal in the middle, such as the lion, the tiger or the panda. The animal's face and fur give you a clear centre to build out from - try them at 48 pieces.",
+          "The cat and dog sets are ideal for a relaxed game: each picture has a single pet in a bright, cheerful setting. For a real challenge, the rainforest pictures are packed with leaves, flowers and small creatures - set them to 300 pieces for a long, absorbing puzzle."
+        ]
+      },
+      {
+        "heading": "Tips for solving animal jigsaw puzzles",
+        "paras": [
+          "Start with the eyes and face: they are the most recognisable part of any animal and easy to spot on a single piece.",
+          "Fur, feathers and scales each have their own texture, so sort pieces by pattern as well as colour - stripes, spots and feathers rarely look alike even when the colours match.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make an animal puzzle from your own photo",
+        "paras": [
+          "Have a photo of your own cat, dog or horse? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these animal jigsaw puzzles free?",
+        "Yes. Every animal jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Are the animal pictures photos or illustrations?",
+        "The 100 pictures in the five animal sets are detailed illustrations. The reindeer, robin, dog, clownfish and Christmas cat puzzles, which have their own pages, are real photographs."
+      ],
+      [
+        "Which animal puzzle is best for children?",
+        "Any cat or dog picture at 12 pieces. Each has one friendly animal in the middle and bright colours all around, so young children can finish it quickly."
+      ],
+      [
+        "Can I play animal jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/flower-jigsaw-puzzles",
+        "label": "Flower jigsaw puzzles",
+        "note": "gardens, meadows and bouquets"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "waterfalls, mountains and coasts"
+      },
+      {
+        "href": "/summer-jigsaw-puzzles",
+        "label": "Summer jigsaw puzzles",
+        "note": "beaches, picnics and road trips"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/animal",
+      "heading": "100 illustrated animal puzzles",
+      "intro": "Five sets: Wildlife Wonders, Purrfect Hideaways (cats), Paws & Play (dogs), Rainforest Rhapsody and Frost & Fur. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "flower-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Flower Jigsaw Puzzles Online - No Download | JigsawJam",
+    "h1": "Free Flower Jigsaw Puzzles",
+    "description": "Play free flower jigsaw puzzles online: cottage gardens, wildflower meadows, flower markets, tropical blooms and still lifes. 12 to 300 pieces, no download.",
+    "lead": "More than 200 free flower jigsaw puzzles to play in your browser: cottage gardens bursting with roses and foxgloves, secret garden arches, wildflower meadows, flower market stalls, tropical orchids beside waterfalls and gardens under the moon. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The pictures are richly detailed illustrations in eleven themed sets, from blue-and-white china vases full of roses to patterns made of pressed petals. Flowers make some of the most rewarding jigsaw puzzles there are: every petal colour is a clue, and every bloom is a small puzzle of its own."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Flower photo puzzle",
+        "intro": "A real photograph with its own page.",
+        "slugs": [
+          "sunflower-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The flower puzzle sets",
+        "items": [
+          "Cottage Garden Bloom and Cottage Bloom Days: painted cottages and garden paths edged with roses, hydrangeas, foxgloves and lavender.",
+          "Secret Garden Splendor: rose-covered arches, stone steps, round moon gates and hidden garden tables.",
+          "Wildflower Wanderlust: meadows of wildflowers in front of mountains and lakes.",
+          "Tropical Petal Paradise: orchids, hibiscus and birds of paradise around jungle waterfalls.",
+          "Moonlit Botanicals: gardens, glasshouses and water lilies under a full moon.",
+          "Flower Market Mornings: market stalls and glasshouses piled high with buckets of flowers.",
+          "Petals & Porcelain: still lifes of sunflowers, roses and hydrangeas in blue-and-white china.",
+          "Desert in Bloom: poppies, lilies and wildflowers across red desert canyons.",
+          "Water Garden Serenade: ponds, little bridges and lily pads framed by flowers.",
+          "Pressed Petal Treasures: patterns and mandalas made from pressed flowers."
+        ]
+      },
+      {
+        "heading": "Which flower puzzle should you start with?",
+        "paras": [
+          "For an easier game, pick a picture with big blooms and clear shapes, such as the still lifes in Petals & Porcelain, at 48 pieces. A vase of large flowers gives you an obvious place to start.",
+          "The meadows, markets and cottage gardens are full of tiny flowers in every colour - set them to 300 pieces when you want a long, absorbing puzzle. The pressed-petal patterns are the trickiest of all: their designs repeat, so you have to look closely at every piece."
+        ]
+      },
+      {
+        "heading": "Tips for solving flower jigsaw puzzles",
+        "paras": [
+          "Sort by flower first: a pink rose, a purple lavender spike and a blue hydrangea are easy to tell apart, even on a small piece.",
+          "Then build anything with a clear line - paths, walls, window frames or the edge of a vase - and fill the flower beds in around them.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make a flower puzzle from your own photo",
+        "paras": [
+          "Have a photo of your own garden or a favourite bouquet? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these flower jigsaw puzzles free?",
+        "Yes. Every flower jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Are the flower pictures photos or illustrations?",
+        "The 220 pictures in the flower sets are illustrations. The sunflower puzzle, which has its own page, is a real photograph."
+      ],
+      [
+        "Which flower puzzle is the easiest?",
+        "The vases of flowers in Petals & Porcelain. Each has a few big blooms with clear shapes - try them at 48 pieces, or 12 for young children."
+      ],
+      [
+        "Can I play flower jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/animal-jigsaw-puzzles",
+        "label": "Animal jigsaw puzzles",
+        "note": "lions, cats, dogs and more"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "waterfalls, mountains and coasts"
+      },
+      {
+        "href": "/summer-jigsaw-puzzles",
+        "label": "Summer jigsaw puzzles",
+        "note": "beaches, picnics and road trips"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/flower",
+      "heading": "220 illustrated flower puzzles",
+      "intro": "Eleven sets, from Cottage Garden Bloom and Secret Garden Splendor to Moonlit Botanicals, Desert in Bloom and Pressed Petal Treasures. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "landscape-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Landscape Jigsaw Puzzles - Play Online | JigsawJam",
+    "h1": "Free Landscape Jigsaw Puzzles",
+    "description": "Play free landscape jigsaw puzzles online: waterfalls, mountain lakes, canyons, volcanoes, sea cliffs and autumn valleys. 12 to 300 pieces, no download.",
+    "lead": "More than 220 free landscape jigsaw puzzles to play in your browser: waterfalls under the northern lights, mountain lakes, red rock canyons, glowing volcanoes, sea cliffs, misty highlands and rivers winding through autumn valleys. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The scenery comes as richly painted illustrations in eleven themed sets, each with bright wildflowers in front and a wide view behind. Below them are four real photographs of real places, each with its own page."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Landscape photo puzzles",
+        "intro": "Real photographs of real places, each with its own page.",
+        "slugs": [
+          "neuschwanstein-castle-jigsaw-puzzle",
+          "steam-train-jigsaw-puzzle",
+          "reindeer-jigsaw-puzzle",
+          "snowy-cabin-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The landscape puzzle sets",
+        "items": [
+          "Northern Wilds: waterfalls, lakes and the northern lights in wild northern country.",
+          "Alpine Reflections: snowy peaks reflected in clear mountain lakes and rivers.",
+          "Desert Stone Symphony: red rock arches, mesas and canyons at sunset.",
+          "Waterfall Worlds: waterfalls of every size, from jungle cascades to mountain falls.",
+          "Volcanic Frontiers: lava flows, black rock and steaming hot springs.",
+          "Autumn Valleys: red and gold trees along rushing mountain streams.",
+          "Coastal Cliffs: sea stacks, rock arches and turquoise coves.",
+          "Misty Highlands: heather, mist and tumbling highland streams.",
+          "Canyon Light: slot canyons and gorges lit by shafts of light.",
+          "Emerald Wetlands: winding rivers, marshes and lotus ponds.",
+          "Riverland Tapestry: braided rivers and rapids running from the mountains to the forest."
+        ]
+      },
+      {
+        "heading": "Which landscape puzzle should you start with?",
+        "paras": [
+          "For an easier game, choose a scene with a clear horizon and one big landmark - a waterfall, a volcano or a sea arch - at 48 pieces. The sky and the landmark split the picture into areas that are easy to sort.",
+          "The canyons, wetlands and autumn valleys are full of similar colours and fine detail, so save them for 108 or 300 pieces."
+        ]
+      },
+      {
+        "heading": "Tips for solving landscape jigsaw puzzles",
+        "paras": [
+          "Build the horizon early: the line where land meets sky runs right across the picture and ties everything together.",
+          "Water, rock, grass and sky each have their own texture. Sort by texture when the colours repeat, as the reds and oranges do in the canyon pictures.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make a landscape puzzle from your own photo",
+        "paras": [
+          "Have a favourite photo from a hike, a road trip or a holiday? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these landscape jigsaw puzzles free?",
+        "Yes. Every landscape jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Are the landscape pictures photos or illustrations?",
+        "The 220 pictures in the landscape sets are illustrations. Neuschwanstein Castle, the steam train on the Glenfinnan Viaduct, the reindeer in Norway and the snowy cabin, which have their own pages, are real photographs."
+      ],
+      [
+        "Which landscape puzzle is the hardest?",
+        "The slot canyons in Canyon Light and the braided rivers in Riverland Tapestry. Their colours repeat across the whole picture, which makes them a real challenge at 300 pieces."
+      ],
+      [
+        "Can I play landscape jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/animal-jigsaw-puzzles",
+        "label": "Animal jigsaw puzzles",
+        "note": "lions, cats, dogs and more"
+      },
+      {
+        "href": "/flower-jigsaw-puzzles",
+        "label": "Flower jigsaw puzzles",
+        "note": "gardens, meadows and bouquets"
+      },
+      {
+        "href": "/airplane-jigsaw-puzzles",
+        "label": "Airplane jigsaw puzzles",
+        "note": "biplanes, airliners and jets"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/landscape",
+      "heading": "220 illustrated landscape puzzles",
+      "intro": "Eleven sets, from Northern Wilds and Alpine Reflections to Volcanic Frontiers, Canyon Light and Emerald Wetlands. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "airplane-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Airplane Jigsaw Puzzles - Planes & Jets | JigsawJam",
+    "h1": "Free Airplane Jigsaw Puzzles",
+    "description": "Play free airplane jigsaw puzzles online: vintage biplanes, airliners, jets, helicopters, seaplanes and cargo aircraft. 12 to 300 pieces, no download.",
+    "lead": "200 free airplane jigsaw puzzles to play in your browser: vintage biplanes over country fields, airliners above coastlines and city skylines, fighter jets, rescue helicopters, seaplanes in turquoise bays, giant cargo aircraft and air shows trailing coloured smoke. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The aircraft pictures are detailed illustrations in ten themed sets. Every plane sits in a bright, busy scene - mountains, harbours, flowers and runways all around it - so there is far more to piece together than sky."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Prefer trains?",
+        "intro": "A real photograph with its own page: the Jacobite steam train crossing the Glenfinnan Viaduct.",
+        "slugs": [
+          "steam-train-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The airplane puzzle sets",
+        "items": [
+          "Wings of Yesteryear: vintage biplanes and light aircraft on grass airstrips.",
+          "Airliner Atlas: passenger jets over beaches, harbours and cities.",
+          "Rotor Rescue: rescue and firefighting helicopters at work.",
+          "Wild Runways: bush planes on remote mountain and forest airstrips.",
+          "Harbor Wings: seaplanes and floatplanes on lakes and bays.",
+          "Jetstream Thunder: fighter jets over waterfalls, mountains and the northern lights.",
+          "Cargo Titans: big cargo planes being loaded on busy airport aprons.",
+          "Festival of Flight: air shows with aerobatic teams and smoke trails.",
+          "Airport After Dark: airports and planes lit up at night.",
+          "Tomorrow's Wings: futuristic aircraft over dramatic scenery."
+        ]
+      },
+      {
+        "heading": "Which airplane puzzle should you start with?",
+        "paras": [
+          "The plane itself is the easiest place to begin: its outline, windows and markings stand out from the background. For a first try, pick a single aircraft against open sky, like the airliners or the vintage biplanes, at 48 pieces.",
+          "Airport After Dark and Festival of Flight are much busier, with lights, smoke trails and crowds of detail - good choices at 300 pieces."
+        ]
+      },
+      {
+        "heading": "Tips for solving airplane jigsaw puzzles",
+        "paras": [
+          "Build the aircraft first, then the horizon. Plain sky is the hardest part, so leave it for last and sort those pieces by how the colour shades from top to bottom.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make an airplane puzzle from your own photo",
+        "paras": [
+          "Have a photo from a flight, an air show or a day of plane spotting? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these airplane jigsaw puzzles free?",
+        "Yes. Every airplane jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "What kinds of aircraft are there?",
+        "Vintage biplanes, light aircraft, airliners, fighter jets, helicopters, seaplanes, cargo planes and air show teams, plus a set of futuristic designs."
+      ],
+      [
+        "Are the airplane pictures photos?",
+        "No. They are detailed illustrations, painted with plenty of scenery around each aircraft."
+      ],
+      [
+        "Can I play airplane jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "waterfalls, mountains and coasts"
+      },
+      {
+        "href": "/vintage-jigsaw-puzzles",
+        "label": "Classic & vintage jigsaw puzzles",
+        "note": "libraries, travel and tea parties"
+      },
+      {
+        "href": "/fantasy-jigsaw-puzzles",
+        "label": "Fantasy jigsaw puzzles",
+        "note": "cloud palaces and starlit towers"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/airplane",
+      "heading": "200 illustrated airplane puzzles",
+      "intro": "Ten sets, from Wings of Yesteryear and Airliner Atlas to Rotor Rescue, Harbor Wings and Airport After Dark. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "fantasy-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Fantasy Jigsaw Puzzles Online - No Download | JigsawJam",
+    "h1": "Free Fantasy Jigsaw Puzzles",
+    "description": "Play free fantasy jigsaw puzzles online: palaces in the clouds, starlit libraries, moonlit towers and magical kingdoms. 12 to 300 pieces, no download.",
+    "lead": "Free fantasy jigsaw puzzles to play in your browser: palaces floating among the clouds, starlit libraries, golden telescopes, moonlit towers and magical kingdoms under the northern lights. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The Starlit Kingdoms set is painted in deep blues, purples and gold, with clouds, stars and glowing light in every corner. Alongside it are two real places that look as if they came straight out of a fairy tale."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Real-life fairy tales",
+        "intro": "Two photographs with their own pages: Bavaria's fairytale castle and a gingerbread house worthy of Hansel and Gretel.",
+        "slugs": [
+          "neuschwanstein-castle-jigsaw-puzzle",
+          "gingerbread-house-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What's in the fantasy puzzles",
+        "paras": [
+          "Starlit Kingdoms is a set of twenty dreamlike scenes: palaces and staircases floating on clouds, crystal domes, libraries full of old books and brass instruments, giant clocks, and towers lit by the moon, the stars and the northern lights."
+        ]
+      },
+      {
+        "heading": "Which fantasy puzzle should you start with?",
+        "paras": [
+          "Fantasy pictures are full of glowing light and fine detail, so they make long, rewarding puzzles. Start at 48 or 108 pieces to get to know the style, then try 300 pieces for a real challenge.",
+          "Look for the brightest parts first - the moon, lanterns and golden domes - and build outwards from them."
+        ]
+      },
+      {
+        "heading": "Tips for solving fantasy jigsaw puzzles",
+        "paras": [
+          "Many fantasy scenes are blue and purple all over. When colours repeat, sort by texture instead: clouds, stars, stone and books each look different, even in the same shade.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Neuschwanstein: the real fairytale castle",
+        "paras": [
+          "Neuschwanstein Castle in Bavaria was begun in 1869 for King Ludwig II and is often said to have inspired Disney's Sleeping Beauty Castle. Its own puzzle page tells the story behind the picture."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these fantasy jigsaw puzzles free?",
+        "Yes. Every fantasy jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "How many fantasy puzzles are there?",
+        "Twenty illustrated pictures in the Starlit Kingdoms set, plus photo puzzles of Neuschwanstein Castle and a gingerbread house."
+      ],
+      [
+        "Are fantasy jigsaw puzzles hard?",
+        "They can be. The pictures are rich in detail and use a lot of blue and purple, so they are easiest at 48 pieces and a real challenge at 300."
+      ],
+      [
+        "Can I play fantasy jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/vintage-jigsaw-puzzles",
+        "label": "Classic & vintage jigsaw puzzles",
+        "note": "libraries, travel and tea parties"
+      },
+      {
+        "href": "/mystery-jigsaw-puzzles",
+        "label": "Mystery & detective jigsaw puzzles",
+        "note": "clues, masks and a night train"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "waterfalls, mountains and coasts"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/fantasy",
+      "heading": "20 illustrated fantasy puzzles",
+      "intro": "The Starlit Kingdoms set: cloud palaces, moonlit towers and magical libraries. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "vintage-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Classic & Vintage Jigsaw Puzzles | JigsawJam",
+    "h1": "Classic & Vintage Jigsaw Puzzles",
+    "description": "Play free classic and vintage jigsaw puzzles online: cosy libraries, old-style travel, European postcard scenes, tea parties and country cottages. No download.",
+    "lead": "100 free classic jigsaw puzzles with a vintage feel, to play in your browser: cosy fireside libraries, ocean liners and old cars from the golden age of travel, postcard views of Venice, Paris and Rome, elegant afternoon tea tables and flower-filled country cottages. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "These are the kind of pictures that have always made great jigsaw puzzles: warm, detailed and nostalgic, with something to discover in every corner. They are painted illustrations in five themed sets. Below them are three photographs with a classic look of their own."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Classic photo puzzles",
+        "intro": "Real photographs with their own pages: a steam train, a Christmas market carousel and a fairytale castle.",
+        "slugs": [
+          "steam-train-jigsaw-puzzle",
+          "christmas-market-jigsaw-puzzle",
+          "neuschwanstein-castle-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The classic puzzle sets",
+        "items": [
+          "Velvet & Firelight: cosy libraries and drawing rooms with fireplaces, armchairs, books and lamps.",
+          "The Grand Tour: the golden age of travel - grand railway stations, ocean liners, trams and vintage cars.",
+          "Postcards from Europe: Venice canals, Paris cafés near the Eiffel Tower, Rome's Trevi Fountain and old town trams.",
+          "Afternoon Tea Party: tables laid with cakes, teapots and fine china.",
+          "Country Cottage Days: stone and thatched cottages, garden gates, bicycles and lavender."
+        ]
+      },
+      {
+        "heading": "Why classic pictures make great puzzles",
+        "paras": [
+          "Traditional jigsaw pictures are busy in the best way: lots of distinct objects, clear edges and rich colour. A library full of book spines or a tea table covered in cakes gives you hundreds of small details to match, which is exactly what makes a puzzle satisfying."
+        ]
+      },
+      {
+        "heading": "Which classic puzzle should you start with?",
+        "paras": [
+          "The Grand Tour and Postcards from Europe are the friendliest to start with: each picture has a big landmark or vehicle and plenty of sky. Try them at 48 or 108 pieces.",
+          "The libraries and tea parties are packed edge to edge with detail - perfect when you want a long game at 300 pieces."
+        ]
+      },
+      {
+        "heading": "Tips for solving classic jigsaw puzzles",
+        "paras": [
+          "Start with the straight lines: bookshelves, window frames, table edges and railway tracks make natural frames to build within.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these classic jigsaw puzzles free?",
+        "Yes. Every classic jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "What makes a jigsaw puzzle classic?",
+        "Here, classic means the traditional style of jigsaw picture: detailed, nostalgic scenes such as libraries, travel posters, European towns, tea parties and country cottages. Every puzzle is also cut into traditional interlocking pieces."
+      ],
+      [
+        "Are the classic pictures photos or illustrations?",
+        "The 100 pictures in the five classic sets are illustrations. The steam train, Christmas market and Neuschwanstein Castle puzzles, which have their own pages, are real photographs."
+      ],
+      [
+        "Can I play classic jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/mystery-jigsaw-puzzles",
+        "label": "Mystery & detective jigsaw puzzles",
+        "note": "clues, masks and a night train"
+      },
+      {
+        "href": "/fantasy-jigsaw-puzzles",
+        "label": "Fantasy jigsaw puzzles",
+        "note": "cloud palaces and starlit towers"
+      },
+      {
+        "href": "/flower-jigsaw-puzzles",
+        "label": "Flower jigsaw puzzles",
+        "note": "gardens, meadows and bouquets"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/vintage",
+      "heading": "100 illustrated classic puzzles",
+      "intro": "Five sets: Velvet & Firelight, The Grand Tour, Postcards from Europe, Afternoon Tea Party and Country Cottage Days. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "summer-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Summer Jigsaw Puzzles - Play Online | JigsawJam",
+    "h1": "Free Summer Jigsaw Puzzles",
+    "description": "Play free summer jigsaw puzzles online: tropical beaches, lakeside holidays, seaside boardwalks, picnics, road trips and island markets. 12 to 300 pieces.",
+    "lead": "240 free summer jigsaw puzzles to play in your browser: tropical beaches, lakeside cabins and canoes, seaside boardwalks with Ferris wheels, Mediterranean villages, orchard picnics, beach campsites, retro road trips and warm evenings lit by lanterns. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "The pictures are bright, detailed illustrations in twelve themed sets, full of sunshine, flowers and holiday colour - a good way to bring a bit of summer to any time of year. Below them are three summery photographs with their own pages."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Summer photo puzzles",
+        "intro": "Real photographs, each with its own page.",
+        "slugs": [
+          "sunflower-jigsaw-puzzle",
+          "dog-jigsaw-puzzle",
+          "clownfish-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The summer puzzle sets",
+        "items": [
+          "Tropical Paradise: palm-fringed beaches, hammocks, turquoise water and tropical fruit.",
+          "Lakeside Summer: canoes, kayaks, paddleboards and cabins by mountain lakes.",
+          "Golden Countryside: windmills, barns, steam trains and fields of sunflowers.",
+          "Boardwalk Brights: seaside piers, Ferris wheels, beach huts and ice cream stands.",
+          "Mediterranean Mosaic: whitewashed villages, blue doors, harbours and market stalls.",
+          "Orchard Picnic: picnic blankets, fruit baskets and long tables under the trees.",
+          "Coastal Campouts: tents, hammocks and campfires by the sea.",
+          "Firefly Evenings: gardens, gazebos and porches lit by lanterns at dusk.",
+          "Retro Road Trip: classic cars, caravans and roadside fruit stands.",
+          "Backyard Joy: treehouses, paddling pools, garden games and outdoor movie nights.",
+          "Island Market Days: colourful markets full of fruit, baskets, flowers and fabrics.",
+          "Stormlight Summer: rainbows, lighthouses and sunshine after a summer storm."
+        ]
+      },
+      {
+        "heading": "Which summer puzzle should you start with?",
+        "paras": [
+          "For an easy game, pick a beach or lake scene with plenty of sky and water at 48 pieces. The markets, picnics and backyard scenes are packed with small objects - ideal at 300 pieces."
+        ]
+      },
+      {
+        "heading": "Tips for solving summer jigsaw puzzles",
+        "paras": [
+          "Summer pictures share a lot of blue sky and turquoise water. Build the land, boats and buildings first, then sort the blue pieces by shade - sky is usually paler near the horizon and water darker in the foreground.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make a summer puzzle from your own photo",
+        "paras": [
+          "Have a favourite holiday snap from the beach or the lake? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these summer jigsaw puzzles free?",
+        "Yes. Every summer jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Are the summer pictures photos or illustrations?",
+        "The 240 pictures in the summer sets are illustrations. The sunflower, dog and clownfish puzzles, which have their own pages, are real photographs."
+      ],
+      [
+        "Which summer puzzle is the easiest?",
+        "A beach or lake scene with lots of open sky and water, played at 48 pieces - or 12 pieces for young children."
+      ],
+      [
+        "Can I play summer jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/flower-jigsaw-puzzles",
+        "label": "Flower jigsaw puzzles",
+        "note": "gardens, meadows and bouquets"
+      },
+      {
+        "href": "/animal-jigsaw-puzzles",
+        "label": "Animal jigsaw puzzles",
+        "note": "lions, cats, dogs and more"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "waterfalls, mountains and coasts"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/summer",
+      "heading": "240 illustrated summer puzzles",
+      "intro": "Twelve sets, from Tropical Paradise and Lakeside Summer to Boardwalk Brights, Retro Road Trip and Island Market Days. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
+  },
+  "mystery-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Mystery & Detective Jigsaw Puzzles - Free Online | JigsawJam",
+    "h1": "Mystery & Detective Jigsaw Puzzles",
+    "description": "Play free mystery and detective jigsaw puzzles online: a detective's study, a midnight masquerade and a lamplit night train. 12 to 300 pieces, no download.",
+    "lead": "60 free mystery jigsaw puzzles to play in your browser: a detective's study piled with maps, letters and magnifying glasses, a midnight masquerade full of masks and candlelight, and the lamplit carriages of a mysterious night train. Every puzzle can be played at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "These are atmospheric, richly detailed illustrations in three themed sets. They are not mystery puzzles in the sense of a puzzle with no picture - you can always see the finished image in the preview - but scenes full of clues, hidden objects and things to discover."
+    ],
+    "categoryKeys": [],
+    "groups": [],
+    "sections": [
+      {
+        "heading": "The mystery puzzle sets",
+        "items": [
+          "The Detective's Study: detectives at work among maps, letters, pocket watches and magnifying glasses.",
+          "Midnight Masquerade: masks, gowns, jewels and candlelit ballrooms.",
+          "Phantom Express: lamplit carriages, clocks and luggage aboard a night train."
+        ]
+      },
+      {
+        "heading": "Which mystery puzzle should you start with?",
+        "paras": [
+          "The scenes are dark and packed with detail, which makes them some of the most challenging pictures on JigsawJam. Start at 48 or 108 pieces to get used to them, then try 300 pieces.",
+          "Begin with the brightest things - lamps, candles, windows and the moon - and build the darker areas around them."
+        ]
+      },
+      {
+        "heading": "Tips for solving mystery jigsaw puzzles",
+        "paras": [
+          "In dark pictures, colour helps less than usual, so look at shapes and textures: wood grain, paper, velvet, brass and glass all look different up close.",
+          "Keep the preview handy: it shows a faint copy of the finished picture under the pieces, which helps a lot in the shadowy corners."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these mystery jigsaw puzzles free?",
+        "Yes. Every mystery jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Is this a mystery puzzle with no picture?",
+        "No. Every puzzle here shows its picture, and you can turn on the preview at any time. The mystery is in the scenes themselves: detectives, masks, hidden objects and a mysterious night train."
+      ],
+      [
+        "Which mystery puzzle is the hardest?",
+        "The Midnight Masquerade pictures. They are full of deep reds, velvet and sparkling jewels, which makes many pieces look alike - a real test at 300 pieces."
+      ],
+      [
+        "Can I play mystery jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/vintage-jigsaw-puzzles",
+        "label": "Classic & vintage jigsaw puzzles",
+        "note": "libraries, travel and tea parties"
+      },
+      {
+        "href": "/fantasy-jigsaw-puzzles",
+        "label": "Fantasy jigsaw puzzles",
+        "note": "cloud palaces and starlit towers"
+      },
+      {
+        "href": "/300-piece-jigsaw-puzzles",
+        "label": "300 piece jigsaw puzzles",
+        "note": "for a longer challenge"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your photo",
+        "note": "free, and your photo stays on your device"
+      }
+    ],
+    "gallery": {
+      "base": "/app-packs/mystery",
+      "heading": "60 illustrated mystery puzzles",
+      "intro": "Three sets: The Detective's Study, Midnight Masquerade and Phantom Express. Tap any picture, pick your piece count and play.",
+      "portrait": true
+    }
   }
 }

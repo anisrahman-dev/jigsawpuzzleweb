@@ -91,3 +91,24 @@
     gap: 6px;
   }
 }
+
+/* Landing pages built from the app's packs: tall 2:3 art, four per row. */
+.xgal-grid--portrait {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.xgal-grid--portrait .xgal-item {
+  aspect-ratio: 2 / 3;
+}
+@media (max-width: 560px) {
+  .xgal-grid--portrait {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+}
+/* Pack name above each group of pictures */
+.xgal-pack {
+  margin: 22px 0 0;
+  font-size: 1.15rem;
+  color: var(--text);
+}

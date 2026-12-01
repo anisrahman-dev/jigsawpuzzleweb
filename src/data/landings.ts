@@ -23,14 +23,17 @@ export interface LandingSection {
 }
 
 /**
- * Extra photos loaded in the browser from `<base>/index.json` (images at
- * `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`). Kept out of search: not
+ * Extra pictures loaded in the browser from `<base>/index.json` (images at
+ * `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`, or absolute `url`/`thumb`
+ * per item - the app packs on jigsaw.supe-tech.com). Kept out of search: not
  * prerendered, and robots.txt disallows `<base>/`.
  */
 export interface LandingGallery {
   base: string
   heading: string
   intro: string
+  /** Pictures are tall (2:3), so tiles keep that shape. */
+  portrait?: boolean
 }
 
 export interface LandingLink {

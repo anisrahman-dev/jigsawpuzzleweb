@@ -1025,8 +1025,8 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
         mainEntity: (l.faq || []).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
       },
     ]
-    if (l.groups) {
-      const listed = l.groups.flatMap((g) => g.slugs).map(featuredBySlug)
+    const listed = (l.groups || []).flatMap((g) => g.slugs).map(featuredBySlug)
+    if (listed.length) {
       jsonld.push({
         '@context': 'https://schema.org',
         '@type': 'ItemList',
@@ -1348,7 +1348,7 @@ async function main() {
     path.join(DIST, 'robots.txt'),
     // /xmas/ and /more/ hold the browser-loaded photo galleries on the Christmas
     // and home pages, kept out of search on purpose (see ExtraGallery.tsx).
-    `User-agent: *\nAllow: /\nDisallow: /xmas/\nDisallow: /more/\n\nSitemap: ${abs('/sitemap.xml')}\n`,
+    `User-agent: *\nAllow: /\nDisallow: /xmas/\nDisallow: /more/\nDisallow: /app-packs/\n\nSitemap: ${abs('/sitemap.xml')}\n`,
   )
 
   console.log(

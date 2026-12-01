@@ -17,6 +17,18 @@ const HERO = FEATURED_PUZZLES[0]
 /** "Christmas Market Jigsaw Puzzle" -> "Christmas Market" for compact link lists. */
 const shortName = (f: FeaturedPuzzle) => f.h1.replace(/ Jigsaw Puzzle$/, '')
 
+/** Category landing pages built from the app's picture packs. */
+const THEMES: { key: string; label: string }[] = [
+  { key: 'animal-jigsaw-puzzles', label: 'Animal puzzles' },
+  { key: 'flower-jigsaw-puzzles', label: 'Flower puzzles' },
+  { key: 'landscape-jigsaw-puzzles', label: 'Landscape puzzles' },
+  { key: 'summer-jigsaw-puzzles', label: 'Summer puzzles' },
+  { key: 'airplane-jigsaw-puzzles', label: 'Airplane puzzles' },
+  { key: 'fantasy-jigsaw-puzzles', label: 'Fantasy puzzles' },
+  { key: 'vintage-jigsaw-puzzles', label: 'Classic & vintage puzzles' },
+  { key: 'mystery-jigsaw-puzzles', label: 'Mystery puzzles' },
+]
+
 /** Open a hand-written puzzle page inside the app; the real href stays for crawlers. */
 function openPuzzle(e: React.MouseEvent, f: FeaturedPuzzle) {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
@@ -65,6 +77,27 @@ export function Footer() {
 
           <PuzzleLinks title="Christmas & winter" items={CHRISTMAS} />
           <PuzzleLinks title="More puzzles" items={MORE} />
+
+          <nav className="footer-col" aria-label="Puzzle themes">
+            <h2 className="footer-col-title">Puzzle themes</h2>
+            <ul>
+              {THEMES.map((t) => (
+                <li key={t.key}>
+                  <a
+                    href={`/${t.key}`}
+                    onClick={(e) => {
+                      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+                      e.preventDefault()
+                      useUiStore.getState().showLanding(t.key)
+                      window.scrollTo({ top: 0 })
+                    }}
+                  >
+                    {t.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           <nav className="footer-col" aria-label="Play">
             <h2 className="footer-col-title">Play</h2>

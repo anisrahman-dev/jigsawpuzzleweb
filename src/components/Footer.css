@@ -23,8 +23,8 @@
 /* ── Top: brand + 3 columns ────────────────────────────────────────────── */
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
-  gap: 40px;
+  grid-template-columns: minmax(0, 1.3fr) repeat(4, minmax(0, 1fr));
+  gap: 32px;
 }
 
 .footer-brand {
@@ -115,7 +115,7 @@
 /* ── Tablet: brand on its own row, columns below ───────────────────────── */
 @media (max-width: 860px) {
   .footer-top {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 32px 24px;
   }
   .footer-brand {
