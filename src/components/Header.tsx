@@ -39,7 +39,7 @@ export function Header() {
 
         <nav className="header-actions" aria-label="Primary">
           <span className="header-points" title={`${points.toLocaleString()} points`}>
-            <Icon name="trophy" size={16} />
+            <Icon name="trophy" size={22} />
             <span className="header-points-num">{points.toLocaleString()}</span>
           </span>
 
@@ -59,17 +59,21 @@ export function Header() {
 
           <button
             type="button"
-            className={'header-profile' + (initials ? ' header-profile--avatar' : '')}
+            className="header-profile"
             onClick={openProfile}
             aria-label={name.trim() ? `Profile: ${name.trim()}` : 'Profile'}
             title={name.trim() || 'Profile'}
-            style={initials ? { background: avatarColor } : undefined}
           >
             {initials ? (
-              <span className="header-profile-initials">{initials}</span>
+              <span className="header-profile-avatar" style={{ background: avatarColor }}>
+                <span className="header-profile-initials">{initials}</span>
+              </span>
             ) : (
-              <Icon name="user" size={20} />
+              <Icon name="user" size={24} />
             )}
+            <span className="header-profile-label" aria-hidden="true">
+              Profile
+            </span>
           </button>
         </nav>
       </div>

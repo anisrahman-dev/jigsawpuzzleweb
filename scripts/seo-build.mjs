@@ -120,18 +120,20 @@ async function eventNames() {
 // styled just enough to read as a plain page for the moment before React
 // replaces #root (which also disposes of this <style>).
 const PRERENDER_CSS = [
-  '[data-prerender]{max-width:1100px;margin:0 auto;padding:24px 20px;line-height:1.6;color:#1f2328;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
+  // Matches the app's dark navy theme so there is no white flash before React mounts.
+  'body{background:#0f1220}',
+  '[data-prerender]{max-width:1100px;margin:0 auto;padding:24px 20px;line-height:1.6;color:#f4f5fa;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}',
   '[data-prerender] h1{font-size:1.9rem;line-height:1.2;margin:.4em 0}',
   '[data-prerender] h2{font-size:1.3rem;margin:1.4em 0 .4em}',
   '[data-prerender] h3{font-size:1rem;margin:1em 0 .2em}',
-  '[data-prerender] a{color:#1f63c4}',
-  '[data-prerender] nav{font-size:.9rem;color:#5b6470;margin-bottom:.6em}',
+  '[data-prerender] a{color:#ff6386}',
+  '[data-prerender] nav{font-size:.9rem;color:#b9bfd0;margin-bottom:.6em}',
   '[data-prerender] ul.grid,[data-prerender] ul.landing-gallery{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}',
   '[data-prerender] ul.grid img,[data-prerender] ul.landing-gallery img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}',
   '[data-prerender] ul.grid a{display:block;text-decoration:none}',
   '[data-prerender] ul.grid span{display:block;font-size:.9rem;margin-top:.35em}',
-  '[data-prerender] .all-index{display:block;margin:1.6em 0;font-size:.82rem;line-height:1.9;color:#5b6470}',
-  '[data-prerender] .all-index a{color:#5b6470}',
+  '[data-prerender] .all-index{display:block;margin:1.6em 0;font-size:.82rem;line-height:1.9;color:#b9bfd0}',
+  '[data-prerender] .all-index a{color:#b9bfd0}',
   '[data-prerender] > main > img{max-width:100%;height:auto;border-radius:12px}',
 ].join('')
 

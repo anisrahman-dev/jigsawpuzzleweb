@@ -1,51 +1,66 @@
+/* Fredoka (SIL Open Font License), self-hosted: latin subset, weights 500-700. */
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url('/fonts/fredoka-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ───────────────────────────────────────────────────────────────────────────
-   JigsawJam - Design System  ·  "Sunlit Puzzle Table"
-   Warm premium-light theme. Cream paper surfaces, walnut/cork board, marigold→
-   terracotta accent, espresso ink, a refined serif for display. Decorative but
-   restrained. EVERY component styles itself from these tokens & primitives.
+   JigsawJam - Design System  ·  "Night Puzzle Table"
+   Dark navy theme. Navy surfaces, cork board, puzzle-pink accent with cyan and
+   yellow highlights, Fredoka for display. EVERY component styles itself from
+   these tokens & primitives.
    ─────────────────────────────────────────────────────────────────────────── */
 :root {
-  /* ── Surfaces (clean white) ────────────────────────────────────────────── */
-  --bg: #ffffff;            /* page - white */
-  --bg-2: #f5f6f8;          /* faint cool wash */
-  --surface-1: #ffffff;     /* cards - white */
-  --surface-2: #f6f7f9;     /* sunken */
-  --surface-3: #eceef1;     /* pressed / track */
-  --paper-edge: #ffffff;    /* top highlight */
+  color-scheme: dark;
+
+  /* ── Surfaces (deep navy) ──────────────────────────────────────────────── */
+  --bg: #0f1220;            /* page - deep navy */
+  --bg-2: #0b0e19;          /* slightly deeper toward the bottom */
+  --surface-1: #1b2030;     /* cards / panels */
+  --surface-2: #232a3d;     /* raised / hover */
+  --surface-3: #2e364c;     /* pressed / track / dividers */
+  --paper-edge: #1f2536;    /* top highlight */
 
   /* ── Board (classic cork/walnut mat) ───────────────────────────────────── */
   --board-felt: #b8966a;    /* warm cork */
   --board-felt-2: #a07f55;  /* cork shadow */
   --board-rim: #6f5638;     /* walnut rim */
 
-  /* ── Ink (neutral) ─────────────────────────────────────────────────────── */
-  --text: #1f2328;          /* near-black ink */
-  --text-muted: #5b6470;    /* muted slate */
-  --text-faint: #6b7280;    /* faint slate (AA on white) */
+  /* ── Ink (light on navy) ───────────────────────────────────────────────── */
+  --text: #f4f5fa;          /* near-white */
+  --text-muted: #b9bfd0;    /* soft grey-blue */
+  --text-faint: #8f97ab;    /* faint (AA on navy) */
   --on-accent: #ffffff;     /* text on accent */
   --on-board: #f3e7d2;      /* text on board */
 
-  /* ── Accent (marigold → terracotta) ───────────────────────────────────── */
-  --accent: #2f7de0;             /* primary blue */
-  --accent-strong: #1f63c4;
-  --accent-deep: #164ea0;
-  --accent-soft: #d8e8fb;        /* tint fill */
-  --accent-softer: #eef5fe;
-  --accent-ring: rgba(47, 125, 224, 0.45);
+  /* ── Accent (puzzle pink) + highlights (cyan, yellow) ─────────────────── */
+  --accent: #ec3d64;             /* primary pink-red */
+  --accent-strong: #ff6386;      /* links / text on navy */
+  --accent-deep: #d42c53;        /* button gradient end */
+  --accent-soft: rgba(236, 61, 100, 0.22);
+  --accent-softer: rgba(236, 61, 100, 0.12);
+  --accent-ring: rgba(255, 99, 134, 0.55);
+  --cyan: #2ad0ee;
+  --yellow: #f7c531;
 
   /* ── Secondary (sage, for balance) ─────────────────────────────────────── */
-  --sage: #6f9a86;
-  --sage-soft: #e2ece6;
+  --sage: #6fbf9a;
+  --sage-soft: rgba(111, 191, 154, 0.18);
 
   /* ── Semantic ──────────────────────────────────────────────────────────── */
-  --success: #4f9f72;
-  --danger: #cf5a3a;
-  --info: #4a8fc0;
+  --success: #4fc287;
+  --danger: #ff6b5a;
+  --info: #5fb0ea;
 
   /* ── Lines & focus ─────────────────────────────────────────────────────── */
-  --border: rgba(17, 24, 39, 0.12);
-  --border-strong: rgba(17, 24, 39, 0.2);
-  --hairline: rgba(17, 24, 39, 0.07);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --hairline: rgba(255, 255, 255, 0.07);
   --focus-ring: var(--accent-ring);
 
   /* ── Radius ────────────────────────────────────────────────────────────── */
@@ -57,17 +72,17 @@
   --r-pill: 999px;
 
   /* ── Shadow (warm-tinted) ──────────────────────────────────────────────── */
-  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.08);
-  --shadow-sm: 0 2px 6px rgba(17, 24, 39, 0.08);
-  --shadow-md: 0 8px 22px rgba(17, 24, 39, 0.1);
-  --shadow-lg: 0 22px 50px rgba(17, 24, 39, 0.16);
-  --shadow-card: 0 4px 14px rgba(17, 24, 39, 0.1), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 24px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.5);
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.32), 0 1px 0 rgba(255, 255, 255, 0.05) inset;
   --shadow-piece: 0 3px 7px rgba(40, 26, 12, 0.4);
   --shadow-piece-drag: 0 16px 30px rgba(40, 26, 12, 0.5);
 
   /* ── Type ──────────────────────────────────────────────────────────────── */
   --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-display: 'Georgia', 'Iowan Old Style', 'Palatino Linotype', 'Palatino', serif;
+  --font-display: 'Fredoka', 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   /* ── Motion ────────────────────────────────────────────────────────────── */
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
@@ -104,16 +119,18 @@ html[data-text-size='xlarge'] {
 }
 /* Accessibility: high-contrast preference */
 html[data-contrast='high'] {
-  --text: #000000;
-  --text-muted: #2b3138;
-  --text-faint: #3a414a;
-  --border: rgba(17, 24, 39, 0.35);
-  --border-strong: rgba(17, 24, 39, 0.55);
-  --hairline: rgba(17, 24, 39, 0.22);
-  --accent-strong: #14479f;
-  --accent-deep: #0f3576;
-  --surface-2: #eef0f3;
-  --surface-3: #e2e5ea;
+  --bg: #05070d;
+  --bg-2: #05070d;
+  --text: #ffffff;
+  --text-muted: #e1e5ee;
+  --text-faint: #c9cfdb;
+  --border: rgba(255, 255, 255, 0.35);
+  --border-strong: rgba(255, 255, 255, 0.6);
+  --hairline: rgba(255, 255, 255, 0.22);
+  --accent-strong: #ff8aa5;
+  --surface-1: #141927;
+  --surface-2: #1d2436;
+  --surface-3: #2a3248;
 }
 /* Accessibility: reduce-motion preference (manual toggle) */
 html[data-motion='reduce'] *,
@@ -162,7 +179,7 @@ h2,
 h3 {
   font-family: var(--font-display);
   font-weight: 700;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
   color: var(--text);
   margin: 0;
 }
@@ -202,12 +219,12 @@ h3 {
   background: linear-gradient(180deg, var(--accent-strong) 0%, var(--accent-deep) 100%);
   color: var(--on-accent);
   border-color: transparent;
-  box-shadow: 0 6px 16px rgba(31, 99, 196, 0.4), 0 1px 0 rgba(255, 255, 255, 0.22) inset;
+  box-shadow: 0 6px 16px rgba(236, 61, 100, 0.35), 0 1px 0 rgba(255, 255, 255, 0.22) inset;
 }
 .btn--primary:hover {
   filter: brightness(1.06);
   background: linear-gradient(180deg, var(--accent-strong) 0%, var(--accent-deep) 100%);
-  box-shadow: 0 8px 22px rgba(31, 99, 196, 0.48), 0 1px 0 rgba(255, 255, 255, 0.22) inset;
+  box-shadow: 0 8px 22px rgba(236, 61, 100, 0.45), 0 1px 0 rgba(255, 255, 255, 0.22) inset;
 }
 .btn--ghost {
   background: transparent;
@@ -215,7 +232,7 @@ h3 {
   box-shadow: none;
 }
 .btn--ghost:hover {
-  background: rgba(74, 54, 33, 0.07);
+  background: rgba(255, 255, 255, 0.07);
   box-shadow: none;
 }
 .btn--lg {
@@ -284,7 +301,7 @@ h3 {
 .chip.is-active {
   background: var(--accent-soft);
   border-color: var(--accent);
-  color: var(--accent-deep);
+  color: var(--text);
 }
 
 /* ── Display section header (serif, with rule) ───────────────────────────── */

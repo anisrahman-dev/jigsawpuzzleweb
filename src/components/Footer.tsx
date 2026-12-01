@@ -53,17 +53,13 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <BrandMark size={28} />
-            <p className="footer-tagline">
-              Hand-picked jigsaw puzzles, free to play in your browser. No download, no sign-up -
-              just pick a picture and start.
-            </p>
             <a
               className="footer-cta"
               href={featuredPath(HERO)}
               onClick={(e) => openPuzzle(e, HERO)}
             >
-              <Icon name="play" size={16} />
               Play the puzzle of the season
+              <Icon name="arrow-right" size={16} />
             </a>
           </div>
 
@@ -82,7 +78,7 @@ export function Footer() {
                     window.scrollTo({ top: 0 })
                   }}
                 >
-                  Christmas puzzles
+                  Christmas jigsaw puzzles
                 </a>
               </li>
               <li>
@@ -94,7 +90,7 @@ export function Footer() {
                     window.scrollTo({ top: 0 })
                   }}
                 >
-                  300 piece puzzles
+                  300 piece jigsaw puzzles
                 </a>
               </li>
               <li>
@@ -106,7 +102,7 @@ export function Footer() {
                     window.scrollTo({ top: 0 })
                   }}
                 >
-                  Puzzles for adults
+                  Jigsaw puzzles for adults
                 </a>
               </li>
               <li>
@@ -118,7 +114,7 @@ export function Footer() {
                     window.scrollTo({ top: 0 })
                   }}
                 >
-                  Puzzles for seniors
+                  Jigsaw puzzles for seniors
                 </a>
               </li>
               <li>
@@ -130,7 +126,7 @@ export function Footer() {
                     window.scrollTo({ top: 0 })
                   }}
                 >
-                  Make your own puzzle
+                  Make a puzzle from your photo
                 </a>
               </li>
               <li>

@@ -19,32 +19,122 @@
 
 /* ── Intro ─────────────────────────────────────────────────────────────── */
 .fhome-intro {
-  max-width: 68ch;
-  margin-bottom: 28px;
+  margin-bottom: 24px;
 }
 .fhome-intro h1 {
-  font-size: 2.6rem;
+  font-size: 2.7rem;
   line-height: 1.08;
-  margin: 0 0 12px;
+  margin: 0 0 10px;
 }
 .fhome-intro p {
   margin: 0;
-  font-size: 1.12rem;
-  line-height: 1.6;
-  color: var(--text-muted);
+  max-width: 80ch;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+/* ── Three big action tiles ────────────────────────────────────────────── */
+.fhome-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.fhome-action {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 96px;
+  padding: 16px 22px;
+  border-radius: var(--r-md);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  color: var(--text);
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+.fhome-action:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  background: var(--surface-2);
+}
+.fhome-action-label {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.45rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  max-width: 9ch;
+}
+.fhome-action-icon {
+  width: 44px;
+  height: 44px;
+}
+.fhome-action--primary {
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+.fhome-action--primary:hover {
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-deep) 100%);
+  filter: brightness(1.06);
+}
+.fhome-action--primary .fhome-action-icon {
+  color: rgba(255, 255, 255, 0.85);
+}
+/* Coloured underline beneath the label, matching the icon */
+.fhome-action--cyan .fhome-action-label::after,
+.fhome-action--yellow .fhome-action-label::after {
+  content: '';
+  display: block;
+  width: 72%;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 4px;
+}
+.fhome-action--cyan .fhome-action-icon,
+.fhome-way--cyan .fhome-way-icon {
+  color: var(--cyan);
+}
+.fhome-action--cyan .fhome-action-label::after,
+.fhome-way--cyan strong::after {
+  background: var(--cyan);
+}
+.fhome-action--yellow .fhome-action-icon,
+.fhome-way--yellow .fhome-way-icon {
+  color: var(--yellow);
+}
+.fhome-action--yellow .fhome-action-label::after,
+.fhome-way--yellow strong::after {
+  background: var(--yellow);
+}
+
+/* Gallery heading sits a little tighter under the tiles */
+.fhome-more-gallery .xgal {
+  margin-top: 0;
+}
+.fhome-more-gallery .section-title {
+  font-size: 1.85rem;
+}
+.fhome-more-gallery .ghome-about-lead {
+  margin: 6px 0 0;
+  color: var(--text);
 }
 
 /* ── Sections ──────────────────────────────────────────────────────────── */
 .fhome-section {
-  margin-top: 56px;
-}
-.fhome-head {
-  margin-bottom: 18px;
+  margin-top: 40px;
 }
 .fhome-section h2 {
-  font-size: 1.7rem;
+  font-size: 1.85rem;
   line-height: 1.15;
   margin: 0;
+}
+.fhome-section h2.fhome-head {
+  margin-bottom: 16px;
 }
 
 /* ── Puzzle cards ──────────────────────────────────────────────────────── */
@@ -60,15 +150,17 @@
   display: flex;
   flex-direction: column;
   height: 100%;
-  border-radius: var(--r-lg);
+  border-radius: var(--r-md);
   overflow: hidden;
   background: var(--surface-1);
+  border: 1px solid var(--border);
   box-shadow: var(--shadow-sm);
   color: inherit;
   text-decoration: none;
   transition: transform var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
 }
 .fhome-card a:hover {
+  text-decoration: none;
   transform: translateY(-3px);
   box-shadow: var(--shadow-md);
 }
@@ -138,67 +230,138 @@
   font-size: 1.35rem;
 }
 
+/* Home rows: five equal cards per row, compact text */
+.fhome-grid--row {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+.fhome-grid--row .fhome-badge {
+  display: none;
+}
+.fhome-grid--row .fhome-card-body {
+  padding: 10px 12px 12px;
+}
+.fhome-grid--row .fhome-card-body h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+.fhome-grid--row .fhome-card-body p {
+  font-size: 0.82rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+.fhome-grid--row .fhome-card-cta {
+  font-size: 0.86rem;
+}
+
 /* ── More ways to play ─────────────────────────────────────────────────── */
 .fhome-ways {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
 }
-.fhome-ways a {
+.fhome-way {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   height: 100%;
-  padding: 18px 20px;
-  border-radius: var(--r-lg);
-  background: var(--accent-softer);
-  color: inherit;
+  padding: 18px 12px 16px;
+  border-radius: var(--r-md);
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  color: var(--text);
+  text-align: center;
   text-decoration: none;
-  transition: background var(--dur-fast) var(--ease);
+  transition: background var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
 }
-.fhome-ways a:hover {
-  background: var(--accent-soft);
+.fhome-way:hover {
+  text-decoration: none;
+  background: var(--surface-2);
+  transform: translateY(-2px);
 }
-.fhome-ways strong {
-  color: var(--accent-deep);
+.fhome-way strong {
+  font-family: var(--font-display);
+  font-weight: 600;
   font-size: 1.05rem;
+  line-height: 1.2;
 }
-.fhome-ways span {
-  color: var(--text-muted);
-  font-size: 0.95rem;
+.fhome-way strong::after {
+  content: '';
+  display: block;
+  width: 70%;
+  height: 4px;
+  margin: 8px auto 0;
+  border-radius: 4px;
 }
 
-/* ── About + FAQ ───────────────────────────────────────────────────────── */
-.fhome-about {
-  max-width: 75ch;
+/* ── About + FAQ, side by side ─────────────────────────────────────────── */
+.fhome-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 0;
 }
-.fhome-about h2 {
-  margin-bottom: 12px;
+.fhome-split > section {
+  padding: 0 28px;
+}
+.fhome-split > section:first-child {
+  padding-left: 0;
+  border-right: 1px solid var(--border-strong);
+}
+.fhome-split > section:last-child {
+  padding-right: 0;
+}
+.fhome-about h2,
+.fhome-faq-wrap h2 {
+  margin-bottom: 10px;
 }
 .fhome-about p {
   margin: 0 0 12px;
-  color: var(--text-muted);
-  line-height: 1.65;
+  color: var(--text);
+  line-height: 1.6;
 }
 .fhome-faq {
-  margin: 14px 0 0;
-  max-width: 75ch;
+  margin: 0;
 }
 .fhome-faq > div {
-  padding: 14px 0;
-  border-top: 1px solid var(--surface-3);
+  padding: 4px 0 8px;
 }
 .fhome-faq dt {
   font-weight: 700;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 .fhome-faq dd {
   margin: 0;
   color: var(--text-muted);
-  line-height: 1.6;
+  line-height: 1.5;
+}
+
+/* ── Tablet ────────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .fhome-grid--row,
+  .fhome-ways {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fhome-action-label {
+    font-size: 1.15rem;
+  }
+  .fhome-action-icon {
+    width: 34px;
+    height: 34px;
+  }
+  .fhome-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .fhome-split > section,
+  .fhome-split > section:first-child {
+    padding: 0;
+    border-right: 0;
+  }
 }
 
 /* ── Phone ─────────────────────────────────────────────────────────────── */
@@ -216,7 +379,29 @@
     font-size: 1rem;
   }
   .fhome-section {
-    margin-top: 40px;
+    margin-top: 32px;
+  }
+  .fhome-actions {
+    gap: 8px;
+  }
+  .fhome-action {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    justify-content: flex-end;
+    min-height: 0;
+    padding: 12px;
+    gap: 8px;
+  }
+  .fhome-action-label {
+    font-size: 0.95rem;
+  }
+  .fhome-action-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .fhome-grid--row,
+  .fhome-ways {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .fhome-section h2 {
     font-size: 1.4rem;

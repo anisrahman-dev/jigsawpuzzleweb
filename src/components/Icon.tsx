@@ -34,6 +34,9 @@ export type IconName =
   | 'sound-off'
   | 'expand'
   | 'compress'
+  | 'snowflake'
+  | 'camera'
+  | 'senior'
 
 /** Icons that read better as a solid fill than an outline. */
 const FILLED = new Set<IconName>(['play', 'flame', 'sparkle', 'heart', 'puzzle'])
@@ -73,6 +76,12 @@ const PATHS: Record<IconName, string> = {
   expand: 'M8 3H5a2 2 0 0 0-2 2v3 M16 3h3a2 2 0 0 1 2 2v3 M21 16v3a2 2 0 0 1-2 2h-3 M8 21H5a2 2 0 0 1-2-2v-3',
   compress: 'M8 3v3a2 2 0 0 1-2 2H3 M16 3v3a2 2 0 0 0 2 2h3 M21 16h-3a2 2 0 0 0-2 2v3 M3 16h3a2 2 0 0 1 2 2v3',
   lock: 'M5 11h14v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z M8 11V7a4 4 0 0 1 8 0v4',
+  snowflake:
+    'M12 2v20 M3.3 7l17.4 10 M3.3 17l17.4-10 M9.5 3.5L12 6l2.5-2.5 M9.5 20.5L12 18l2.5 2.5 M3.6 10.4L7 9.5 6.1 6.1 M17.9 17.9L17 14.5l3.4-.9 M6.1 17.9L7 14.5l-3.4-.9 M17.9 6.1L17 9.5l3.4.9',
+  camera:
+    'M3 8a2 2 0 0 1 2-2h2.5l1.5-2h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
+  senior:
+    'M10 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M10 8.5l-2.5 5 2.5 1.5v6.5 M10 15l2 6.5 M10 8.5l3 3.5 2.5-1 M15.5 11v10.5',
 }
 
 export interface IconProps {

@@ -6,9 +6,9 @@
   width: 100%;
   height: var(--header-h);
   /* Translucent warm paper + a subtle bottom hairline */
-  background: color-mix(in srgb, var(--surface-1) 78%, transparent);
+  background: color-mix(in srgb, var(--bg) 86%, transparent);
   border-bottom: 1px solid var(--hairline);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) inset, var(--shadow-xs);
+  box-shadow: var(--shadow-xs);
   backdrop-filter: saturate(1.3) blur(12px);
   -webkit-backdrop-filter: saturate(1.3) blur(12px);
 }
@@ -23,41 +23,47 @@
   min-width: 0;
 }
 
-/* Profile - compact round icon button at the far right, muted until hover */
+/* Profile - icon with a small "Profile" label underneath, at the far right */
 .header-profile {
   appearance: none;
   flex: none;
-  width: 40px;
-  height: 40px;
+  min-width: 48px;
+  height: 52px;
+  padding: 2px 6px;
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--border);
-  border-radius: var(--r-pill);
-  background: var(--surface-1);
-  color: var(--text-muted);
+  gap: 2px;
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
   cursor: pointer;
-  box-shadow: var(--shadow-xs);
   transition: transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease),
     color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
 }
 .header-profile:hover {
-  background: var(--surface-2);
-  color: var(--text);
-  border-color: var(--border-strong);
+  background: rgba(255, 255, 255, 0.06);
+}
+.header-profile-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+}
+/* With a name set, the icon becomes a coloured initials circle */
+.header-profile-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--r-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
 }
 .header-profile:active {
   transform: translateY(1px);
-}
-/* Once a name is set, the button becomes a coloured initials avatar */
-.header-profile--avatar {
-  border-color: transparent;
-  color: #fff;
-}
-.header-profile--avatar:hover {
-  /* Inline avatar colour wins over the base hover background; just brighten. */
-  border-color: transparent;
-  filter: brightness(1.06);
 }
 .header-profile-initials {
   font-family: var(--font-display);
@@ -83,10 +89,15 @@
   transition: transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
 }
 .header-brand:hover {
-  background: rgba(74, 54, 33, 0.05);
+  background: rgba(255, 255, 255, 0.06);
 }
 .header-brand:active {
   transform: translateY(1px);
+}
+
+/* Bigger white wordmark on desktop (the dark design leans on it) */
+.header-brand .brand-text {
+  font-size: 1.5rem;
 }
 
 /* ── Right-side actions ───────────────────────────────────────────────────── */
@@ -127,13 +138,10 @@
   justify-content: center;
 }
 
-/* Hairline group separators */
+/* Group separators: just extra space in the dark design */
 .header-divider {
-  width: 1px;
-  height: 24px;
+  width: 6px;
   flex: none;
-  background: var(--border);
-  margin: 0 2px;
 }
 
 /* Points stat - outlined chip reads as a quiet status, not a loud button */
@@ -141,12 +149,10 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 7px 14px;
-  border-radius: var(--r-pill);
-  background: var(--accent-softer);
-  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
-  color: var(--accent-deep);
+  padding: 7px 6px;
+  color: var(--text);
   font-weight: 700;
+  font-size: 1.05rem;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -158,9 +164,9 @@
 .header-textsize-glyph {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   line-height: 1;
-  color: var(--text-muted);
+  color: var(--text);
 }
 .header-textsize:hover .header-textsize-glyph {
   color: var(--text);

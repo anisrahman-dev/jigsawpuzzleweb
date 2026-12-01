@@ -75,7 +75,25 @@ export function PuzzleTile({
   )
 }
 
-export function FeaturedGrid({ items, badge }: { items: FeaturedPuzzle[]; badge?: BadgeMode }) {
+/** `row`: plain grid of up to 5 equal cards per row (home page). */
+export function FeaturedGrid({
+  items,
+  badge,
+  row = false,
+}: {
+  items: FeaturedPuzzle[]
+  badge?: BadgeMode
+  row?: boolean
+}) {
+  if (row) {
+    return (
+      <ul className="fhome-grid fhome-grid--row">
+        {items.map((f) => (
+          <PuzzleTile key={f.slug} f={f} badge={badge} />
+        ))}
+      </ul>
+    )
+  }
   const layout = spans(items.length)
   return (
     <ul className="fhome-grid fhome-grid--auto">

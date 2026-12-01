@@ -54,7 +54,7 @@
 
 .xgal-item:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(17, 24, 39, 0.14);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
 }
 
 .xgal-item:focus-visible {
@@ -68,4 +68,26 @@
 
 [data-motion='reduce'] .xgal-item:hover {
   transform: none;
+}
+
+/* Home page: six square thumbnails per row (4 on tablets, 3 on phones). */
+.xgal-grid--dense {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+.xgal-grid--dense .xgal-item {
+  aspect-ratio: 1 / 1;
+  border-radius: var(--r-sm);
+}
+@media (max-width: 900px) {
+  .xgal-grid--dense {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+@media (max-width: 560px) {
+  .xgal-grid--dense {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
 }

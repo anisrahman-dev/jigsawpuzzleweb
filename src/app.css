@@ -90,7 +90,7 @@ body {
   /* Warm tabletop around the cork board */
   background-color: var(--bg-2);
   background-image:
-    radial-gradient(1000px 540px at 50% -6%, rgba(255, 244, 224, 0.7), transparent 62%),
+    radial-gradient(1000px 540px at 50% -6%, rgba(120, 140, 220, 0.10), transparent 62%),
     linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
 }
 .game-stage.is-panning {
@@ -156,7 +156,7 @@ body {
     filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));
   }
   35% {
-    filter: brightness(1.18) drop-shadow(0 8px 16px rgba(31, 99, 196, 0.55));
+    filter: brightness(1.18) drop-shadow(0 8px 16px rgba(236, 61, 100, 0.5));
   }
   100% {
     filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));

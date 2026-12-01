@@ -5,7 +5,7 @@
   width: 100%;
   background: linear-gradient(180deg, var(--paper-edge), var(--surface-1));
   border-top: 1px solid var(--hairline);
-  box-shadow: 0 -2px 8px rgba(74, 54, 33, 0.06);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .timer-inner {

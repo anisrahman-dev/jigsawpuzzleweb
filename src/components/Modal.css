@@ -13,8 +13,8 @@
   /* Warm dark espresso tint - never pure black - with a soft blur. */
   background: radial-gradient(
     120% 120% at 50% 0%,
-    rgba(58, 44, 29, 0.42),
-    rgba(40, 28, 16, 0.58)
+    rgba(5, 7, 14, 0.62),
+    rgba(3, 4, 9, 0.78)
   );
   -webkit-backdrop-filter: blur(7px) saturate(112%);
   backdrop-filter: blur(7px) saturate(112%);
@@ -30,7 +30,7 @@
   margin: auto;
   padding: 0;
   border-radius: var(--r-xl);
-  box-shadow: var(--shadow-lg), 0 1px 0 rgba(255, 255, 255, 0.85) inset;
+  box-shadow: var(--shadow-lg), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
   outline: none;
   transform-origin: center;
   animation: modal-card-in var(--dur) var(--ease-out-back) both;

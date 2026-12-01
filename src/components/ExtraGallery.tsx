@@ -32,7 +32,8 @@ function toPuzzle(base: string, it: GalleryItem): PuzzleImage {
   }
 }
 
-export function ExtraGallery({ gallery }: { gallery: LandingGallery }) {
+/** `dense`: the home page's 6-column grid of square thumbnails. */
+export function ExtraGallery({ gallery, dense = false }: { gallery: LandingGallery; dense?: boolean }) {
   const [items, setItems] = useState<GalleryItem[] | null>(loaded.get(gallery.base) ?? null)
   const [state, setState] = useState<'idle' | 'loading' | 'error'>('idle')
 
@@ -60,7 +61,7 @@ export function ExtraGallery({ gallery }: { gallery: LandingGallery }) {
       <p className="ghome-about-lead">{gallery.intro}</p>
 
       {items ? (
-        <ul className="xgal-grid">
+        <ul className={dense ? 'xgal-grid xgal-grid--dense' : 'xgal-grid'}>
           {items.map((it) => (
             <li key={it.id}>
               <button
