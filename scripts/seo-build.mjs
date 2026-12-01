@@ -1346,7 +1346,8 @@ async function main() {
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), urlsetXml(urls))
   await fs.writeFile(
     path.join(DIST, 'robots.txt'),
-    `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`,
+    // /xmas/ holds the click-to-load Christmas gallery photos, kept out of search on purpose.
+    `User-agent: *\nAllow: /\nDisallow: /xmas/\n\nSitemap: ${abs('/sitemap.xml')}\n`,
   )
 
   console.log(

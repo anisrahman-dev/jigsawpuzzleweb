@@ -176,7 +176,13 @@
         "label": "Make your own Christmas puzzle",
         "note": "from a photo of your own"
       }
-    ]
+    ],
+    "gallery": {
+      "base": "/xmas",
+      "heading": "200 more Christmas puzzles",
+      "intro": "Want more? Open 200 more Christmas pictures - baubles and ornaments, twinkling lights, Christmas trees, stars, presents, candles and snowy scenes. Tap any picture, pick your piece count and play.",
+      "button": "Show 200 more Christmas puzzles"
+    }
   },
   "300-piece-jigsaw-puzzles": {
     "kind": "pieces",

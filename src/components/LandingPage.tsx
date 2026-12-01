@@ -9,6 +9,7 @@ import { FEATURED_PUZZLES, featuredBySlug } from '@/data/featuredPuzzles.mjs'
 import { useUiStore } from '@/store/uiStore'
 import { applyLandingHead } from './landingSeo'
 import { FeaturedGrid } from './FeaturedGrid'
+import { ExtraGallery } from './ExtraGallery'
 import './GalleryHome.css'
 
 /** Gentlest puzzles first; ties keep their original order. */
@@ -79,6 +80,8 @@ export function LandingPage() {
             <FeaturedGrid items={EASIEST_FIRST} />
           </>
         )}
+
+        {landing.gallery ? <ExtraGallery gallery={landing.gallery} /> : null}
 
         {landing.sections?.map((s) => (
           <div key={s.heading}>

@@ -22,6 +22,18 @@ export interface LandingSection {
   items?: string[]
 }
 
+/**
+ * Extra photos loaded only when the visitor clicks a button, from
+ * `<base>/index.json` (images at `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`).
+ * Kept out of search: not prerendered, and robots.txt disallows `<base>/`.
+ */
+export interface LandingGallery {
+  base: string
+  heading: string
+  intro: string
+  button: string
+}
+
 export interface LandingLink {
   href: string
   label: string
@@ -46,6 +58,7 @@ export interface Landing {
   groups?: LandingGroup[]
   sections?: LandingSection[]
   related?: LandingLink[]
+  gallery?: LandingGallery
 }
 
 const RAW = data as unknown as Record<string, Omit<Landing, 'key'>>

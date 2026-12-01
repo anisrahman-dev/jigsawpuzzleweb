@@ -1,0 +1,72 @@
+/* "Show more puzzles" gallery on a landing page - see ExtraGallery.tsx. */
+.xgal {
+  margin-top: var(--s-6, 32px);
+}
+
+.xgal-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 12px 0 8px;
+}
+
+.xgal-error {
+  color: var(--danger);
+  margin: 0;
+}
+
+.xgal-grid {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .xgal-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+}
+
+.xgal-item {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface-3);
+  cursor: pointer;
+  aspect-ratio: 3 / 2;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.xgal-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.xgal-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(17, 24, 39, 0.14);
+}
+
+.xgal-item:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+[data-motion='reduce'] .xgal-item {
+  transition: none;
+}
+
+[data-motion='reduce'] .xgal-item:hover {
+  transform: none;
+}
