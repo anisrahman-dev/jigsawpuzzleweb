@@ -14,9 +14,18 @@ import {
   featuredSection,
 } from '@/data/featuredPuzzles.mjs'
 import { FeaturedGrid, openFeatured as openPuzzle } from './FeaturedGrid'
+import { ExtraGallery } from './ExtraGallery'
 import './FeaturedHome.css'
 
 const HERO = FEATURED_PUZZLES[0]
+
+/** 100 mixed photos shown under the intro - loaded in the browser, kept out of search (see ExtraGallery). */
+const MORE_GALLERY = {
+  base: '/more',
+  heading: '100 more jigsaw puzzles to play',
+  intro:
+    'Mountains and lakes, castles, waterfalls, foxes, owls and tigers, tulip fields, Venice, Santorini and more. Tap any picture, pick your piece count and play.',
+}
 const CHRISTMAS = FEATURED_PUZZLES.filter((f) => featuredSection(f) === 'christmas' && f !== HERO)
 const MORE = FEATURED_PUZZLES.filter((f) => featuredSection(f) !== 'christmas')
 
@@ -98,6 +107,10 @@ export function GalleryHome() {
           pieces. No download, no sign-up.
         </p>
       </header>
+
+      <section className="fhome-section fhome-more-gallery" aria-label="More jigsaw puzzles">
+        <ExtraGallery gallery={MORE_GALLERY} />
+      </section>
 
       <section className="fhome-hero" aria-label="Featured puzzle">
         <a
