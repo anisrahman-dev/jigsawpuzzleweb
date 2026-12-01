@@ -167,9 +167,130 @@
         "note": "easy, relaxing picks"
       },
       {
+        "href": "/300-piece-jigsaw-puzzles",
+        "label": "300 piece jigsaw puzzles",
+        "note": "for a longer challenge"
+      },
+      {
         "href": "/create-a-custom-jigsaw-puzzle",
         "label": "Make your own Christmas puzzle",
         "note": "from a photo of your own"
+      }
+    ]
+  },
+  "300-piece-jigsaw-puzzles": {
+    "kind": "pieces",
+    "title": "Free 300 Piece Jigsaw Puzzles Online - No Download | JigsawJam",
+    "h1": "Free 300 Piece Jigsaw Puzzles Online",
+    "description": "Play free 300 piece jigsaw puzzles online: Neuschwanstein Castle, a Christmas market, a steam train and more, picked to stay fun at 300 pieces. No download.",
+    "lead": "Free 300 piece jigsaw puzzles to play online, chosen for pictures that are still fun at 300 pieces: Neuschwanstein Castle above the Bavarian forest, a Christmas market glowing at night, the Jacobite steam train crossing the Glenfinnan Viaduct and more. Open a puzzle, choose Expert (300 pieces) and start - no login, no app and nothing to download.",
+    "paras": [
+      "Not every picture makes a good 300 piece puzzle. A photo with a big plain sky or a soft, empty background turns into dozens of near-identical pieces, and the game stops being fun. Every puzzle below has enough detail spread across the whole picture to keep you going all the way to the last piece."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Best puzzles to play at 300 pieces",
+        "intro": "Detailed from corner to corner, so there is always another area to work on. The badge shows the exact grid each picture is cut into.",
+        "badge": "expert",
+        "slugs": [
+          "neuschwanstein-castle-jigsaw-puzzle",
+          "christmas-market-jigsaw-puzzle",
+          "santa-claus-jigsaw-puzzle",
+          "steam-train-jigsaw-puzzle",
+          "sunflower-jigsaw-puzzle",
+          "clownfish-jigsaw-puzzle",
+          "dog-jigsaw-puzzle"
+        ]
+      },
+      {
+        "heading": "Harder 300 piece puzzles",
+        "intro": "These have one tricky area - snow, a pale sky, frosted needles or rows of similar cookies - that you will need to solve by shape. Pick one of these when you want a real challenge.",
+        "badge": "expert",
+        "slugs": [
+          "christmas-cookies-jigsaw-puzzle",
+          "christmas-cat-jigsaw-puzzle",
+          "snowy-cabin-jigsaw-puzzle",
+          "gingerbread-house-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How many pieces is a 300 piece puzzle here?",
+        "paras": [
+          "The game cuts each picture into a grid that matches the photo's shape, so the pieces stay close to square instead of being stretched. That means the 300-piece setting gives you 294 to 300 pieces, depending on the picture.",
+          "Most photos are wider than they are tall (3:2), and they are cut 21 pieces across and 14 down - 294 pieces. Squarer photos, like the Christmas cat and the snowy cabin, are cut 20 × 15 for exactly 300. The clownfish, a wide photo, is cut 23 × 13 for 299. Each card above shows the exact grid."
+        ]
+      },
+      {
+        "heading": "Pictures we don't recommend at 300 pieces",
+        "items": [
+          "Robin: the pale, plain background turns into many near-white pieces. It is at its best at 48 pieces.",
+          "Reindeer: the big, soft sky makes large piece counts slow going. Try 48, or 108 for more of a challenge.",
+          "Snowman: the wide areas of white snow get much harder above 108 pieces.",
+          "Nutcracker: the dark spaces between the Christmas lights get tricky at 300. 48 or 108 pieces suit it better."
+        ]
+      },
+      {
+        "heading": "Tips for solving a 300 piece puzzle online",
+        "items": [
+          "Build the edge first. On a 21 × 14 grid that is 66 edge pieces, and a finished frame tells you exactly how big each area of the picture is.",
+          "Sort the rest by area, not just by colour: sky, buildings, trees, water. Pieces you join stay together and move as a group, so you can build each area on its own and slide it into place.",
+          "Start with the most detailed part of the picture - the castle towers, the carousel lights, the train carriages - and leave plain areas until last, when only a few pieces are left to try.",
+          "Use zoom on smaller screens. With 300 pieces each one is small, so zoom in to place pieces precisely and zoom out to see the whole board.",
+          "Stuck? Turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "New to 300 pieces?",
+        "paras": [
+          "If you usually play smaller puzzles, try a picture at 108 pieces first, then come back and play it at 300 - knowing the picture makes the bigger version much more satisfying. You can switch piece counts on any puzzle at any time, and the custom puzzle maker lets you play your own photo at 300 pieces too."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these 300 piece jigsaw puzzles free?",
+        "Yes. Every puzzle on JigsawJam is free to play online at 300 pieces, with no login, no app and nothing to download."
+      ],
+      [
+        "Does the 300 piece setting give exactly 300 pieces?",
+        "Close to it. Each picture is cut into a grid that matches its shape, so you get 294 to 300 pieces - for example 21 × 14 = 294 for most landscape photos, and 20 × 15 = 300 for squarer ones."
+      ],
+      [
+        "Which 300 piece puzzle is easiest?",
+        "Neuschwanstein Castle and the Christmas market are good first choices: both are full of detail, so every part of the picture looks different and pieces are easier to place."
+      ],
+      [
+        "Can I play a 300 piece puzzle on a phone?",
+        "Yes, but pieces are small on a phone screen. Use zoom to place them precisely, or play on a tablet or computer for a more comfortable game."
+      ],
+      [
+        "Can I make a 300 piece puzzle from my own photo?",
+        "Yes. Upload a picture to the custom puzzle maker and choose 300 pieces. Your photo is turned into a puzzle on your own device and is never uploaded."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/christmas-jigsaw-puzzles",
+        "label": "Christmas jigsaw puzzles",
+        "note": "festive pictures at 12 to 300 pieces"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a 300 piece puzzle from your photo",
+        "note": "with the custom puzzle maker"
+      },
+      {
+        "href": "/jigsaw-puzzles-for-seniors",
+        "label": "Jigsaw puzzles for seniors",
+        "note": "easier, relaxing picks"
       }
     ]
   }

@@ -159,6 +159,18 @@ export function GalleryHome() {
           </li>
           <li>
             <a
+              href="/300-piece-jigsaw-puzzles"
+              onClick={(e) => {
+                e.preventDefault()
+                useUiStore.getState().showLanding('300-piece-jigsaw-puzzles')
+              }}
+            >
+              <strong>300 piece jigsaw puzzles</strong>
+              <span>The best pictures for a long, absorbing challenge.</span>
+            </a>
+          </li>
+          <li>
+            <a
               href="/jigsaw-puzzles-for-seniors"
               onClick={(e) => {
                 e.preventDefault()

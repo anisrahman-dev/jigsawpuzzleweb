@@ -810,6 +810,7 @@ async function buildHome(template) {
     `<section><h2>More free jigsaw puzzles</h2><ul class="grid">${more.map(card).join('')}</ul></section>` +
     `<section><h2>More ways to play</h2><ul>` +
     `<li><a href="/christmas-jigsaw-puzzles">Christmas jigsaw puzzles</a> - every Christmas and winter puzzle in one place.</li>` +
+    `<li><a href="/300-piece-jigsaw-puzzles">300 piece jigsaw puzzles</a> - the best pictures for a long, absorbing challenge.</li>` +
     `<li><a href="/jigsaw-puzzles-for-seniors">Jigsaw puzzles for seniors</a> - easy, relaxing puzzles with large pieces.</li>` +
     `<li><a href="/create-a-custom-jigsaw-puzzle">Make a puzzle from your photo</a> - turn any picture into a free online jigsaw.</li>` +
     `</ul></section>` +
