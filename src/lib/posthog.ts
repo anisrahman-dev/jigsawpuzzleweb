@@ -3,7 +3,7 @@ import type { PostHog } from 'posthog-js'
 // PostHog project token. Like the Firebase config, it is a write-only key
 // meant to ship to every visitor's browser, so hardcoding it is safe and
 // means analytics works on any deploy without configuring env vars.
-const POSTHOG_TOKEN = 'phc_sUDSoVfCbPBADpnsnhVvknBHePZt3jXdaLZHu5YtoAFm'
+const POSTHOG_TOKEN = 'phc_ytZW3K6VNfP9dioWScS8SejD6ZBdvLbtEjd7sGxaXoFv'
 
 type EventParams = Record<string, string | number>
 
