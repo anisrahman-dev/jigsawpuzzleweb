@@ -775,7 +775,7 @@ async function buildHome(template) {
     ],
   }
 
-  const hero = FEATURED_PUZZLES[0]
+  const shareImage = FEATURED_PUZZLES[0].image
   const head = [
     `    <title>${escHtml(HOME_TITLE)}</title>`,
     `    <meta name="description" content="${escAttr(HOME_DESC)}" />`,
@@ -787,25 +787,23 @@ async function buildHome(template) {
     `    <meta property="og:description" content="${escAttr(HOME_DESC)}" />`,
     `    <meta property="og:url" content="${escAttr(abs('/'))}" />`,
     `    <meta property="og:locale" content="en_US" />`,
-    `    <meta property="og:image" content="${escAttr(hero.image)}" />`,
+    `    <meta property="og:image" content="${escAttr(shareImage)}" />`,
     `    <meta name="twitter:card" content="summary_large_image" />`,
     `    <meta name="twitter:title" content="${escAttr(HOME_TITLE)}" />`,
     `    <meta name="twitter:description" content="${escAttr(HOME_DESC)}" />`,
-    `    <meta name="twitter:image" content="${escAttr(hero.image)}" />`,
+    `    <meta name="twitter:image" content="${escAttr(shareImage)}" />`,
     `    <script type="application/ld+json">${ldSafe(graph)}</script>`,
   ].join('\n')
 
   const card = ({ f, path }) =>
     `<li><a href="${escAttr(path)}"><img src="${escAttr(f.thumb)}" width="${f.width}" height="${f.height}" alt="${escAttr(f.alt)}" loading="lazy" />` +
     `<span>${escHtml(f.h1)}</span></a><p>${escHtml(featuredBlurb(f))} Best at ${f.recommended.pieces} pieces.</p></li>`
-  const xmas = items.filter(({ f }) => featuredSection(f) === 'christmas' && f !== hero)
+  const xmas = items.filter(({ f }) => featuredSection(f) === 'christmas')
   const more = items.filter(({ f }) => featuredSection(f) !== 'christmas')
   const faq = HOME_FAQ.map((q) => `<div class="faq-item"><h3>${escHtml(q.q)}</h3><p>${escHtml(q.a)}</p></div>`).join('')
   const body =
     `<main><h1>Free Online Jigsaw Puzzles</h1>` +
     `<p>${FEATURED_PUZZLES.length} hand-picked jigsaw puzzles, each with its own story - from a glowing Christmas market to a steam train in the Scottish Highlands. Free to play in your browser at 12 to 300 pieces. No download, no sign-up.</p>` +
-    `<section><h2>${escHtml(hero.h1)}</h2><a href="${escAttr(featuredPath(hero))}"><img src="${escAttr(hero.thumb)}" width="${hero.width}" height="${hero.height}" alt="${escAttr(hero.alt)}" fetchpriority="high" /></a>` +
-    `<p>${escHtml(featuredBlurb(hero))} Best at ${hero.recommended.pieces} pieces. <a href="${escAttr(featuredPath(hero))}">Play this puzzle</a></p></section>` +
     `<section><h2>Christmas and winter jigsaw puzzles</h2><ul class="grid">${xmas.map(card).join('')}</ul></section>` +
     `<section><h2>More free jigsaw puzzles</h2><ul class="grid">${more.map(card).join('')}</ul></section>` +
     `<section><h2>More ways to play</h2><ul>` +

@@ -34,60 +34,6 @@
   color: var(--text-muted);
 }
 
-/* ── Hero ──────────────────────────────────────────────────────────────── */
-.fhome-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  align-items: center;
-  gap: 32px;
-  padding: 16px;
-  border-radius: var(--r-xl);
-  background: var(--surface-1);
-  box-shadow: var(--shadow-md);
-}
-.fhome-hero-media {
-  display: block;
-  border-radius: var(--r-lg);
-  overflow: hidden;
-  background: var(--surface-2);
-}
-.fhome-hero-media img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  transition: transform var(--dur-slow) var(--ease);
-}
-.fhome-hero-media:hover img {
-  transform: scale(1.03);
-}
-.fhome-hero-body {
-  padding: 8px 16px 8px 0;
-}
-.fhome-hero-body h2 {
-  font-size: 2rem;
-  line-height: 1.12;
-  margin: 0 0 12px;
-}
-.fhome-hero-body p {
-  margin: 0 0 12px;
-  color: var(--text-muted);
-  line-height: 1.6;
-  font-size: 1.05rem;
-}
-.fhome-hero-meta {
-  font-size: 0.92rem !important;
-  font-weight: 600;
-}
-.fhome-hero-btn {
-  margin-top: 8px;
-  display: inline-flex;
-  gap: 8px;
-  align-items: center;
-  text-decoration: none;
-}
-
 /* ── Sections ──────────────────────────────────────────────────────────── */
 .fhome-section {
   margin-top: 56px;
@@ -255,18 +201,6 @@
   line-height: 1.6;
 }
 
-/* ── Tablet ────────────────────────────────────────────────────────────── */
-@media (max-width: 820px) {
-  .fhome-hero {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 12px;
-  }
-  .fhome-hero-body {
-    padding: 0 8px 8px;
-  }
-}
-
 /* ── Phone ─────────────────────────────────────────────────────────────── */
 @media (max-width: 600px) {
   .fhome {
@@ -280,13 +214,6 @@
   }
   .fhome-intro p {
     font-size: 1rem;
-  }
-  .fhome-hero-body h2 {
-    font-size: 1.5rem;
-  }
-  .fhome-hero-btn {
-    width: 100%;
-    justify-content: center;
   }
   .fhome-section {
     margin-top: 40px;
@@ -333,8 +260,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fhome-card a,
-  .fhome-hero-media img {
+  .fhome-card a {
     transition: none;
   }
   .fhome-card a:hover {

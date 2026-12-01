@@ -1,23 +1,19 @@
 // Home page: the 10 hand-written puzzle pages (src/data/featuredPuzzles.mjs),
-// a featured hero, two card rows, a few other ways to play, and the FAQ.
+// two card rows, a few other ways to play, and the FAQ.
 // The prerender step (buildHome in scripts/seo-build.mjs) emits the same
 // content as static HTML from the same data modules.
 import { useEffect } from 'react'
 import { useUiStore } from '@/store/uiStore'
 import { SITE, absUrl, setMeta, setCanonical, setJsonLd, removeJsonLd, resetHead } from '@/lib/seo'
-import { Icon } from '@/components/Icon'
 import { HOME_TITLE, HOME_DESC, HOME_FAQ } from '@/data/homeCopy.mjs'
 import {
   FEATURED_PUZZLES,
-  featuredBlurb,
   featuredPath,
   featuredSection,
 } from '@/data/featuredPuzzles.mjs'
 import { FeaturedGrid, openFeatured as openPuzzle } from './FeaturedGrid'
 import { ExtraGallery } from './ExtraGallery'
 import './FeaturedHome.css'
-
-const HERO = FEATURED_PUZZLES[0]
 
 /** 100 mixed photos shown under the intro - loaded in the browser, kept out of search (see ExtraGallery). */
 const MORE_GALLERY = {
@@ -26,7 +22,7 @@ const MORE_GALLERY = {
   intro:
     'Mountains and lakes, castles, waterfalls, foxes, owls and tigers, tulip fields, Venice, Santorini and more. Tap any picture, pick your piece count and play.',
 }
-const CHRISTMAS = FEATURED_PUZZLES.filter((f) => featuredSection(f) === 'christmas' && f !== HERO)
+const CHRISTMAS = FEATURED_PUZZLES.filter((f) => featuredSection(f) === 'christmas')
 const MORE = FEATURED_PUZZLES.filter((f) => featuredSection(f) !== 'christmas')
 
 /** schema.org @graph: WebSite, Organization, WebPage, the featured puzzles, FAQ. */
@@ -110,31 +106,6 @@ export function GalleryHome() {
 
       <section className="fhome-section fhome-more-gallery" aria-label="More jigsaw puzzles">
         <ExtraGallery gallery={MORE_GALLERY} />
-      </section>
-
-      <section className="fhome-hero" aria-label="Featured puzzle">
-        <a
-          className="fhome-hero-media"
-          href={featuredPath(HERO)}
-          onClick={(e) => openPuzzle(e, HERO)}
-          tabIndex={-1}
-          aria-hidden="true"
-        >
-          <img src={HERO.thumb} alt="" width={HERO.width} height={HERO.height} />
-        </a>
-        <div className="fhome-hero-body">
-          <span className="fhome-eyebrow">Puzzle of the season</span>
-          <h2>{HERO.h1}</h2>
-          <p>{featuredBlurb(HERO)}</p>
-          <p className="fhome-hero-meta">Best at {HERO.recommended.pieces} pieces · free · no download</p>
-          <a
-            className="btn btn--primary btn--lg fhome-hero-btn"
-            href={featuredPath(HERO)}
-            onClick={(e) => openPuzzle(e, HERO)}
-          >
-            <Icon name="play" size={18} /> Play this puzzle
-          </a>
-        </div>
       </section>
 
       <section className="fhome-section" aria-labelledby="fhome-xmas">
