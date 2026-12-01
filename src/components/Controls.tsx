@@ -5,6 +5,7 @@ import { usePrefsStore } from '@/store/prefsStore'
 import { useUiStore } from '@/store/uiStore'
 import { playToggle } from '@/lib/sound'
 import './Controls.css'
+import { trackEvent } from '@/lib/firebase'
 
 interface ControlsProps {
   /** Whether the Fullscreen API is available (hide the control if not). */
@@ -22,9 +23,16 @@ export function Controls({ canFullscreen, isFullscreen, onToggleFullscreen }: Co
   const [confirmingShuffle, setConfirmingShuffle] = useState(false)
 
   const goHome = (): void => useUiStore.getState().goHome()
-  const togglePreview = (): void => usePuzzleStore.getState().toggleGhost()
-  const toggleHideTimer = (): void => usePrefsStore.getState().toggleHideTimer()
+  const togglePreview = (): void => {
+    trackEvent('puzzle_tool', { tool: 'preview' })
+    usePuzzleStore.getState().toggleGhost()
+  }
+  const toggleHideTimer = (): void => {
+    trackEvent('puzzle_tool', { tool: 'timer' })
+    usePrefsStore.getState().toggleHideTimer()
+  }
   const toggleSound = (): void => {
+    trackEvent('puzzle_tool', { tool: 'sound' })
     const willEnable = !usePrefsStore.getState().soundEnabled
     usePrefsStore.getState().toggleSound()
     if (willEnable) playToggle() // audible confirmation when turning sound on
@@ -37,6 +45,7 @@ export function Controls({ canFullscreen, isFullscreen, onToggleFullscreen }: Co
       return
     }
     setConfirmingShuffle(false)
+    trackEvent('puzzle_tool', { tool: 'shuffle' })
     usePuzzleStore.getState().scatter()
   }
 
@@ -94,7 +103,10 @@ export function Controls({ canFullscreen, isFullscreen, onToggleFullscreen }: Co
               type="button"
               className="btn btn--sm controls-tool controls-tool--toggle"
               aria-pressed={isFullscreen}
-              onClick={onToggleFullscreen}
+              onClick={() => {
+                trackEvent('puzzle_tool', { tool: 'fullscreen' })
+                onToggleFullscreen?.()
+              }}
               title={isFullscreen ? 'Exit full screen' : 'Full screen'}
             >
               <Icon name={isFullscreen ? 'compress' : 'expand'} size={18} />

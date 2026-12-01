@@ -7,6 +7,7 @@ import { useScoreStore } from '@/store/scoreStore'
 import { Modal } from './Modal'
 import { Icon } from '@/components/Icon'
 import './CompletionModal.css'
+import { trackEvent } from '@/lib/firebase'
 
 /** Local "m:ss" formatter for the final elapsed time (NOT useTimer). */
 function formatElapsed(ms: number): string {
@@ -73,11 +74,13 @@ export function CompletionModal(): React.JSX.Element {
   ]
 
   const handlePlayAgain = (): void => {
+    trackEvent('play_again')
     usePuzzleStore.getState().scatter()
     setDismissed(true)
   }
 
   const handleBackToGallery = (): void => {
+    trackEvent('back_to_gallery')
     useUiStore.getState().goHome()
   }
 

@@ -2,6 +2,7 @@
 // Lives inside the PreviewModal on a warm paper card; each option is a
 // chip-like card showing the difficulty label and an approximate piece count.
 import { useUiStore } from '@/store/uiStore'
+import { trackEvent } from '@/lib/firebase'
 import { DIFFICULTIES } from '@/engine/grid'
 import type { Difficulty } from '@/types'
 import './DifficultyPicker.css'
@@ -10,6 +11,7 @@ export function DifficultyPicker() {
   const difficulty = useUiStore((s) => s.difficulty)
 
   const select = (key: Difficulty): void => {
+    if (key !== useUiStore.getState().difficulty) trackEvent('difficulty_select', { difficulty: key })
     useUiStore.getState().setDifficulty(key)
   }
 

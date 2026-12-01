@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import type { Difficulty, PuzzleImage } from '@/types'
 import type { GalleryPuzzle } from '@/data/gallery'
 import { parseRoute, puzzleSlug, type PuzzleRef } from '@/router'
+import { trackEvent } from '@/lib/firebase'
 
 export type View = 'home' | 'play' | 'puzzle' | 'landing' | 'custom'
 
@@ -68,18 +69,21 @@ export const useUiStore = create<UiState>((set) => ({
   setView: (view) => set({ view }),
   selectImage: (selectedImage) => set({ selectedImage }),
   setDifficulty: (difficulty) => set({ difficulty }),
-  startPuzzle: (img, difficulty) =>
+  startPuzzle: (img, difficulty) => {
+    trackEvent('puzzle_play_click', { puzzle_id: img.id, difficulty })
     set({
       selectedImage: img,
       difficulty,
       view: 'play',
       showPreview: false,
       previewImage: null,
-    }),
+    })
+  },
   goHome: () => set({ view: 'home', landingKey: null }),
   showLanding: (landingKey) => set({ view: 'landing', landingKey }),
   showCustom: () => set({ view: 'custom', landingKey: 'create-a-custom-jigsaw-puzzle' }),
-  viewPuzzle: (puzzle) =>
+  viewPuzzle: (puzzle) => {
+    trackEvent('puzzle_open', { puzzle_id: puzzle.id, source: 'detail_page' })
     set({
       view: 'puzzle',
       detailPuzzle: puzzle,
@@ -88,7 +92,8 @@ export const useUiStore = create<UiState>((set) => ({
         id: puzzle.id.replace(/^[a-z]-/, ''),
         slug: puzzleSlug(puzzle.slugTitle, puzzle.author),
       },
-    }),
+    })
+  },
   setDetailPuzzle: (detailPuzzle) => set({ detailPuzzle }),
   applyRoute: (view, puzzle = null, landing = null) =>
     set((s) => ({
@@ -100,7 +105,10 @@ export const useUiStore = create<UiState>((set) => ({
         puzzle && s.detailPuzzle && s.detailPuzzle.id === `c-${puzzle.id}` ? s.detailPuzzle : null,
     })),
 
-  openPreview: (img) => set({ previewImage: img, showPreview: true }),
+  openPreview: (img) => {
+    trackEvent('puzzle_open', { puzzle_id: img.id, source: 'preview' })
+    set({ previewImage: img, showPreview: true })
+  },
   closePreview: () => set({ showPreview: false }),
 
   openSettings: () => set({ showSettings: true }),

@@ -11,6 +11,7 @@ import { FEATURED_PUZZLES } from '@/data/featuredPuzzles.mjs'
 import { FeaturedGrid } from './FeaturedGrid'
 import './GalleryHome.css'
 import './CustomPuzzlePage.css'
+import { trackEvent } from '@/lib/firebase'
 
 const KEY = 'create-a-custom-jigsaw-puzzle'
 
@@ -35,6 +36,7 @@ export function CustomPuzzlePage() {
       return
     }
     setBusy(true)
+    trackEvent('custom_upload', { file_type: file.type, kb: Math.round(file.size / 1024) })
     const url = URL.createObjectURL(file)
     const probe = new Image()
     probe.onload = () => {

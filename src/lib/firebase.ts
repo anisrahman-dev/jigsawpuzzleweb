@@ -17,6 +17,8 @@ const firebaseConfig = {
 
 let app: FirebaseApp | undefined
 let analytics: Analytics | undefined
+type EventParams = Record<string, string | number>
+const pending: Array<[string, EventParams | undefined]> = []
 
 // Only initialize in the browser where Analytics is supported (skips the
 // Node-based SSR/prerender build).
@@ -24,7 +26,11 @@ if (typeof window !== 'undefined') {
   app = initializeApp(firebaseConfig)
   isSupported()
     .then((supported) => {
-      if (supported && app) analytics = getAnalytics(app)
+      if (supported && app) {
+        analytics = getAnalytics(app)
+        // Flush events sent before Analytics finished loading.
+        for (const [name, params] of pending.splice(0)) trackEvent(name, params)
+      }
     })
     .catch(() => {
       /* Analytics unsupported (e.g. SSR/prerender, blocked) — ignore. */
@@ -33,13 +39,32 @@ if (typeof window !== 'undefined') {
 
 /** Send a custom Analytics event. No-op when Analytics isn't available
  *  (SSR/prerender, ad-blockers, unsupported browsers). */
-export function trackEvent(name: string, params?: Record<string, string | number>): void {
-  if (!analytics) return
+export function trackEvent(name: string, params?: EventParams): void {
+  if (!analytics) {
+    if (typeof window !== 'undefined' && pending.length < 50) pending.push([name, params])
+    return
+  }
   try {
     logEvent(analytics, name, params)
   } catch {
     /* never let analytics break the game */
   }
+}
+
+// `human_interaction`: sent once per page load, on the visitor's first real
+// tap, click, key press, scroll or wheel. Bots that only fetch the page never
+// send it. `ms_to_interact` is how long after load it happened.
+if (typeof window !== 'undefined') {
+  const loadedAt = performance.now()
+  const types = ['pointerdown', 'touchstart', 'keydown', 'wheel', 'scroll'] as const
+  const onFirst = (e: Event): void => {
+    for (const t of types) window.removeEventListener(t, onFirst, true)
+    trackEvent('human_interaction', {
+      interaction_type: e.type,
+      ms_to_interact: Math.round(performance.now() - loadedAt),
+    })
+  }
+  for (const t of types) window.addEventListener(t, onFirst, { capture: true, passive: true })
 }
 
 export { app, analytics }

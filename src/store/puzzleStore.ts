@@ -324,6 +324,12 @@ export const usePuzzleStore = create<PuzzleState>((set, get) => ({
       pieces: state.pieces.length,
     }
     if (state.moves === 0) trackEvent('puzzle_start', eventParams)
+    // 25/50/75% milestones, measured by how many pieces are joined together.
+    const before = progressPercent(state.pieces.length, Object.keys(state.groups).length)
+    const after = progressPercent(state.pieces.length, ids.length)
+    for (const m of [25, 50, 75]) {
+      if (before < m && after >= m) trackEvent('puzzle_progress', { ...eventParams, percent: m })
+    }
     if (solved && state.status !== 'solved') {
       const seconds = state.startedAt ? Math.round((Date.now() - state.startedAt) / 1000) : 0
       trackEvent('puzzle_complete', { ...eventParams, moves: state.moves + 1, seconds })
@@ -334,3 +340,25 @@ export const usePuzzleStore = create<PuzzleState>((set, get) => ({
 
   reset: () => set({ ...initial }),
 }))
+
+/** Share of the puzzle assembled: 0 with every piece loose, 100 when it is one group. */
+function progressPercent(totalPieces: number, groupCount: number): number {
+  if (totalPieces <= 1) return 100
+  return Math.round(((totalPieces - groupCount) / (totalPieces - 1)) * 100)
+}
+
+// `puzzle_leave`: the player closed or left the tab part-way through a puzzle.
+if (typeof window !== 'undefined') {
+  window.addEventListener('pagehide', () => {
+    const s = usePuzzleStore.getState()
+    if (s.status !== 'playing' || s.moves === 0) return
+    trackEvent('puzzle_leave', {
+      puzzle_id: s.image?.id ?? 'unknown',
+      difficulty: s.difficulty,
+      pieces: s.pieces.length,
+      percent: progressPercent(s.pieces.length, Object.keys(s.groups).length),
+      moves: s.moves,
+      seconds: s.startedAt ? Math.round((Date.now() - s.startedAt) / 1000) : 0,
+    })
+  })
+}
