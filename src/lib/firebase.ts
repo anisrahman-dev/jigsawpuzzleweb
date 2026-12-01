@@ -1,5 +1,5 @@
 import { initializeApp, type FirebaseApp } from 'firebase/app'
-import { getAnalytics, isSupported, type Analytics } from 'firebase/analytics'
+import { getAnalytics, isSupported, logEvent, type Analytics } from 'firebase/analytics'
 
 // Firebase web app config. These values are public by design — they ship to
 // every visitor's browser — so hardcoding them is safe and means Analytics
@@ -29,6 +29,17 @@ if (typeof window !== 'undefined') {
     .catch(() => {
       /* Analytics unsupported (e.g. SSR/prerender, blocked) — ignore. */
     })
+}
+
+/** Send a custom Analytics event. No-op when Analytics isn't available
+ *  (SSR/prerender, ad-blockers, unsupported browsers). */
+export function trackEvent(name: string, params?: Record<string, string | number>): void {
+  if (!analytics) return
+  try {
+    logEvent(analytics, name, params)
+  } catch {
+    /* never let analytics break the game */
+  }
 }
 
 export { app, analytics }

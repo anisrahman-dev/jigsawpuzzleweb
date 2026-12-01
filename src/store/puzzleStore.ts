@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import type { Difficulty, GameStatus, Group, Piece, PuzzleImage } from '@/types'
 import { buildPuzzleShapes, type PuzzleShapes } from '@/engine/pieceGeometry'
 import { fitBoard, fitGrid, presetFor } from '@/engine/grid'
+import { trackEvent } from '@/lib/firebase'
 
 export interface SetupArgs {
   image: PuzzleImage
@@ -315,6 +316,18 @@ export const usePuzzleStore = create<PuzzleState>((set, get) => ({
       // Pulse the (possibly merged) group when a placement actually connected.
       lastSnap: didSnap ? { groupId: g.id, at: Date.now() } : state.lastSnap,
     })
+
+    // Analytics: a real player moves pieces; bots that only load the page don't.
+    const eventParams = {
+      puzzle_id: state.image?.id ?? 'unknown',
+      difficulty: state.difficulty,
+      pieces: state.pieces.length,
+    }
+    if (state.moves === 0) trackEvent('puzzle_start', eventParams)
+    if (solved && state.status !== 'solved') {
+      const seconds = state.startedAt ? Math.round((Date.now() - state.startedAt) / 1000) : 0
+      trackEvent('puzzle_complete', { ...eventParams, moves: state.moves + 1, seconds })
+    }
   },
 
   toggleGhost: () => set((s) => ({ showGhost: !s.showGhost })),
