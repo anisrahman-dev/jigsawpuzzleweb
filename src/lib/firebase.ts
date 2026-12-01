@@ -1,5 +1,6 @@
 import { initializeApp, type FirebaseApp } from 'firebase/app'
 import { getAnalytics, isSupported, logEvent, type Analytics } from 'firebase/analytics'
+import { capturePosthog } from './posthog'
 
 // Firebase web app config. These values are public by design — they ship to
 // every visitor's browser — so hardcoding them is safe and means Analytics
@@ -29,7 +30,7 @@ if (typeof window !== 'undefined') {
       if (supported && app) {
         analytics = getAnalytics(app)
         // Flush events sent before Analytics finished loading.
-        for (const [name, params] of pending.splice(0)) trackEvent(name, params)
+        for (const [name, params] of pending.splice(0)) sendToFirebase(name, params)
       }
     })
     .catch(() => {
@@ -37,9 +38,14 @@ if (typeof window !== 'undefined') {
     })
 }
 
-/** Send a custom Analytics event. No-op when Analytics isn't available
- *  (SSR/prerender, ad-blockers, unsupported browsers). */
+/** Send a custom event to Firebase Analytics and PostHog. No-op where they
+ *  aren't available (SSR/prerender, ad-blockers, unsupported browsers). */
 export function trackEvent(name: string, params?: EventParams): void {
+  capturePosthog(name, params)
+  sendToFirebase(name, params)
+}
+
+function sendToFirebase(name: string, params?: EventParams): void {
   if (!analytics) {
     if (typeof window !== 'undefined' && pending.length < 50) pending.push([name, params])
     return
