@@ -1685,6 +1685,7 @@ export const FEATURED_LINKS = [
   { href: '/', label: 'Free online jigsaw puzzles' },
   { href: '/christmas-jigsaw-puzzles', label: 'Christmas jigsaw puzzles' },
   { href: '/300-piece-jigsaw-puzzles', label: '300 piece jigsaw puzzles' },
+  { href: '/jigsaw-puzzles-for-adults', label: 'Jigsaw puzzles for adults' },
   { href: '/jigsaw-puzzles-for-seniors', label: 'Jigsaw puzzles for seniors' },
   { href: '/create-a-custom-jigsaw-puzzle', label: 'Make a jigsaw puzzle from your own photo' },
 ]

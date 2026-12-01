@@ -288,9 +288,140 @@
         "note": "with the custom puzzle maker"
       },
       {
+        "href": "/jigsaw-puzzles-for-adults",
+        "label": "Jigsaw puzzles for adults",
+        "note": "real photographs, 12 to 300 pieces"
+      },
+      {
         "href": "/jigsaw-puzzles-for-seniors",
         "label": "Jigsaw puzzles for seniors",
         "note": "easier, relaxing picks"
+      }
+    ]
+  },
+  "jigsaw-puzzles-for-adults": {
+    "kind": "audience",
+    "title": "Free Jigsaw Puzzles for Adults - No Download | JigsawJam",
+    "h1": "Free Jigsaw Puzzles for Adults",
+    "description": "Free jigsaw puzzles for adults to play online without downloading: real photos of castles, Christmas markets, steam trains and more, from 12 to 300 pieces.",
+    "lead": "Free online jigsaw puzzles for adults, made from real photographs: Neuschwanstein Castle above the Bavarian forest, the Jacobite steam train crossing the Glenfinnan Viaduct, a Christmas market glowing at night, a clownfish on a coral reef and more. Play in your browser at 12 to 300 pieces, without downloading anything and without an account.",
+    "paras": [
+      "Every puzzle is hand-picked and has its own page about the picture - where it was taken, the story behind it, the best piece count and how to solve it. Choose a quick one for a short break, or settle in with a bigger one for the evening."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Puzzles to settle into",
+        "intro": "Detailed pictures that are best at 108 pieces and still rewarding at 300 - for an evening, a quiet weekend morning or a long train journey.",
+        "slugs": [
+          "neuschwanstein-castle-jigsaw-puzzle",
+          "steam-train-jigsaw-puzzle",
+          "christmas-market-jigsaw-puzzle",
+          "sunflower-jigsaw-puzzle",
+          "clownfish-jigsaw-puzzle",
+          "dog-jigsaw-puzzle",
+          "santa-claus-jigsaw-puzzle",
+          "snowy-cabin-jigsaw-puzzle",
+          "christmas-cat-jigsaw-puzzle",
+          "christmas-cookies-jigsaw-puzzle"
+        ]
+      },
+      {
+        "heading": "Quick puzzles for a short break",
+        "intro": "One clear subject and bold colours, at their best at 48 pieces - a few relaxing minutes between other things.",
+        "slugs": [
+          "robin-jigsaw-puzzle",
+          "reindeer-jigsaw-puzzle",
+          "gingerbread-house-jigsaw-puzzle",
+          "nutcracker-jigsaw-puzzle",
+          "snowman-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Real photographs, not cartoons",
+        "paras": [
+          "Many free puzzle sites lean on clip art and cartoon scenes. Every puzzle here is a high-resolution photograph, chosen because it makes a good jigsaw: areas that each look different, so you can tell where a piece belongs by looking at it.",
+          "Each picture also comes with something to read. The steam train page explains the Glenfinnan Viaduct and the Jacobite line; the castle page tells the story of King Ludwig II's Neuschwanstein; the Christmas market page goes back to Frankfurt's market of 1393. It makes the puzzle more than a picture."
+        ]
+      },
+      {
+        "heading": "Choose your challenge",
+        "items": [
+          "12 pieces - a two-minute warm-up, or a game to share with a child.",
+          "48 pieces - a relaxed puzzle for a short break.",
+          "108 pieces - the sweet spot for most pictures: enough to get absorbed in, without becoming a chore.",
+          "300 pieces - a long, absorbing game where the plain areas have to be solved by shape. Most pictures are cut 21 × 14 (294 pieces), squarer ones 20 × 15 (300)."
+        ]
+      },
+      {
+        "heading": "Why adults play jigsaw puzzles",
+        "paras": [
+          "A jigsaw asks for just enough attention to crowd out everything else, without asking you to hurry. You look, sort, try a piece, and the picture slowly comes together - a small, steady sense of progress that many people find relaxing at the end of the day.",
+          "It is also easy to pick up and put down. Play one puzzle with your morning coffee, use one as a short break between tasks, or work through a 300-piece picture together with someone on the sofa."
+        ]
+      },
+      {
+        "heading": "No download, no account",
+        "items": [
+          "Nothing to install: the puzzles run in your web browser on a computer, tablet or phone.",
+          "No sign-up and no email address. Your points and profile are kept only in your own browser.",
+          "Make a puzzle from your own photo with the custom puzzle maker - the photo is turned into a puzzle on your device and never uploaded."
+        ]
+      },
+      {
+        "heading": "Make it as calm as you like",
+        "items": [
+          "Relaxed mode hides the timer, so there is no clock running while you play.",
+          "Turn on the preview to see a faint copy of the finished picture under the pieces.",
+          "Zoom in to place small pieces precisely, and zoom out to see the whole board.",
+          "In Settings you can make text larger, switch to high contrast, reduce motion and turn sound effects off."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these jigsaw puzzles for adults really free?",
+        "Yes. Every puzzle on JigsawJam is free to play online - no subscription, no account and nothing to download."
+      ],
+      [
+        "Can I play without downloading anything?",
+        "Yes. The puzzles run in your web browser, so there is no app to install. Open a puzzle and start."
+      ],
+      [
+        "Do I need to sign up?",
+        "No. There is no login and no email address. Your points and profile are stored only in your own browser."
+      ],
+      [
+        "Which puzzles are the most challenging?",
+        "Play any of the detailed pictures at 300 pieces. The Christmas cookies, the Christmas cat, the snowy cabin and the gingerbread house are the hardest at that size, because each has an area you have to solve by shape."
+      ],
+      [
+        "Can I turn off the timer?",
+        "Yes. Switch on Relaxed mode in Settings to hide the timer and play with no clock running."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/",
+        "label": "All free jigsaw puzzles",
+        "note": "every hand-picked puzzle on JigsawJam"
+      },
+      {
+        "href": "/300-piece-jigsaw-puzzles",
+        "label": "300 piece jigsaw puzzles",
+        "note": "the best pictures for a long challenge"
+      },
+      {
+        "href": "/christmas-jigsaw-puzzles",
+        "label": "Christmas jigsaw puzzles",
+        "note": "festive pictures for December"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make a puzzle from your own photo",
+        "note": "with the custom puzzle maker"
       }
     ]
   }

@@ -132,11 +132,6 @@
       "permanent": true
     },
     {
-      "source": "/jigsaw-puzzles-for-adults",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/jigsaw-puzzles-for-kids",
       "destination": "/",
       "permanent": true

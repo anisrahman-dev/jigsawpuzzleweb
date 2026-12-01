@@ -171,6 +171,18 @@ export function GalleryHome() {
           </li>
           <li>
             <a
+              href="/jigsaw-puzzles-for-adults"
+              onClick={(e) => {
+                e.preventDefault()
+                useUiStore.getState().showLanding('jigsaw-puzzles-for-adults')
+              }}
+            >
+              <strong>Jigsaw puzzles for adults</strong>
+              <span>Real photographs, from a short break to a long evening.</span>
+            </a>
+          </li>
+          <li>
+            <a
               href="/jigsaw-puzzles-for-seniors"
               onClick={(e) => {
                 e.preventDefault()

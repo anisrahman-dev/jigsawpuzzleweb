@@ -99,6 +99,18 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/jigsaw-puzzles-for-adults"
+                  onClick={(e) => {
+                    e.preventDefault()
+                    useUiStore.getState().showLanding('jigsaw-puzzles-for-adults')
+                    window.scrollTo({ top: 0 })
+                  }}
+                >
+                  Puzzles for adults
+                </a>
+              </li>
+              <li>
+                <a
                   href="/jigsaw-puzzles-for-seniors"
                   onClick={(e) => {
                     e.preventDefault()
