@@ -22,7 +22,7 @@ const HERO = FEATURED_PUZZLES[0]
 /** 100 mixed photos shown under the intro - loaded in the browser, kept out of search (see ExtraGallery). */
 const MORE_GALLERY = {
   base: '/more',
-  heading: '100 more jigsaw puzzles to play',
+  heading: 'Pick a puzzle to play',
   intro:
     'Mountains and lakes, castles, waterfalls, foxes, owls and tigers, tulip fields, Venice, Santorini and more. Tap any picture, pick your piece count and play.',
 }
