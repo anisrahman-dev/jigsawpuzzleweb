@@ -106,35 +106,30 @@
   opacity: 0.85;
 }
 
-/* Phones: tighter so four fit comfortably side by side. */
+/* Phones: the piece count goes under the name, so each option needs only one
+   word of width and the text can stay readable instead of shrinking. */
 @media (max-width: 460px) {
   .diffpick {
     gap: 8px;
   }
   .diffpick-grid {
-    gap: 2px;
+    gap: 3px;
     padding: 4px;
+    border-radius: 18px;
   }
   .diffpick-option {
-    padding: 0 2px;
-    height: 42px;
+    flex-direction: column;
     gap: 3px;
+    padding: 0 2px;
+    height: 52px;
+    border-radius: 14px;
   }
   .diffpick-name {
-    font-size: 0.84rem;
+    font-size: 0.9rem;
   }
   .diffpick-count {
-    font-size: 0.74rem;
-  }
-}
-
-/* Narrowest phones (≤380px). */
-@media (max-width: 380px) {
-  .diffpick-name {
-    font-size: 0.78rem;
-  }
-  .diffpick-count {
-    font-size: 0.7rem;
+    top: 0;
+    font-size: 0.76rem;
   }
 }
 

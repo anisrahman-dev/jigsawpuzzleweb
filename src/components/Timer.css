@@ -129,3 +129,11 @@
     transition: none;
   }
 }
+
+/* ── Phone held sideways: a slimmer status bar ─────────────────────────────── */
+@media (orientation: landscape) and (max-height: 500px) {
+  .timer-inner {
+    padding: 4px 14px;
+    min-height: 0;
+  }
+}

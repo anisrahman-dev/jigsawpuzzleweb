@@ -184,3 +184,15 @@ body {
     text-align: center;
   }
 }
+
+/* ── Phone held sideways ───────────────────────────────────────────────────── */
+/* A landscape phone has only ~300-360px of height. While playing, drop the
+   site header (Gallery in the toolbar leads back) so the board gets that room. */
+@media (orientation: landscape) and (max-height: 500px) {
+  body:has(.game) .header-bar {
+    display: none;
+  }
+  .game {
+    min-height: 100dvh;
+  }
+}

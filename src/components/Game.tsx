@@ -13,6 +13,10 @@ import { CompletionModal } from './CompletionModal'
 import { ZoomControls } from './ZoomControls'
 import { Spinner } from './Spinner'
 
+// The board needs room to build. 200px tall lets it start on a phone held
+// sideways (even an iPhone SE, ~225px of play area) - the board scales to fit.
+const MIN_STAGE_H = 200
+
 type LoadState = 'idle' | 'loading' | 'ready' | 'error'
 
 /** Orchestrates a single play session: load image → build puzzle → render board. */
@@ -64,7 +68,7 @@ export function Game() {
 
   // Build the puzzle once the image is loaded and we know the surface size.
   useEffect(() => {
-    if (!selectedImage || !img || size.width < 320 || size.height < 320) return
+    if (!selectedImage || !img || size.width < 320 || size.height < MIN_STAGE_H) return
     const key = `${selectedImage.id}|${difficulty}`
     if (setupKey.current === key) return
     setupKey.current = key

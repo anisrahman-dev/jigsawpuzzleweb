@@ -134,11 +134,31 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px 20px;
   }
-  .footer-col:last-child {
+  /* Themes and Play are full width with their links in two columns. */
+  .footer-col--wide {
     grid-column: 1 / -1;
   }
-  .footer-col:last-child ul {
+  .footer-col--wide ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+  /* Finger-sized tap targets (about 40px tall) instead of tight text lines. */
+  .footer-col-title {
+    margin-bottom: 4px;
+  }
+  .footer-col ul {
+    gap: 0;
+  }
+  .footer-col a,
+  .footer-col button {
+    display: block;
+    width: 100%;
+    padding: 9px 0;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+  .footer-cta {
+    padding: 8px 0;
   }
   .footer-bottom {
     flex-direction: column;

@@ -70,7 +70,7 @@ export function Footer() {
           <PuzzleLinks title="Christmas & winter" items={CHRISTMAS} />
           <PuzzleLinks title="More puzzles" items={MORE} />
 
-          <nav className="footer-col" aria-label="Puzzle themes">
+          <nav className="footer-col footer-col--wide" aria-label="Puzzle themes">
             <h2 className="footer-col-title">Puzzle themes</h2>
             <ul>
               {THEMES.map((t) => (
@@ -91,7 +91,7 @@ export function Footer() {
             </ul>
           </nav>
 
-          <nav className="footer-col" aria-label="Play">
+          <nav className="footer-col footer-col--wide" aria-label="Play">
             <h2 className="footer-col-title">Play</h2>
             <ul>
               <li>
