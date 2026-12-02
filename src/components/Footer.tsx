@@ -1,6 +1,7 @@
 import { useUiStore } from '@/store/uiStore'
 import {
   FEATURED_PUZZLES,
+  THEME_LINKS,
   featuredPath,
   featuredRoute,
   featuredSection,
@@ -18,16 +19,7 @@ const HERO = FEATURED_PUZZLES[0]
 const shortName = (f: FeaturedPuzzle) => f.h1.replace(/ Jigsaw Puzzle$/, '')
 
 /** Category landing pages built from the app's picture packs. */
-const THEMES: { key: string; label: string }[] = [
-  { key: 'animal-jigsaw-puzzles', label: 'Animal puzzles' },
-  { key: 'flower-jigsaw-puzzles', label: 'Flower puzzles' },
-  { key: 'landscape-jigsaw-puzzles', label: 'Landscape puzzles' },
-  { key: 'summer-jigsaw-puzzles', label: 'Summer puzzles' },
-  { key: 'airplane-jigsaw-puzzles', label: 'Airplane puzzles' },
-  { key: 'fantasy-jigsaw-puzzles', label: 'Fantasy puzzles' },
-  { key: 'vintage-jigsaw-puzzles', label: 'Classic & vintage puzzles' },
-  { key: 'mystery-jigsaw-puzzles', label: 'Mystery puzzles' },
-]
+const THEMES = THEME_LINKS.map((t) => ({ key: t.href.slice(1), label: t.label }))
 
 /** Open a hand-written puzzle page inside the app; the real href stays for crawlers. */
 function openPuzzle(e: React.MouseEvent, f: FeaturedPuzzle) {

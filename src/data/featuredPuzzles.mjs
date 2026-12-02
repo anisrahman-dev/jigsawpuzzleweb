@@ -1690,6 +1690,18 @@ export const FEATURED_LINKS = [
   { href: '/create-a-custom-jigsaw-puzzle', label: 'Make a jigsaw puzzle from your own photo' },
 ]
 
+/** The 8 picture-pack theme pages: linked from the site footer and from every prerendered page. */
+export const THEME_LINKS = [
+  { href: '/animal-jigsaw-puzzles', label: 'Animal puzzles' },
+  { href: '/flower-jigsaw-puzzles', label: 'Flower puzzles' },
+  { href: '/landscape-jigsaw-puzzles', label: 'Landscape puzzles' },
+  { href: '/summer-jigsaw-puzzles', label: 'Summer puzzles' },
+  { href: '/airplane-jigsaw-puzzles', label: 'Airplane puzzles' },
+  { href: '/fantasy-jigsaw-puzzles', label: 'Fantasy puzzles' },
+  { href: '/vintage-jigsaw-puzzles', label: 'Classic & vintage puzzles' },
+  { href: '/mystery-jigsaw-puzzles', label: 'Mystery puzzles' },
+]
+
 /**
  * One-line card summary, taken from the meta description
  * ("... online: <summary>. 12 to 300 pieces ...").

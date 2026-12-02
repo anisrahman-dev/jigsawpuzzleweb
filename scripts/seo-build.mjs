@@ -17,7 +17,7 @@ import { categoryContext, puzzleCopy } from '../src/data/puzzleCopy.mjs'
 import { POSTS } from './blog-posts.mjs'
 import { categoryCopy } from '../src/data/categoryCopy.mjs'
 import { categoryEditorial, featuredFirst } from '../src/data/categoryEditorial.mjs'
-import { FEATURED_PUZZLES, FEATURED_LINKS, featuredBadge, featuredBlurb, featuredBySlug, featuredCatalog, featuredFor, featuredPath, featuredSection } from '../src/data/featuredPuzzles.mjs'
+import { FEATURED_PUZZLES, FEATURED_LINKS, THEME_LINKS, featuredBadge, featuredBlurb, featuredBySlug, featuredCatalog, featuredFor, featuredPath, featuredSection } from '../src/data/featuredPuzzles.mjs'
 import {
   categoryKeyword,
   categoryKeywordInline,
@@ -143,7 +143,15 @@ const PRERENDER_CSS = [
 // accept the weaker crawler signal instead.
 const HIDE_PRERENDER = process.env.HIDE_PRERENDER === '1'
 
+// Same links as the "Puzzle themes" footer column, which only exists once React
+// mounts - without this the theme pages get almost no links in the static HTML.
+const themeNav =
+  `<nav aria-label="Puzzle themes"><h2>Puzzle themes</h2><ul>` +
+  THEME_LINKS.map((t) => `<li><a href="${t.href}">${escHtml(t.label)}</a></li>`).join('') +
+  `</ul></nav>`
+
 function prerenderWrap(body) {
+  body += themeNav
   if (HIDE_PRERENDER) {
     return (
       `<div data-prerender style="position:absolute;width:1px;height:1px;` +

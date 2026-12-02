@@ -23,6 +23,7 @@ export interface FeaturedPuzzle {
 }
 export declare const FEATURED_PUZZLES: FeaturedPuzzle[]
 export declare const FEATURED_LINKS: { href: string; label: string }[]
+export declare const THEME_LINKS: { href: string; label: string }[]
 export declare function featuredCatalog(f: FeaturedPuzzle): string
 export declare function featuredRoute(f: FeaturedPuzzle): { category: string; id: string; slug: string }
 export declare function featuredSection(f: FeaturedPuzzle): 'christmas' | 'more'
