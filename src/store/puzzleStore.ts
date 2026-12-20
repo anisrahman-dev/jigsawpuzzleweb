@@ -3,6 +3,7 @@ import type { Difficulty, GameStatus, Group, Piece, PuzzleImage } from '@/types'
 import { buildPuzzleShapes, type PuzzleShapes } from '@/engine/pieceGeometry'
 import { fitBoard, fitGrid, presetFor } from '@/engine/grid'
 import { trackEvent } from '@/lib/firebase'
+import { saveProgress, type SavedProgress } from '@/lib/playSession'
 
 export interface SetupArgs {
   image: PuzzleImage
@@ -50,6 +51,8 @@ interface PuzzleState {
   panY: number
 
   setup: (args: SetupArgs) => void
+  /** Put pieces back where a saved game left them (after setup at the saved size). */
+  restore: (saved: SavedProgress) => boolean
   bringToFront: (groupId: number) => number
   setDragging: (groupId: number | null) => void
   /** Zoom to `z`, keeping the stage point (cx, cy) fixed under the cursor. */
@@ -161,6 +164,22 @@ export const usePuzzleStore = create<PuzzleState>((set, get) => ({
       startedAt: Date.now(),
     })
     get().scatter()
+  },
+
+  restore: (saved) => {
+    const { cols, rows, pieces } = get()
+    if (saved.cols !== cols || saved.rows !== rows || saved.groupOf.length !== pieces.length) return false
+    set({
+      pieces: pieces.map((p) => ({ ...p, groupId: saved.groupOf[p.id] })),
+      groups: saved.groups,
+      zCounter: saved.zCounter,
+      moves: saved.moves,
+      startedAt: saved.startedAt,
+      status: 'playing',
+      solvedAt: null,
+      lastSnap: null,
+    })
+    return true
   },
 
   scatter: () => {
@@ -345,6 +364,40 @@ export const usePuzzleStore = create<PuzzleState>((set, get) => ({
 function progressPercent(totalPieces: number, groupCount: number): number {
   if (totalPieces <= 1) return 100
   return Math.round(((totalPieces - groupCount) / (totalPieces - 1)) * 100)
+}
+
+// Save piece positions (debounced) so a reload of /play resumes the game.
+// A solved puzzle is not saved: reloading it deals a fresh shuffle.
+if (typeof window !== 'undefined') {
+  let timer: ReturnType<typeof setTimeout> | null = null
+  const flush = () => {
+    timer = null
+    const s = usePuzzleStore.getState()
+    if (!s.image || !s.shapes || s.status !== 'playing') return
+    saveProgress(s.image.id, s.difficulty, {
+      surfaceW: s.surfaceW,
+      surfaceH: s.surfaceH,
+      cols: s.cols,
+      rows: s.rows,
+      groupOf: s.pieces.map((p) => p.groupId),
+      groups: s.groups,
+      zCounter: s.zCounter,
+      moves: s.moves,
+      startedAt: s.startedAt,
+      status: s.status,
+    })
+  }
+  usePuzzleStore.subscribe((s, prev) => {
+    if (s.groups === prev.groups && s.pieces === prev.pieces) return
+    if (timer) clearTimeout(timer)
+    timer = setTimeout(flush, 400)
+  })
+  window.addEventListener('pagehide', () => {
+    if (timer) {
+      clearTimeout(timer)
+      flush()
+    }
+  })
 }
 
 // `puzzle_leave`: the player closed or left the tab part-way through a puzzle.

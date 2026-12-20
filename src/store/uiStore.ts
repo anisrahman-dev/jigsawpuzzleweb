@@ -3,6 +3,7 @@ import type { Difficulty, PuzzleImage } from '@/types'
 import type { GalleryPuzzle } from '@/data/gallery'
 import { parseRoute, puzzleSlug, type PuzzleRef } from '@/router'
 import { trackEvent } from '@/lib/firebase'
+import { loadPlay, savePlay } from '@/lib/playSession'
 
 export type View = 'home' | 'play' | 'puzzle' | 'landing' | 'custom'
 
@@ -52,11 +53,13 @@ interface UiState {
 }
 
 const initialRoute = parseRoute()
+// Reloading /play: reopen the puzzle this tab had open (see lib/playSession).
+const resumed = initialRoute.view === 'play' ? loadPlay() : null
 
 export const useUiStore = create<UiState>((set) => ({
   view: initialRoute.view,
-  selectedImage: null,
-  difficulty: 'medium',
+  selectedImage: resumed?.image ?? null,
+  difficulty: resumed?.difficulty ?? 'medium',
   previewImage: null,
   showPreview: false,
   showSettings: false,
@@ -71,6 +74,7 @@ export const useUiStore = create<UiState>((set) => ({
   setDifficulty: (difficulty) => set({ difficulty }),
   startPuzzle: (img, difficulty) => {
     trackEvent('puzzle_play_click', { puzzle_id: img.id, difficulty })
+    savePlay(img, difficulty)
     set({
       selectedImage: img,
       difficulty,

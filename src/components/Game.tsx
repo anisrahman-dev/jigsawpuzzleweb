@@ -12,6 +12,7 @@ import { Timer } from './Timer'
 import { CompletionModal } from './CompletionModal'
 import { ZoomControls } from './ZoomControls'
 import { Spinner } from './Spinner'
+import { loadProgress } from '@/lib/playSession'
 
 // The board needs room to build. 200px tall lets it start on a phone held
 // sideways (even an iPhone SE, ~225px of play area) - the board scales to fit.
@@ -72,12 +73,20 @@ export function Game() {
     const key = `${selectedImage.id}|${difficulty}`
     if (setupKey.current === key) return
     setupKey.current = key
-    usePuzzleStore.getState().setup({
+    // After a reload, rebuild at the saved surface size so every piece lands
+    // exactly where it was, then put them back.
+    const saved = loadProgress(selectedImage.id, difficulty)
+    const store = usePuzzleStore.getState()
+    store.setup({
       image: selectedImage,
       difficulty,
-      surfaceW: size.width,
-      surfaceH: size.height,
+      surfaceW: saved?.surfaceW ?? size.width,
+      surfaceH: saved?.surfaceH ?? size.height,
     })
+    if (saved && store.restore(saved)) {
+      const stage = wrapRef.current
+      if (stage) usePuzzleStore.getState().centerView(stage.clientWidth, stage.clientHeight)
+    }
   }, [selectedImage, difficulty, img, size.width, size.height])
 
   // Entering/leaving fullscreen resizes the stage; recentre the board in the
