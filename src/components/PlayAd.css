@@ -1,0 +1,62 @@
+/* Banner strip under the play area. Its total height is --play-ad-h, which the
+   game subtracts from the viewport so board + timer + ad fit on one screen. */
+:root {
+  --play-ad-h: 132px;
+}
+
+.play-ad {
+  flex: 0 0 auto;
+  height: var(--play-ad-h);
+  padding: 10px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.play-ad-label {
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+/* The space is reserved even before (or without) a fill, so nothing jumps. */
+.play-ad-box,
+.play-ad-ins {
+  display: block;
+  width: 728px;
+  max-width: 100%;
+  height: 90px;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --play-ad-h: 142px;
+  }
+  .play-ad-box,
+  .play-ad-ins {
+    width: 320px;
+    height: 100px;
+  }
+}
+
+/* Phone held sideways: no room for a banner - the board gets the screen. */
+@media (orientation: landscape) and (max-height: 500px) {
+  :root {
+    --play-ad-h: 0px;
+  }
+  .play-ad {
+    display: none;
+  }
+}
+
+/* Auto ads overlays (side rails, anchor) that loaded on another page stay put
+   when the app switches to /play without a reload - keep them off the board. */
+body:has(.game) ins.adsbygoogle[data-anchor-status],
+body:has(.game) ins.adsbygoogle[data-side-rail-status] {
+  display: none !important;
+}

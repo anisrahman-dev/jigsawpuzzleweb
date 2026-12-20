@@ -9,6 +9,7 @@ import { LandingPage } from '@/components/LandingPage'
 import { CustomPuzzlePage } from '@/components/CustomPuzzlePage'
 import { PuzzlePage } from '@/components/PuzzlePage'
 import { Game } from '@/components/Game'
+import { PlayAd } from '@/components/PlayAd'
 import { PreviewModal } from '@/components/PreviewModal'
 import { SettingsModal } from '@/components/SettingsModal'
 import { HowToModal } from '@/components/HowToModal'
@@ -67,7 +68,8 @@ export function App() {
         {view === 'puzzle' && <PuzzlePage />}
         {view === 'play' && <Game />}
       </main>
-      {view !== 'play' && <Footer />}
+      {view === 'play' && <PlayAd />}
+      <Footer />
       <PreviewModal />
       <SettingsModal />
       <HowToModal />

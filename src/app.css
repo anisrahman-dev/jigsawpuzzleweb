@@ -60,7 +60,8 @@ body {
   flex: 1;
   display: flex;
   flex-direction: column;
-  min-height: calc(100vh - var(--header-h));
+  /* Leave room under the board for the ad strip (PlayAd.css sets --play-ad-h). */
+  min-height: max(460px, calc(100vh - var(--header-h) - var(--play-ad-h, 0px)));
 }
 /* Immersive mode: the game element fills the screen (the app header is outside
    it, so it's hidden); its children already paint the full background. */
@@ -170,7 +171,7 @@ body {
     overflow-x: hidden;
     /* Use the dynamic viewport unit so toolbar + board + timer fit the
        visible area (mobile browser-chrome aware) where supported. */
-    min-height: calc(100dvh - var(--header-h));
+    min-height: max(420px, calc(100dvh - var(--header-h) - var(--play-ad-h, 0px)));
   }
   /* Keep the play surface from being squeezed below the puzzle-build
      threshold (the board needs >= 320px in each axis to render). */
