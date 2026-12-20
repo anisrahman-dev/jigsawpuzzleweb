@@ -11,6 +11,7 @@ import { applyLandingHead } from './landingSeo'
 import { DailyLandingPuzzle } from './DailyLandingPuzzle'
 import { FeaturedGrid } from './FeaturedGrid'
 import { ExtraGallery } from './ExtraGallery'
+import { AD_SLOTS, AdSlot } from './AdSlot'
 import './GalleryHome.css'
 
 /** Gentlest puzzles first; ties keep their original order. */
@@ -84,6 +85,9 @@ export function LandingPage() {
           </>
         )}
 
+        {/* Keyed by page: switching landing pages without a reload requests new ads. */}
+        <AdSlot key={`${landingKey}-1`} slot={AD_SLOTS.landing} />
+
         {landing.gallery?.crawlable ? <ExtraGallery gallery={landing.gallery} /> : null}
 
         {landing.sections?.map((s) => (
@@ -103,6 +107,8 @@ export function LandingPage() {
             ) : null}
           </div>
         ))}
+
+        {landing.sections?.length ? <AdSlot key={`${landingKey}-2`} slot={AD_SLOTS.landing} /> : null}
 
         <h2 className="section-title ghome-faq-title">Frequently asked questions</h2>
         <dl className="ghome-faq">

@@ -1,0 +1,36 @@
+/* In-content ad block: 728x90 banner on wide screens, 300x250 box on phones. */
+.ad-slot {
+  margin: 28px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.ad-slot-label {
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.ad-slot-ins {
+  display: block;
+  width: 728px;
+  max-width: 100%;
+  height: 90px;
+}
+
+@media (max-width: 760px) {
+  .ad-slot-ins {
+    width: 300px;
+    height: 250px;
+  }
+}
+
+/* No ad for this view: AdSense collapses the unit - drop the label with it. */
+.ad-slot:has(ins[data-ad-status='unfilled']) {
+  display: none;
+}

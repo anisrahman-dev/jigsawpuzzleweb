@@ -21,6 +21,7 @@ import { useUiStore } from '@/store/uiStore'
 import { DifficultyPicker } from './DifficultyPicker'
 import { Spinner } from './Spinner'
 import { Icon } from '@/components/Icon'
+import { AD_SLOTS, AdSlot } from './AdSlot'
 import './PuzzlePage.css'
 
 // The canonical the server sent for the URL we actually landed on. A photo can
@@ -225,6 +226,8 @@ export function PuzzlePage() {
 
         {featured ? <p className="puzpg-lead puzpg-intro">{featured.lead}</p> : null}
       </div>
+
+      <AdSlot key={puzzle.id} slot={AD_SLOTS.puzzle} />
 
       {featured ? (
         <FeaturedInfo featured={featured} onPlay={play} />

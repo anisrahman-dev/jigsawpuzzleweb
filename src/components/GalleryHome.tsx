@@ -15,6 +15,7 @@ import {
 } from '@/data/featuredPuzzles.mjs'
 import { FeaturedGrid } from './FeaturedGrid'
 import { ExtraGallery } from './ExtraGallery'
+import { AD_SLOTS, AdSlot } from './AdSlot'
 import './FeaturedHome.css'
 
 /** 100 mixed photos shown under the intro - loaded in the browser, kept out of search (see ExtraGallery). */
@@ -160,6 +161,8 @@ export function GalleryHome() {
       <section id="puzzles" className="fhome-section fhome-more-gallery" aria-label="More jigsaw puzzles">
         <ExtraGallery gallery={MORE_GALLERY} dense />
       </section>
+
+      <AdSlot slot={AD_SLOTS.home} />
 
       <section className="fhome-section" aria-labelledby="fhome-xmas">
         <h2 id="fhome-xmas" className="fhome-head">Christmas and winter jigsaw puzzles</h2>
