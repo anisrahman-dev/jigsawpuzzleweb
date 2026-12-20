@@ -41,10 +41,11 @@ function openLanding(e: React.MouseEvent, slug: string) {
 /** "More ways to play" tiles. */
 const WAYS: { slug: string; label: string; icon: IconName; tone: Tone }[] = [
   { slug: 'christmas-jigsaw-puzzles', label: 'Christmas jigsaw puzzles', icon: 'snowflake', tone: 'cyan' },
-  { slug: '300-piece-jigsaw-puzzles', label: '300 piece jigsaw puzzles', icon: 'puzzle', tone: 'yellow' },
-  { slug: 'jigsaw-puzzles-for-adults', label: 'Jigsaw puzzles for adults', icon: 'users', tone: 'cyan' },
-  { slug: 'jigsaw-puzzles-for-seniors', label: 'Jigsaw puzzles for seniors', icon: 'senior', tone: 'yellow' },
-  { slug: 'create-a-custom-jigsaw-puzzle', label: 'Make a puzzle from your photo', icon: 'camera', tone: 'cyan' },
+  { slug: 'winter-jigsaw-puzzles', label: 'Winter jigsaw puzzles', icon: 'snowflake', tone: 'yellow' },
+  { slug: '300-piece-jigsaw-puzzles', label: '300 piece jigsaw puzzles', icon: 'puzzle', tone: 'cyan' },
+  { slug: 'jigsaw-puzzles-for-adults', label: 'Jigsaw puzzles for adults', icon: 'users', tone: 'yellow' },
+  { slug: 'jigsaw-puzzles-for-seniors', label: 'Jigsaw puzzles for seniors', icon: 'senior', tone: 'cyan' },
+  { slug: 'create-a-custom-jigsaw-puzzle', label: 'Make a puzzle from your photo', icon: 'camera', tone: 'yellow' },
 ]
 
 /** schema.org @graph: WebSite, Organization, WebPage, the featured puzzles, FAQ. */

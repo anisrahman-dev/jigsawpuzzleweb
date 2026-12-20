@@ -1,10 +1,4 @@
-// Extra photo gallery on a landing page (/christmas-jigsaw-puzzles).
-//
-// Deliberately kept out of search: nothing here is in the prerendered HTML, and
-// robots.txt disallows the gallery folder - including its index.json - so when
-// Googlebot renders the page it can't fetch the list and the grid stays empty.
-// Each photo opens straight into the preview -> /play (noindex), so it adds no
-// URLs to the site.
+// Extra photo gallery. Each photo opens the preview and then /play.
 import { useEffect, useState } from 'react'
 import { useUiStore } from '@/store/uiStore'
 import type { LandingGallery } from '@/data/landings'
@@ -20,6 +14,7 @@ interface GalleryItem {
   /** Absolute image/thumb URLs (app packs on the CDN). Default: `<base>/<id>.webp` and `<base>/t/<id>.webp`. */
   url?: string
   thumb?: string
+  author?: string
 }
 
 /** index.json is either a flat `images` list or named `sections` (one per app pack). */
@@ -41,6 +36,7 @@ function toPuzzle(base: string, it: GalleryItem): PuzzleImage {
     thumbUrl: thumbUrl(base, it),
     width: it.w,
     height: it.h,
+    credit: it.author ? `Photo by ${it.author} on Pixabay` : undefined,
   }
 }
 
@@ -52,7 +48,9 @@ export function ExtraGallery({ gallery, dense = false }: { gallery: LandingGalle
     ? 'xgal-grid xgal-grid--dense'
     : portrait
       ? 'xgal-grid xgal-grid--portrait'
-      : 'xgal-grid'
+      : gallery.crawlable
+        ? 'xgal-grid xgal-grid--wide'
+        : 'xgal-grid'
   const [sections, setSections] = useState<GallerySection[] | null>(loaded.get(gallery.base) ?? null)
   const [state, setState] = useState<'idle' | 'loading' | 'error'>('idle')
 
@@ -76,7 +74,7 @@ export function ExtraGallery({ gallery, dense = false }: { gallery: LandingGalle
   }, [gallery.base])
 
   return (
-    <div className="xgal" data-nosnippet>
+    <section className="xgal" aria-label={gallery.heading} data-nosnippet={gallery.crawlable ? undefined : true}>
       <h2 className="section-title ghome-faq-title">{gallery.heading}</h2>
       <p className="ghome-about-lead">{gallery.intro}</p>
 
@@ -119,6 +117,6 @@ export function ExtraGallery({ gallery, dense = false }: { gallery: LandingGalle
           <Spinner size={28} />
         </div>
       )}
-    </div>
+    </section>
   )
 }

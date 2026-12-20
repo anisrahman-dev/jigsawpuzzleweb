@@ -34,7 +34,7 @@ export function Header() {
           onClick={goHome}
           aria-label="JigsawJam - home"
         >
-          <BrandMark size={30} />
+          <BrandMark />
         </button>
 
         <nav className="header-actions" aria-label="Primary">

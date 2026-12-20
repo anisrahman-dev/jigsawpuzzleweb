@@ -412,6 +412,42 @@
 .landing-puzzles {
   margin: 0.5rem 0 0.5rem;
 }
+.landing-daily {
+  margin-top: 24px;
+}
+.landing-daily-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  margin-top: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-1);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.landing-daily-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.landing-daily-body {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+}
+.landing-daily-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+@media (max-width: 600px) {
+  .landing-daily-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .ghome-inlink {
   border: none;
   background: none;

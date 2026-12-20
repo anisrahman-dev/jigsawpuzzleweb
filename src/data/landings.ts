@@ -25,8 +25,7 @@ export interface LandingSection {
 /**
  * Extra pictures loaded in the browser from `<base>/index.json` (images at
  * `<base>/<id>.webp`, thumbs at `<base>/t/<id>.webp`, or absolute `url`/`thumb`
- * per item - the app packs on jigsaw.supe-tech.com). Kept out of search: not
- * prerendered, and robots.txt disallows `<base>/`.
+ * per item). App packs are kept out of search unless explicitly prerendered.
  */
 export interface LandingGallery {
   base: string
@@ -34,12 +33,20 @@ export interface LandingGallery {
   intro: string
   /** Pictures are tall (2:3), so tiles keep that shape. */
   portrait?: boolean
+  /** Include this local gallery in the landing page's prerendered HTML. */
+  crawlable?: boolean
 }
 
 export interface LandingLink {
   href: string
   label: string
   note?: string
+}
+
+export interface LandingDaily {
+  heading: string
+  intro: string
+  slugs: string[]
 }
 
 export interface Landing {
@@ -56,6 +63,7 @@ export interface Landing {
   /** Category keys surfaced as internal links. */
   categoryKeys: string[]
   faq: [string, string][]
+  daily?: LandingDaily
   /** Puzzle grids; when absent, every puzzle is shown easiest first. */
   groups?: LandingGroup[]
   sections?: LandingSection[]

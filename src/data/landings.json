@@ -36,9 +36,45 @@
     "h1": "Free Online Jigsaw Puzzles for Seniors",
     "description": "Free online jigsaw puzzles for seniors - relaxing, easy-to-read puzzles you set from 12 to 300 pieces. No login, no app, no downloads. Play in your browser.",
     "lead": "Free, relaxing online jigsaw puzzles for seniors - large, clear pictures you can play at a comfortable pace and set from 12 up to 300 pieces. No login, no app and no downloads, with simple drag-and-drop on desktop or tablet.",
-    "paras": [
-      "Every puzzle on JigsawJam is hand-picked, with a clear, bright picture and its own page that recommends the best number of pieces. For a gentle start, try the gingerbread house, nutcracker or snowman at 48 pieces - or set any puzzle to just 12 pieces for an easy, relaxing game."
+    "paras": [],
+    "daily": {
+      "heading": "Today’s free jigsaw puzzle",
+      "intro": "A different picture each day. Choose 12 pieces for the largest pieces or 48 for a longer puzzle.",
+      "slugs": [
+        "robin-jigsaw-puzzle",
+        "sunflower-jigsaw-puzzle",
+        "gingerbread-house-jigsaw-puzzle",
+        "dog-jigsaw-puzzle",
+        "snowman-jigsaw-puzzle",
+        "neuschwanstein-castle-jigsaw-puzzle",
+        "reindeer-jigsaw-puzzle",
+        "steam-train-jigsaw-puzzle",
+        "christmas-cookies-jigsaw-puzzle",
+        "nutcracker-jigsaw-puzzle",
+        "snowy-cabin-jigsaw-puzzle",
+        "christmas-cat-jigsaw-puzzle"
+      ]
+    },
+    "groups": [
+      {
+        "heading": "More easy jigsaw puzzles",
+        "intro": "Pick a picture you like. Each puzzle has a 12-piece and a 48-piece setting.",
+        "slugs": [
+          "robin-jigsaw-puzzle",
+          "sunflower-jigsaw-puzzle",
+          "dog-jigsaw-puzzle",
+          "snowman-jigsaw-puzzle",
+          "reindeer-jigsaw-puzzle",
+          "gingerbread-house-jigsaw-puzzle"
+        ]
+      }
     ],
+    "gallery": {
+      "base": "/senior-puzzles",
+      "heading": "100 more jigsaw puzzles",
+      "intro": "Choose a picture, then pick 12 or 48 pieces for an easier game.",
+      "crawlable": true
+    },
     "categoryKeys": [],
     "faq": [
       [
@@ -157,6 +193,11 @@
     ],
     "related": [
       {
+        "href": "/winter-jigsaw-puzzles",
+        "label": "Winter jigsaw puzzles",
+        "note": "205 snowy scenes for January and February"
+      },
+      {
         "href": "/",
         "label": "All free jigsaw puzzles",
         "note": "every hand-picked puzzle on JigsawJam"
@@ -181,6 +222,126 @@
       "base": "/xmas",
       "heading": "200 Christmas puzzles to play",
       "intro": "Baubles and ornaments, twinkling lights, Christmas markets, snowy towns, trains, gingerbread and candles. Tap any picture, pick your piece count and play."
+    }
+  },
+  "winter-jigsaw-puzzles": {
+    "kind": "topic",
+    "title": "Free Winter Jigsaw Puzzles Online | JigsawJam",
+    "h1": "Free Winter Jigsaw Puzzles",
+    "description": "Play free winter jigsaw puzzles online: snowy villages, log cabins, frosted forests, robins, foxes and the northern lights. 12 to 300 pieces, no download.",
+    "lead": "Over 200 free winter jigsaw puzzles: snowy mountain villages, log cabins under deep snow, frosted forests, frozen lakes, robins, foxes and snowy owls, and the northern lights over Norway and Iceland. Play any of them in your browser at 12, 48, 108 or 300 pieces - no login, no app and nothing to download.",
+    "paras": [
+      "Winter is the best time of year for a jigsaw: long evenings, cold weather and nowhere you need to be. Start with one of the four hand-picked winter puzzles below, each with its own page, or scroll down for the full collection, sorted into six themes."
+    ],
+    "categoryKeys": [],
+    "groups": [
+      {
+        "heading": "Hand-picked winter jigsaw puzzles",
+        "slugs": [
+          "snowy-cabin-jigsaw-puzzle",
+          "reindeer-jigsaw-puzzle",
+          "robin-jigsaw-puzzle",
+          "snowman-jigsaw-puzzle"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Which winter puzzle should you start with?",
+        "paras": [
+          "For a calm, easy game, choose a picture with one clear subject: a red cottage, a robin on a branch or a fox in the snow. These are at their best at 48 pieces.",
+          "For a longer game, pick a snowy village or a town at night. Rooftops, windows and street lights give you plenty of small details to match at 108 or 300 pieces.",
+          "Snowy forests and frozen lakes look simple but are the hardest of all. White snow and pale sky fill most of the picture, so you have to match pieces by their shape and by tiny changes in shade."
+        ]
+      },
+      {
+        "heading": "Six kinds of winter puzzle",
+        "items": [
+          "Snowy villages and towns: Alpine villages, Hallstatt, Tallinn, Nuremberg and Neuschwanstein Castle in the snow.",
+          "Cabins, cottages and barns: red Scandinavian cottages, log cabins and Alpine huts half-buried in snow.",
+          "Snowy forests and frosted trees: fir forests, frosted birches, winter paths and a steam train in the snow.",
+          "Mountains, lakes and ice: the Matterhorn, glaciers, frozen lakes and waterfalls in Iceland.",
+          "Winter animals and birds: robins, cardinals, bullfinches, foxes, snowy owls, squirrels, horses and polar bears.",
+          "Northern lights and winter evenings: the aurora over Norway and Iceland, villages at night and pink mountain sunsets."
+        ]
+      },
+      {
+        "heading": "Winter puzzles for the whole family",
+        "items": [
+          "Young children: set any puzzle to 12 pieces. The animals and the red cottages are the most fun at this size.",
+          "Grandparents and seniors: 48 pieces makes a relaxed game with pieces big enough to see clearly.",
+          "Puzzle fans: at 300 pieces, a snowy forest or a sky full of northern lights becomes a real challenge.",
+          "Playing together: the puzzles run in any web browser, so the family can take turns on a tablet or a laptop on a snowy afternoon."
+        ]
+      },
+      {
+        "heading": "Tips for solving snowy jigsaw puzzles",
+        "paras": [
+          "Do the edges first. In a snowy picture the straight-edged pieces give you a frame to work in, and that matters more than usual when most of the picture is white.",
+          "Then build anything with colour: a red barn, a lit window, a robin's breast, a band of green aurora. Leave the plain snow and sky until last, and sort those pieces by shape rather than by colour.",
+          "If you get stuck, turn on the preview to see a faint copy of the finished picture under the pieces."
+        ]
+      },
+      {
+        "heading": "Make a winter puzzle from your own photo",
+        "paras": [
+          "Have a favourite photo of a snowy garden, a ski trip or a winter walk? The custom puzzle maker turns it into a jigsaw you can play straight away, at the same 12 to 300 pieces - and your photo never leaves your device."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Are these winter jigsaw puzzles free?",
+        "Yes. Every winter jigsaw puzzle on JigsawJam is free to play online, with no login, no app and nothing to download."
+      ],
+      [
+        "How many pieces can I choose?",
+        "Any puzzle can be played at 12, 48, 108 or 300 pieces, and you can replay the same picture at a different size whenever you like."
+      ],
+      [
+        "Which winter puzzle is the easiest?",
+        "Pictures with one clear subject, such as a red cottage, a robin or a fox in the snow. Try them at 48 pieces, or 12 pieces for young children."
+      ],
+      [
+        "Why are snowy puzzles harder?",
+        "Large areas of white snow and pale sky look almost the same on every piece. Build the colourful parts first and match the snow by piece shape."
+      ],
+      [
+        "Can I play winter jigsaw puzzles on a phone or tablet?",
+        "Yes. The puzzles run in your web browser, so they work on phones, tablets and computers without installing anything."
+      ]
+    ],
+    "related": [
+      {
+        "href": "/christmas-jigsaw-puzzles",
+        "label": "Christmas jigsaw puzzles",
+        "note": "200 festive pictures"
+      },
+      {
+        "href": "/landscape-jigsaw-puzzles",
+        "label": "Landscape jigsaw puzzles",
+        "note": "mountains, lakes and more"
+      },
+      {
+        "href": "/animal-jigsaw-puzzles",
+        "label": "Animal jigsaw puzzles",
+        "note": "wildlife, cats and dogs"
+      },
+      {
+        "href": "/jigsaw-puzzles-for-seniors",
+        "label": "Jigsaw puzzles for seniors",
+        "note": "easy, relaxing picks"
+      },
+      {
+        "href": "/create-a-custom-jigsaw-puzzle",
+        "label": "Make your own winter puzzle",
+        "note": "from a photo of your own"
+      }
+    ],
+    "gallery": {
+      "base": "/winter-pics",
+      "heading": "205 winter puzzles to play",
+      "intro": "Six sets: snowy villages, cabins and barns, frosted forests, mountains and ice, winter animals, and the northern lights. Tap any picture, pick your piece count and play."
     }
   },
   "300-piece-jigsaw-puzzles": {

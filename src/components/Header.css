@@ -82,6 +82,7 @@
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  min-height: 44px;
   padding: 4px 8px;
   margin-left: -4px;
   border-radius: var(--r-md);
@@ -95,9 +96,8 @@
   transform: translateY(1px);
 }
 
-/* Bigger white wordmark on desktop (the dark design leans on it) */
-.header-brand .brand-text {
-  font-size: 1.5rem;
+.header-brand .brand-wordmark {
+  width: 188px;
 }
 
 /* ── Right-side actions ───────────────────────────────────────────────────── */
@@ -210,17 +210,12 @@
 
 /* ── Phones (≤480px): keep the wordmark; free space elsewhere ─────────────── */
 @media (max-width: 480px) {
-  /* Drop the decorative score chip (still shown in the profile) and trim the
-     logo a touch so the "JigsawJam" wordmark fits beside it. */
+  /* The score stays accessible in the profile on phones. */
   .header-points {
     display: none;
   }
-  .header-brand .brand-glyph {
-    width: 44px;
-    height: 44px;
-  }
-  .header-brand .brand-text {
-    font-size: 1.02rem;
+  .header-brand .brand-wordmark {
+    width: 144px;
   }
 }
 

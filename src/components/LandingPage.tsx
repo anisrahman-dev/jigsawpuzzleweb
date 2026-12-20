@@ -8,6 +8,7 @@ import { landingByKey, LANDING_KEYS, type LandingLink } from '@/data/landings'
 import { FEATURED_PUZZLES, featuredBySlug } from '@/data/featuredPuzzles.mjs'
 import { useUiStore } from '@/store/uiStore'
 import { applyLandingHead } from './landingSeo'
+import { DailyLandingPuzzle } from './DailyLandingPuzzle'
 import { FeaturedGrid } from './FeaturedGrid'
 import { ExtraGallery } from './ExtraGallery'
 import './GalleryHome.css'
@@ -60,7 +61,8 @@ export function LandingPage() {
           </div>
         </div>
         <p className="ghome-about-lead">{landing.lead}</p>
-        {landing.gallery ? <ExtraGallery gallery={landing.gallery} /> : null}
+        {landing.daily ? <DailyLandingPuzzle daily={landing.daily} /> : null}
+        {landing.gallery && !landing.gallery.crawlable ? <ExtraGallery gallery={landing.gallery} /> : null}
         {landing.paras.map((p, i) => (
           <p className="ghome-about-lead" key={i}>
             {p}
@@ -81,6 +83,8 @@ export function LandingPage() {
             <FeaturedGrid items={EASIEST_FIRST} />
           </>
         )}
+
+        {landing.gallery?.crawlable ? <ExtraGallery gallery={landing.gallery} /> : null}
 
         {landing.sections?.map((s) => (
           <div key={s.heading}>

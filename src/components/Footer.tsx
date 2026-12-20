@@ -56,7 +56,7 @@ export function Footer() {
       <div className="footer-inner">
         <div className="footer-top">
           <div className="footer-brand">
-            <BrandMark size={28} />
+            <BrandMark />
             <a
               className="footer-cta"
               href={featuredPath(HERO)}
@@ -104,6 +104,18 @@ export function Footer() {
                   }}
                 >
                   Christmas jigsaw puzzles
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/winter-jigsaw-puzzles"
+                  onClick={(e) => {
+                    e.preventDefault()
+                    useUiStore.getState().showLanding('winter-jigsaw-puzzles')
+                    window.scrollTo({ top: 0 })
+                  }}
+                >
+                  Winter jigsaw puzzles
                 </a>
               </li>
               <li>

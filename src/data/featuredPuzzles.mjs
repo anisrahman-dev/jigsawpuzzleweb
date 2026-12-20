@@ -1684,6 +1684,7 @@ export const FEATURED_PUZZLES = [
 export const FEATURED_LINKS = [
   { href: '/', label: 'Free online jigsaw puzzles' },
   { href: '/christmas-jigsaw-puzzles', label: 'Christmas jigsaw puzzles' },
+  { href: '/winter-jigsaw-puzzles', label: 'Winter jigsaw puzzles' },
   { href: '/300-piece-jigsaw-puzzles', label: '300 piece jigsaw puzzles' },
   { href: '/jigsaw-puzzles-for-adults', label: 'Jigsaw puzzles for adults' },
   { href: '/jigsaw-puzzles-for-seniors', label: 'Jigsaw puzzles for seniors' },

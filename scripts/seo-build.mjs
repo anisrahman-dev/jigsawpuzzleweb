@@ -818,6 +818,7 @@ async function buildHome(template) {
     `<section><h2>More free jigsaw puzzles</h2><ul class="grid">${more.map(card).join('')}</ul></section>` +
     `<section><h2>More ways to play</h2><ul>` +
     `<li><a href="/christmas-jigsaw-puzzles">Christmas jigsaw puzzles</a> - every Christmas and winter puzzle in one place.</li>` +
+    `<li><a href="/winter-jigsaw-puzzles">Winter jigsaw puzzles</a> - 205 snowy villages, cabins, forests and northern lights.</li>` +
     `<li><a href="/300-piece-jigsaw-puzzles">300 piece jigsaw puzzles</a> - the best pictures for a long, absorbing challenge.</li>` +
     `<li><a href="/jigsaw-puzzles-for-adults">Jigsaw puzzles for adults</a> - real photographs, from a short break to a long evening.</li>` +
     `<li><a href="/jigsaw-puzzles-for-seniors">Jigsaw puzzles for seniors</a> - easy, relaxing puzzles with large pieces.</li>` +
@@ -994,6 +995,19 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
         `</ul></section>`
       : ''
     const paras = (l.paras || []).map((p) => `<p>${escHtml(p)}</p>`).join('')
+    let photoGallery = ''
+    if (l.gallery?.crawlable) {
+      const indexPath = path.join(ROOT, 'public', l.gallery.base, 'index.json')
+      const { sections: photoSections } = JSON.parse(await fs.readFile(indexPath, 'utf8'))
+      photoGallery = `<section><h2>${escHtml(l.gallery.heading)}</h2><p>${escHtml(l.gallery.intro)}</p>` +
+        photoSections.map(({ title, images }) =>
+          `<h3>${escHtml(title)}</h3><ul class="grid">` +
+          images.map((photo) =>
+            `<li><img src="${escAttr(photo.thumb)}" width="${photo.w}" height="${photo.h}" ` +
+            `alt="${escAttr(photo.name)} jigsaw puzzle" loading="lazy" decoding="async" /></li>`,
+          ).join('') + `</ul>`,
+        ).join('') + `</section>`
+    }
     const faq = (l.faq || [])
       .map(([q, a]) => `<div class="faq-item"><h3>${escHtml(q)}</h3><p>${escHtml(a)}</p></div>`)
       .join('')
@@ -1001,12 +1015,14 @@ async function buildLandings(template, labels, sitemap, ownerOf, puzzleSitemap) 
       `<main><nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>${escHtml(l.h1)}</span></nav>` +
       `<h1>${escHtml(l.h1)}</h1>` +
       `<p>${escHtml(l.lead)}</p>` +
+      (l.daily ? `<section><h2>${escHtml(l.daily.heading)}</h2><p>${escHtml(l.daily.intro)}</p></section>` : '') +
       paras +
       (LEGACY_PAGES
         ? gallery + `<ul>${catLinks}<li><a href="/categories">All categories</a></li></ul>`
         : l.groups
           ? groupCards
           : featuredCards) +
+      photoGallery +
       sections +
       `<section aria-labelledby="landing-faq"><h2 id="landing-faq">Frequently asked questions</h2>${faq}</section>` +
       related +
@@ -1354,9 +1370,9 @@ async function main() {
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), urlsetXml(urls))
   await fs.writeFile(
     path.join(DIST, 'robots.txt'),
-    // /xmas/ and /more/ hold the browser-loaded photo galleries on the Christmas
-    // and home pages, kept out of search on purpose (see ExtraGallery.tsx).
-    `User-agent: *\nAllow: /\nDisallow: /xmas/\nDisallow: /more/\nDisallow: /app-packs/\n\nSitemap: ${abs('/sitemap.xml')}\n`,
+    // /xmas/, /winter-pics/ and /more/ hold the browser-loaded photo galleries on the
+    // Christmas, winter and home pages, kept out of search on purpose (see ExtraGallery.tsx).
+    `User-agent: *\nAllow: /\nDisallow: /xmas/\nDisallow: /more/\nDisallow: /app-packs/\nDisallow: /winter-pics/\n\nSitemap: ${abs('/sitemap.xml')}\n`,
   )
 
   console.log(

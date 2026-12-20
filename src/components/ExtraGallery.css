@@ -25,9 +25,16 @@
   gap: 12px;
 }
 
+.xgal-grid--wide {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 @media (max-width: 520px) {
   .xgal-grid {
     gap: 6px;
+  }
+  .xgal-grid--wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

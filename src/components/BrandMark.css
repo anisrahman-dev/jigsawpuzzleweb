@@ -1,50 +1,6 @@
-/* BrandMark - JigsawJam identity. Styled from theme.css tokens only. */
-
-.brand {
-  --brand-size: 30px;
-  display: inline-flex;
-  align-items: center;
-  gap: calc(var(--brand-size) * 0.32);
-  line-height: 1;
-  user-select: none;
-}
-
-.brand-glyph {
+.brand-wordmark {
   display: block;
-  flex: none;
-  object-fit: contain;
-  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
-  /* Pull the wordmark in slightly; the logo PNG carries its own padding. */
-  margin: calc(var(--brand-size) * -0.12);
-  margin-right: 0;
-}
-
-/* ── Wordmark ──────────────────────────────────────────────────────────── */
-.brand-text {
-  display: inline-flex;
-  align-items: baseline;
-  /* "Jigsaw" + "Jam" read as a single wordmark, so keep the two words snug. */
-  gap: 0;
-  font-family: var(--font-display);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  /* Scale type to glyph height; clamp keeps it sane at extremes. */
-  font-size: clamp(15px, calc(var(--brand-size) * 0.62), 30px);
-  white-space: nowrap;
-}
-
-.brand-word--jigsaw {
-  color: var(--text);
-}
-
-.brand-word--jam {
-  color: var(--text);
-  font-weight: 700;
-}
-
-/* Hide the wordmark on very narrow screens when used in tight bars. */
-@media (max-width: 360px) {
-  .brand-text {
-    font-size: clamp(14px, calc(var(--brand-size) * 0.58), 22px);
-  }
+  width: 156px;
+  max-width: 100%;
+  height: auto;
 }
